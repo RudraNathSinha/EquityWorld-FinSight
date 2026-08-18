@@ -1,0 +1,903 @@
+{
+  "symbol": "VINA",
+  "exchange_code": "BUL",
+  "company_name": "RES Invest Holding AD",
+  "main_url": "https://stockanalysis.com/quote/bul/VINA/",
+  "scraped_at": "2026-08-16T09:46:49.567067",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/bul/VINA/",
+      "scraped_at": "2026-08-16T09:46:53.700685",
+      "company_name": "RES Invest Holding AD (BUL:VINA)",
+      "price": "1.010",
+      "key_stats": {
+        "Market Cap": "19.44M+29.4%",
+        "Revenue": "n/a",
+        "Net Income": "n/a",
+        "EPS": "n/a",
+        "Shares Out": "10.02M",
+        "PE Ratio": "n/a",
+        "Forward PE": "n/a",
+        "Dividend": "0.15 (7.75%)",
+        "Ex-Dividend Date": "Jul 13, 2026",
+        "Volume": "498,750",
+        "Open": "1.000",
+        "Previous Close": "n/a",
+        "Day's Range": "1.000 - 1.010",
+        "52-Week Range": "0.767 - 1.990",
+        "Beta": "1.29",
+        "Analysts": "n/a",
+        "Price Target": "n/a",
+        "Earnings Date": "n/a"
+      }
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/bul/VINA/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/bul/VINA/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/bul/VINA/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/bul/VINA/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/bul/VINA/financials/ratios/"
+    },
+    "statistics": {
+      "url": "https://stockanalysis.com/quote/bul/VINA/statistics/",
+      "section": "statistics",
+      "scraped_at": "2026-08-16T09:47:22.499062",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [],
+          "rows": [
+            [
+              "Market Cap",
+              "19.44M"
+            ],
+            [
+              "Enterprise Value",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [],
+          "rows": [
+            [
+              "Earnings Date",
+              "n/a"
+            ],
+            [
+              "Ex-Dividend Date",
+              "Jul 13, 2026"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [],
+          "rows": [
+            [
+              "Current Share Class",
+              "10.02M"
+            ],
+            [
+              "Shares Outstanding",
+              "10.02M"
+            ],
+            [
+              "Shares Change (YoY)",
+              "n/a"
+            ],
+            [
+              "Shares Change (QoQ)",
+              "n/a"
+            ],
+            [
+              "Owned by Insiders (%)",
+              "n/a"
+            ],
+            [
+              "Owned by Institutions (%)",
+              "n/a"
+            ],
+            [
+              "Float",
+              "2.58M"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [],
+          "rows": [
+            [
+              "PE Ratio",
+              "n/a"
+            ],
+            [
+              "Forward PE",
+              "n/a"
+            ],
+            [
+              "PS Ratio",
+              "n/a"
+            ],
+            [
+              "PB Ratio",
+              "n/a"
+            ],
+            [
+              "P/TBV Ratio",
+              "n/a"
+            ],
+            [
+              "P/FCF Ratio",
+              "n/a"
+            ],
+            [
+              "P/OCF Ratio",
+              "n/a"
+            ],
+            [
+              "PEG Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [],
+          "rows": [
+            [
+              "EV / Earnings",
+              "n/a"
+            ],
+            [
+              "EV / Sales",
+              "n/a"
+            ],
+            [
+              "EV / EBITDA",
+              "n/a"
+            ],
+            [
+              "EV / EBIT",
+              "n/a"
+            ],
+            [
+              "EV / FCF",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [],
+          "rows": [
+            [
+              "Current Ratio",
+              "n/a"
+            ],
+            [
+              "Quick Ratio",
+              "n/a"
+            ],
+            [
+              "Debt / Equity",
+              "n/a"
+            ],
+            [
+              "Debt / EBITDA",
+              "n/a"
+            ],
+            [
+              "Debt / FCF",
+              "n/a"
+            ],
+            [
+              "Interest Coverage",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 6,
+          "headers": [],
+          "rows": [
+            [
+              "Return on Equity (ROE)",
+              "n/a"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "n/a"
+            ],
+            [
+              "Return on Invested Capital (ROIC)",
+              "n/a"
+            ],
+            [
+              "Return on Capital Employed (ROCE)",
+              "n/a"
+            ],
+            [
+              "Weighted Average Cost of Capital (WACC)",
+              "11.34%"
+            ],
+            [
+              "Revenue Per Employee",
+              "n/a"
+            ],
+            [
+              "Profits Per Employee",
+              "n/a"
+            ],
+            [
+              "Employee Count",
+              "n/a"
+            ],
+            [
+              "Asset Turnover",
+              "n/a"
+            ],
+            [
+              "Inventory Turnover",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 7,
+          "headers": [],
+          "rows": [
+            [
+              "Income Tax",
+              "n/a"
+            ],
+            [
+              "Effective Tax Rate",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 8,
+          "headers": [],
+          "rows": [
+            [
+              "Beta (5Y)",
+              "1.29"
+            ],
+            [
+              "52-Week Price Change",
+              "+31.70%"
+            ],
+            [
+              "50-Day Moving Average",
+              "1.00"
+            ],
+            [
+              "200-Day Moving Average",
+              "0.46"
+            ],
+            [
+              "Relative Strength Index (RSI)",
+              "47.04"
+            ],
+            [
+              "Average Volume (20 Days)",
+              "83,812"
+            ]
+          ]
+        },
+        {
+          "table_index": 9,
+          "headers": [],
+          "rows": [
+            [
+              "Short Interest",
+              "n/a"
+            ],
+            [
+              "Short Previous Month",
+              "n/a"
+            ],
+            [
+              "Short % of Shares Out",
+              "n/a"
+            ],
+            [
+              "Short % of Float",
+              "n/a"
+            ],
+            [
+              "Short Ratio (days to cover)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 10,
+          "headers": [],
+          "rows": [
+            [
+              "Revenue",
+              "n/a"
+            ],
+            [
+              "Gross Profit",
+              "n/a"
+            ],
+            [
+              "Operating Income",
+              "n/a"
+            ],
+            [
+              "Pretax Income",
+              "n/a"
+            ],
+            [
+              "Net Income",
+              "n/a"
+            ],
+            [
+              "EBITDA",
+              "n/a"
+            ],
+            [
+              "EBIT",
+              "n/a"
+            ],
+            [
+              "Earnings Per Share (EPS)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 11,
+          "headers": [],
+          "rows": [
+            [
+              "Cash & Cash Equivalents",
+              "n/a"
+            ],
+            [
+              "Total Debt",
+              "n/a"
+            ],
+            [
+              "Net Cash",
+              "n/a"
+            ],
+            [
+              "Net Cash Per Share",
+              "n/a"
+            ],
+            [
+              "Equity (Book Value)",
+              "n/a"
+            ],
+            [
+              "Book Value Per Share",
+              "n/a"
+            ],
+            [
+              "Working Capital",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 12,
+          "headers": [],
+          "rows": [
+            [
+              "Operating Cash Flow",
+              "n/a"
+            ],
+            [
+              "Capital Expenditures",
+              "n/a"
+            ],
+            [
+              "Depreciation & Amortization",
+              "n/a"
+            ],
+            [
+              "Net Borrowing",
+              "n/a"
+            ],
+            [
+              "Free Cash Flow",
+              "n/a"
+            ],
+            [
+              "FCF Per Share",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 13,
+          "headers": [],
+          "rows": [
+            [
+              "Gross Margin",
+              "n/a"
+            ],
+            [
+              "Operating Margin",
+              "n/a"
+            ],
+            [
+              "Pretax Margin",
+              "n/a"
+            ],
+            [
+              "Profit Margin",
+              "n/a"
+            ],
+            [
+              "EBITDA Margin",
+              "n/a"
+            ],
+            [
+              "EBIT Margin",
+              "n/a"
+            ],
+            [
+              "FCF Margin",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 14,
+          "headers": [],
+          "rows": [
+            [
+              "Dividend Per Share",
+              "0.15"
+            ],
+            [
+              "Dividend Yield",
+              "7.75%"
+            ],
+            [
+              "Dividend Growth (YoY)",
+              "n/a"
+            ],
+            [
+              "Years of Dividend Growth",
+              "n/a"
+            ],
+            [
+              "Payout Ratio",
+              "n/a"
+            ],
+            [
+              "Buyback Yield",
+              "n/a"
+            ],
+            [
+              "Shareholder Yield",
+              "7.75%"
+            ],
+            [
+              "Earnings Yield",
+              "n/a"
+            ],
+            [
+              "FCF Yield",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 15,
+          "headers": [],
+          "rows": [
+            [
+              "Lynch Fair Value",
+              "n/a"
+            ],
+            [
+              "Lynch Upside",
+              "n/a"
+            ],
+            [
+              "Graham Number",
+              "n/a"
+            ],
+            [
+              "Graham Upside",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 16,
+          "headers": [],
+          "rows": [
+            [
+              "Last Split Date",
+              "n/a"
+            ],
+            [
+              "Split Type",
+              "n/a"
+            ],
+            [
+              "Split Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 17,
+          "headers": [],
+          "rows": [
+            [
+              "Altman Z-Score",
+              "n/a"
+            ],
+            [
+              "Piotroski F-Score",
+              "n/a"
+            ]
+          ]
+        }
+      ]
+    },
+    "market_cap": {
+      "url": "https://stockanalysis.com/quote/bul/VINA/market-cap/",
+      "section": "market_cap",
+      "scraped_at": "2026-08-16T09:47:28.527191",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Market Cap",
+            "% Change"
+          ],
+          "rows": [
+            [
+              "Aug 12, 2026",
+              "19.44M",
+              "7.83%"
+            ],
+            [
+              "Dec 16, 2025",
+              "18.03M",
+              "135.29%"
+            ],
+            [
+              "Dec 19, 2024",
+              "7.66M",
+              "91.25%"
+            ],
+            [
+              "Dec 8, 2023",
+              "4.01M",
+              "205.34%"
+            ],
+            [
+              "Jul 22, 2021",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Company",
+            "Market Cap"
+          ],
+          "rows": [
+            [
+              "Etropal AD",
+              "25.50M"
+            ],
+            [
+              "Severcoop Gamza Holding AD",
+              "24.58M"
+            ],
+            [
+              "Port Fleet 99 AD",
+              "23.20M"
+            ],
+            [
+              "Zarneni Hrani Bulgaria AD",
+              "22.63M"
+            ],
+            [
+              "Lavena AD",
+              "22.35M"
+            ],
+            [
+              "Bulgarian River Shipping J.S.Co.",
+              "21.54M"
+            ],
+            [
+              "Synergon Holding AD",
+              "18.34M"
+            ],
+            [
+              "Petrol AD",
+              "17.87M"
+            ]
+          ]
+        }
+      ]
+    },
+    "revenue": {
+      "error": "Failed to load revenue",
+      "url": "https://stockanalysis.com/quote/bul/VINA/revenue/"
+    },
+    "profile": {
+      "url": "https://stockanalysis.com/quote/bul/VINA/company/",
+      "scraped_at": "2026-08-16T09:47:42.315791",
+      "description": "RES Invest Holding AD engages in the production and sale of wines.",
+      "company_details": {
+        "Country": "Bulgaria",
+        "Founded": "1947",
+        "Industry": "Wines, Brandy, and Brandy Spirits",
+        "Phone": "359 33 16 22 40",
+        "Website": "mavrud.com",
+        "Ticker Symbol": "VINA",
+        "Exchange": "Bulgarian Stock Exchange",
+        "Reporting Currency": "BGN",
+        "SIC Code": "2084"
+      }
+    },
+    "history": {
+      "url": "https://stockanalysis.com/quote/bul/VINA/history/",
+      "section": "history",
+      "scraped_at": "2026-08-16T09:47:49.823210",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Open",
+            "High",
+            "Low",
+            "Close",
+            "Adj. Close",
+            "Change",
+            "Volume"
+          ],
+          "rows": [
+            [
+              "Aug 12, 2026",
+              "1.00",
+              "1.01",
+              "1.00",
+              "1.01",
+              "1.01",
+              "5.21%",
+              "498,750"
+            ],
+            [
+              "Aug 7, 2026",
+              "0.94",
+              "0.96",
+              "0.94",
+              "0.96",
+              "0.96",
+              "-12.73%",
+              "150"
+            ],
+            [
+              "Aug 5, 2026",
+              "1.10",
+              "1.10",
+              "1.10",
+              "1.10",
+              "1.10",
+              "-",
+              "2,500"
+            ],
+            [
+              "Aug 4, 2026",
+              "1.10",
+              "1.10",
+              "1.10",
+              "1.10",
+              "1.10",
+              "-",
+              "5,900"
+            ],
+            [
+              "Aug 3, 2026",
+              "1.10",
+              "1.10",
+              "1.10",
+              "1.10",
+              "1.10",
+              "-",
+              "2,000"
+            ],
+            [
+              "Jul 30, 2026",
+              "1.10",
+              "1.10",
+              "1.10",
+              "1.10",
+              "1.10",
+              "-4.35%",
+              "4,800"
+            ],
+            [
+              "Jul 24, 2026",
+              "1.10",
+              "1.15",
+              "1.10",
+              "1.15",
+              "1.15",
+              "-",
+              "5,300"
+            ],
+            [
+              "Jul 23, 2026",
+              "1.15",
+              "1.15",
+              "1.15",
+              "1.15",
+              "1.15",
+              "4.55%",
+              "12,400"
+            ],
+            [
+              "Jul 22, 2026",
+              "1.08",
+              "1.10",
+              "1.08",
+              "1.10",
+              "1.10",
+              "2.80%",
+              "1,757"
+            ],
+            [
+              "Jul 21, 2026",
+              "1.07",
+              "1.07",
+              "1.07",
+              "1.07",
+              "1.07",
+              "16.09%",
+              "250"
+            ],
+            [
+              "Jul 10, 2026",
+              "1.00",
+              "1.10",
+              "1.00",
+              "1.00",
+              "0.92",
+              "-37.50%",
+              "449,599"
+            ],
+            [
+              "Jul 7, 2026",
+              "1.60",
+              "1.60",
+              "1.60",
+              "1.60",
+              "1.47",
+              "33.33%",
+              "495"
+            ],
+            [
+              "Jun 18, 2026",
+              "1.20",
+              "1.20",
+              "1.20",
+              "1.20",
+              "1.11",
+              "-25.00%",
+              "695"
+            ],
+            [
+              "May 15, 2026",
+              "1.60",
+              "1.60",
+              "1.60",
+              "1.60",
+              "1.47",
+              "-",
+              "46"
+            ],
+            [
+              "May 14, 2026",
+              "1.60",
+              "1.60",
+              "1.60",
+              "1.60",
+              "1.47",
+              "-19.60%",
+              "62,854"
+            ],
+            [
+              "May 11, 2026",
+              "1.99",
+              "1.99",
+              "1.99",
+              "1.99",
+              "1.83",
+              "32.67%",
+              "35"
+            ],
+            [
+              "May 7, 2026",
+              "1.50",
+              "1.50",
+              "1.50",
+              "1.50",
+              "1.38",
+              "60.43%",
+              "1,000"
+            ],
+            [
+              "May 5, 2026",
+              "0.94",
+              "0.94",
+              "0.94",
+              "0.94",
+              "0.86",
+              "-",
+              "3,000"
+            ],
+            [
+              "Apr 16, 2026",
+              "0.94",
+              "0.94",
+              "0.94",
+              "0.94",
+              "0.86",
+              "-",
+              "200"
+            ],
+            [
+              "Mar 9, 2026",
+              "0.94",
+              "0.94",
+              "0.94",
+              "0.94",
+              "0.86",
+              "-",
+              "624,500"
+            ],
+            [
+              "Mar 4, 2026",
+              "0.94",
+              "0.94",
+              "0.94",
+              "0.94",
+              "0.86",
+              "10.00%",
+              "1,800,000"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "exchange_name": "Bulgarian Stock Exchange",
+  "country": "Bulgaria"
+}

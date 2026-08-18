@@ -1,0 +1,706 @@
+{
+  "symbol": "GRNT",
+  "exchange_code": "MOEX",
+  "company_name": "City Innovative Technologies",
+  "main_url": "https://stockanalysis.com/quote/moex/GRNT/",
+  "scraped_at": "2026-08-17T07:33:18.836879",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/moex/GRNT/",
+      "scraped_at": "2026-08-17T07:33:23.932526",
+      "company_name": "City Innovative Technologies (MOEX:GRNT)",
+      "price": "0.1880",
+      "key_stats": {
+        "Market Cap": "138.56M",
+        "Revenue (ttm)": "2.01B-16.0%",
+        "Net Income": "51.94M+181.6%",
+        "EPS": "0.12",
+        "Shares Out": "737.03M",
+        "PE Ratio": "1.58",
+        "Forward PE": "n/a",
+        "Dividend": "n/a",
+        "Ex-Dividend Date": "n/a",
+        "Volume": "1,958,900",
+        "Open": "0.1855",
+        "Previous Close": "0.1875",
+        "Day's Range": "0.1850 - 0.1890",
+        "52-Week Range": "0.1635 - 0.7000",
+        "Beta": "0.21",
+        "Analysts": "n/a",
+        "Price Target": "n/a",
+        "Earnings Date": "n/a"
+      }
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/moex/GRNT/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/moex/GRNT/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/moex/GRNT/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/moex/GRNT/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/moex/GRNT/financials/ratios/"
+    },
+    "statistics": {
+      "url": "https://stockanalysis.com/quote/moex/GRNT/statistics/",
+      "section": "statistics",
+      "scraped_at": "2026-08-17T07:34:24.760138",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [],
+          "rows": [
+            [
+              "Market Cap",
+              "138.56M"
+            ],
+            [
+              "Enterprise Value",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [],
+          "rows": [
+            [
+              "Earnings Date",
+              "n/a"
+            ],
+            [
+              "Ex-Dividend Date",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [],
+          "rows": [
+            [
+              "Current Share Class",
+              "737.03M"
+            ],
+            [
+              "Shares Outstanding",
+              "737.03M"
+            ],
+            [
+              "Shares Change (YoY)",
+              "n/a"
+            ],
+            [
+              "Shares Change (QoQ)",
+              "n/a"
+            ],
+            [
+              "Owned by Insiders (%)",
+              "n/a"
+            ],
+            [
+              "Owned by Institutions (%)",
+              "n/a"
+            ],
+            [
+              "Float",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [],
+          "rows": [
+            [
+              "PE Ratio",
+              "1.58"
+            ],
+            [
+              "Forward PE",
+              "n/a"
+            ],
+            [
+              "PS Ratio",
+              "0.07"
+            ],
+            [
+              "PB Ratio",
+              "0.13"
+            ],
+            [
+              "P/TBV Ratio",
+              "0.13"
+            ],
+            [
+              "P/FCF Ratio",
+              "2.61"
+            ],
+            [
+              "P/OCF Ratio",
+              "2.61"
+            ],
+            [
+              "PEG Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [],
+          "rows": [
+            [
+              "EV / Earnings",
+              "n/a"
+            ],
+            [
+              "EV / Sales",
+              "n/a"
+            ],
+            [
+              "EV / EBITDA",
+              "n/a"
+            ],
+            [
+              "EV / EBIT",
+              "n/a"
+            ],
+            [
+              "EV / FCF",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [],
+          "rows": [
+            [
+              "Current Ratio",
+              "2.79"
+            ],
+            [
+              "Quick Ratio",
+              "2.11"
+            ],
+            [
+              "Debt / Equity",
+              "0.03"
+            ],
+            [
+              "Debt / EBITDA",
+              "n/a"
+            ],
+            [
+              "Debt / FCF",
+              "0.52"
+            ],
+            [
+              "Interest Coverage",
+              "-5.13"
+            ]
+          ]
+        },
+        {
+          "table_index": 6,
+          "headers": [],
+          "rows": [
+            [
+              "Return on Equity (ROE)",
+              "n/a"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "n/a"
+            ],
+            [
+              "Return on Invested Capital (ROIC)",
+              "-11.53%"
+            ],
+            [
+              "Return on Capital Employed (ROCE)",
+              "-7.64%"
+            ],
+            [
+              "Weighted Average Cost of Capital (WACC)",
+              "12.11%"
+            ],
+            [
+              "Revenue Per Employee",
+              "n/a"
+            ],
+            [
+              "Profits Per Employee",
+              "n/a"
+            ],
+            [
+              "Employee Count",
+              "n/a"
+            ],
+            [
+              "Asset Turnover",
+              "n/a"
+            ],
+            [
+              "Inventory Turnover",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 7,
+          "headers": [],
+          "rows": [
+            [
+              "Income Tax",
+              "26.18M"
+            ],
+            [
+              "Effective Tax Rate",
+              "20.22%"
+            ]
+          ]
+        },
+        {
+          "table_index": 8,
+          "headers": [],
+          "rows": [
+            [
+              "Beta (5Y)",
+              "0.21"
+            ],
+            [
+              "52-Week Price Change",
+              "-54.81%"
+            ],
+            [
+              "50-Day Moving Average",
+              "0.22"
+            ],
+            [
+              "200-Day Moving Average",
+              "0.31"
+            ],
+            [
+              "Relative Strength Index (RSI)",
+              "30.52"
+            ],
+            [
+              "Average Volume (20 Days)",
+              "10,616,930"
+            ]
+          ]
+        },
+        {
+          "table_index": 9,
+          "headers": [],
+          "rows": [
+            [
+              "Short Interest",
+              "n/a"
+            ],
+            [
+              "Short Previous Month",
+              "n/a"
+            ],
+            [
+              "Short % of Shares Out",
+              "n/a"
+            ],
+            [
+              "Short % of Float",
+              "n/a"
+            ],
+            [
+              "Short Ratio (days to cover)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 10,
+          "headers": [],
+          "rows": [
+            [
+              "Revenue",
+              "2.01B"
+            ],
+            [
+              "Gross Profit",
+              "214.61M"
+            ],
+            [
+              "Operating Income",
+              "-80.98M"
+            ],
+            [
+              "Pretax Income",
+              "129.48M"
+            ],
+            [
+              "Net Income",
+              "51.94M"
+            ],
+            [
+              "EBITDA",
+              "n/a"
+            ],
+            [
+              "EBIT",
+              "-80.98M"
+            ],
+            [
+              "Earnings Per Share (EPS)",
+              "0.12"
+            ]
+          ]
+        },
+        {
+          "table_index": 11,
+          "headers": [],
+          "rows": [
+            [
+              "Cash & Cash Equivalents",
+              "512.12M"
+            ],
+            [
+              "Total Debt",
+              "27.64M"
+            ],
+            [
+              "Net Cash",
+              "484.48M"
+            ],
+            [
+              "Net Cash Per Share",
+              "0.66"
+            ],
+            [
+              "Equity (Book Value)",
+              "1.04B"
+            ],
+            [
+              "Book Value Per Share",
+              "2.39"
+            ],
+            [
+              "Working Capital",
+              "1.03B"
+            ]
+          ]
+        },
+        {
+          "table_index": 12,
+          "headers": [],
+          "rows": [
+            [
+              "Operating Cash Flow",
+              "53.11M"
+            ],
+            [
+              "Capital Expenditures",
+              "n/a"
+            ],
+            [
+              "Depreciation & Amortization",
+              "n/a"
+            ],
+            [
+              "Net Borrowing",
+              "20.34M"
+            ],
+            [
+              "Free Cash Flow",
+              "53.11M"
+            ],
+            [
+              "FCF Per Share",
+              "0.07"
+            ]
+          ]
+        },
+        {
+          "table_index": 13,
+          "headers": [],
+          "rows": [
+            [
+              "Gross Margin",
+              "10.69%"
+            ],
+            [
+              "Operating Margin",
+              "-4.03%"
+            ],
+            [
+              "Pretax Margin",
+              "6.45%"
+            ],
+            [
+              "Profit Margin",
+              "2.59%"
+            ],
+            [
+              "EBITDA Margin",
+              "n/a"
+            ],
+            [
+              "EBIT Margin",
+              "-4.03%"
+            ],
+            [
+              "FCF Margin",
+              "2.65%"
+            ]
+          ]
+        },
+        {
+          "table_index": 14,
+          "headers": [],
+          "rows": [
+            [
+              "Dividend Per Share",
+              "n/a"
+            ],
+            [
+              "Dividend Yield",
+              "n/a"
+            ],
+            [
+              "Dividend Growth (YoY)",
+              "n/a"
+            ],
+            [
+              "Years of Dividend Growth",
+              "n/a"
+            ],
+            [
+              "Payout Ratio",
+              "31.73%"
+            ],
+            [
+              "Buyback Yield",
+              "n/a"
+            ],
+            [
+              "Shareholder Yield",
+              "n/a"
+            ],
+            [
+              "Earnings Yield",
+              "37.48%"
+            ],
+            [
+              "FCF Yield",
+              "38.33%"
+            ]
+          ]
+        },
+        {
+          "table_index": 15,
+          "headers": [],
+          "rows": [
+            [
+              "Lynch Fair Value",
+              "Upgrade"
+            ],
+            [
+              "Lynch Upside",
+              "Upgrade"
+            ],
+            [
+              "Graham Number",
+              "Upgrade"
+            ],
+            [
+              "Graham Upside",
+              "Upgrade"
+            ]
+          ]
+        },
+        {
+          "table_index": 16,
+          "headers": [],
+          "rows": [
+            [
+              "Last Split Date",
+              "n/a"
+            ],
+            [
+              "Split Type",
+              "n/a"
+            ],
+            [
+              "Split Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 17,
+          "headers": [],
+          "rows": [
+            [
+              "Altman Z-Score",
+              "2.29"
+            ],
+            [
+              "Piotroski F-Score",
+              "3"
+            ]
+          ]
+        }
+      ]
+    },
+    "market_cap": {
+      "url": "https://stockanalysis.com/quote/moex/GRNT/market-cap/",
+      "section": "market_cap",
+      "scraped_at": "2026-08-17T07:34:29.234438",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Market Cap",
+            "% Change"
+          ],
+          "rows": [
+            [
+              "Jul 8, 2022",
+              "138.56M",
+              "-46.59%"
+            ],
+            [
+              "Dec 30, 2021",
+              "259.43M",
+              "-29.74%"
+            ],
+            [
+              "Dec 30, 2020",
+              "369.25M",
+              "71.39%"
+            ],
+            [
+              "Dec 30, 2019",
+              "215.44M",
+              "-24.30%"
+            ],
+            [
+              "Dec 29, 2018",
+              "284.59M",
+              "-49.50%"
+            ],
+            [
+              "Dec 29, 2017",
+              "563.52M",
+              "122.33%"
+            ],
+            [
+              "Dec 30, 2016",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Feb 26, 2016",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        }
+      ]
+    },
+    "revenue": {
+      "url": "https://stockanalysis.com/quote/moex/GRNT/revenue/",
+      "section": "revenue",
+      "scraped_at": "2026-08-17T07:34:33.625017",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year End",
+            "Revenue",
+            "Change",
+            "Growth"
+          ],
+          "rows": [
+            [
+              "Dec 31, 2019",
+              "1.99B",
+              "-242.63M",
+              "-10.89%"
+            ],
+            [
+              "Dec 31, 2018",
+              "2.23B",
+              "177.00M",
+              "8.63%"
+            ],
+            [
+              "Dec 31, 2017",
+              "2.05B",
+              "1.05B",
+              "103.92%"
+            ],
+            [
+              "Dec 31, 2016",
+              "1.01B",
+              "669.34M",
+              "198.65%"
+            ],
+            [
+              "Dec 31, 2015",
+              "336.94M",
+              "302.37M",
+              "874.52%"
+            ],
+            [
+              "Dec 31, 2014",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2013",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "url": "https://stockanalysis.com/quote/moex/GRNT/company/",
+      "scraped_at": "2026-08-17T07:34:58.054394",
+      "description": "Public Joint Stock Company \"City Innovative Technologies\", a multi-sector holding company, provides housing and communal services in Russia.",
+      "company_details": {
+        "Country": "Russia",
+        "Founded": "1994",
+        "Industry": "Multi-Sector Holdings",
+        "Phone": "7 8126 46 70 23",
+        "Website": "paogit.ru",
+        "Ticker Symbol": "GRNT",
+        "Exchange": "Moscow Stock Exchange",
+        "Fiscal Year": "January - December",
+        "Reporting Currency": "RUB",
+        "SIC Code": "9998"
+      }
+    },
+    "history": {
+      "error": "Failed to load history",
+      "url": "https://stockanalysis.com/quote/moex/GRNT/history/"
+    }
+  },
+  "exchange_name": "Moscow Stock Exchange",
+  "country": "Russia"
+}

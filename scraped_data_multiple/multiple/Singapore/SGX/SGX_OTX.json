@@ -1,0 +1,55 @@
+{
+  "symbol": "OTX",
+  "exchange_code": "SGX",
+  "company_name": "Medinex Limited",
+  "main_url": "https://stockanalysis.com/quote/sgx/OTX/",
+  "scraped_at": "2026-08-15T13:41:15.366872",
+  "sections": {
+    "overview": {
+      "error": "Failed",
+      "url": "https://stockanalysis.com/quote/sgx/OTX/"
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/sgx/OTX/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/sgx/OTX/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/sgx/OTX/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/sgx/OTX/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/sgx/OTX/financials/ratios/"
+    },
+    "statistics": {
+      "error": "Failed to load statistics",
+      "url": "https://stockanalysis.com/quote/sgx/OTX/statistics/"
+    },
+    "market_cap": {
+      "error": "Failed to load market_cap",
+      "url": "https://stockanalysis.com/quote/sgx/OTX/market-cap/"
+    },
+    "revenue": {
+      "error": "Failed to load revenue",
+      "url": "https://stockanalysis.com/quote/sgx/OTX/revenue/"
+    },
+    "profile": {
+      "error": "Failed",
+      "url": "https://stockanalysis.com/quote/sgx/OTX/company/"
+    },
+    "history": {
+      "error": "Failed to load history",
+      "url": "https://stockanalysis.com/quote/sgx/OTX/history/"
+    }
+  },
+  "exchange_name": "Singapore Exchange",
+  "country": "Singapore"
+}

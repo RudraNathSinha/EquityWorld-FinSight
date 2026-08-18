@@ -1,0 +1,2434 @@
+{
+  "symbol": "TBL",
+  "exchange_code": "GHSE",
+  "company_name": "Trust Bank Limited",
+  "main_url": "https://stockanalysis.com/quote/ghse/TBL/",
+  "scraped_at": "2026-08-14T17:00:04.287605",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/ghse/TBL/",
+      "scraped_at": "2026-08-14T17:00:07.637788",
+      "company_name": "Trust Bank Limited (GHSE:TBL)",
+      "price": "1.200",
+      "key_stats": {
+        "Market Cap": "480.00M+20.0%",
+        "Revenue (ttm)": "217.51M+1.7%",
+        "Net Income": "45.93M-31.2%",
+        "EPS": "0.11-65.6%",
+        "Shares Out": "400.00M",
+        "PE Ratio": "10.45",
+        "Forward PE": "n/a",
+        "Dividend": "0.15 (12.27%)",
+        "Ex-Dividend Date": "n/a",
+        "Volume": "4",
+        "Open": "1.200",
+        "Previous Close": "1.200",
+        "Day's Range": "1.200 - 1.200",
+        "52-Week Range": "1.056 - 1.200",
+        "Beta": "0.20",
+        "Analysts": "n/a",
+        "Price Target": "n/a",
+        "Earnings Date": "Oct 20, 2026"
+      }
+    },
+    "financials": {
+      "url": "https://stockanalysis.com/quote/ghse/TBL/financials/",
+      "section": "financials",
+      "scraped_at": "2026-08-14T17:00:15.417839",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Jun '26Jun 30, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "RevenueRevenue Growth",
+              "1,411",
+              "1,418",
+              "1,252",
+              "1,016",
+              "914.93",
+              "678.06"
+            ],
+            [
+              "Revenue Growth",
+              "1.71%",
+              "13.19%",
+              "23.27%",
+              "11.05%",
+              "34.93%",
+              "10.38%"
+            ],
+            [
+              "Net IncomeNet Income Growth",
+              "297.93",
+              "350.44",
+              "340.05",
+              "258.91",
+              "248.25",
+              "149.59"
+            ],
+            [
+              "Earnings Per ShareEPS Growth",
+              "0.75",
+              "0.88",
+              "0.37",
+              "1.29",
+              "0.75",
+              "0.75"
+            ],
+            [
+              "EPS Growth",
+              "-65.61%",
+              "134.27%",
+              "-71.01%",
+              "72.48%",
+              "0%",
+              "48.42%"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Jun '26Jun 30, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Cash & InvestmentsCash & Investments Growth",
+              "4,186",
+              "3,821",
+              "563.1",
+              "2,001",
+              "2,817",
+              "3,564"
+            ],
+            [
+              "Total DebtTotal Debt Growth",
+              "6.03",
+              "6.03",
+              "409.22",
+              "3.82",
+              "3.44",
+              "50.16"
+            ],
+            [
+              "Net Cash (Debt)Net Cash Growth",
+              "4,180",
+              "3,814",
+              "153.87",
+              "1,997",
+              "2,814",
+              "3,514"
+            ],
+            [
+              "Net Cash Growth",
+              "-",
+              "2378.98%",
+              "-92.30%",
+              "-29.02%",
+              "-19.93%",
+              "-40.40%"
+            ],
+            [
+              "Net Cash Per ShareNet Cash Per Share Growth",
+              "10.46",
+              "9.54",
+              "0.38",
+              "9.99",
+              "14.07",
+              "17.57"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Jun '26Jun 30, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Operating Cash FlowOperating Cash Flow Growth",
+              "-130.5",
+              "2,181",
+              "-1,897",
+              "18.49",
+              "-815.36",
+              "-316.39"
+            ],
+            [
+              "Capital ExpendituresCapEx Growth",
+              "-99.58",
+              "-173.48",
+              "-142.24",
+              "-187.22",
+              "-84.36",
+              "-36.38"
+            ],
+            [
+              "Free Cash FlowFree Cash Flow Growth",
+              "-230.08",
+              "2,007",
+              "-2,039",
+              "-168.73",
+              "-899.72",
+              "-352.76"
+            ],
+            [
+              "Free Cash Flow Growth",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Jun '26Jun 30, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Profit Margin",
+              "21.12%",
+              "24.72%",
+              "27.15%",
+              "25.48%",
+              "27.13%",
+              "22.06%"
+            ],
+            [
+              "FCF Margin",
+              "-16.31%",
+              "141.60%",
+              "-162.80%",
+              "-16.61%",
+              "-98.34%",
+              "-52.02%"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Aug '26Aug 14, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Dividend Per ShareDividend Per Share Growth",
+              "0.147",
+              "0.950",
+              "0.850",
+              "0.750",
+              "0.750",
+              "0.550"
+            ],
+            [
+              "Dividend Per Share Growth",
+              "-22.01%",
+              "11.77%",
+              "13.33%",
+              "0%",
+              "36.36%",
+              "37.50%"
+            ],
+            [
+              "Dividend Yield",
+              "12.27%",
+              "11.66%",
+              "25.54%",
+              "22.35%",
+              "23.04%",
+              "41.17%"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Aug '26Aug 14, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "PE Ratio",
+              "10.45",
+              "9.69",
+              "2.39",
+              "3.57",
+              "4.10",
+              "3.96"
+            ],
+            [
+              "P/FCF Ratio",
+              "-",
+              "1.69",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "PS Ratio",
+              "2.21",
+              "2.40",
+              "0.65",
+              "0.91",
+              "1.11",
+              "0.88"
+            ]
+          ]
+        }
+      ]
+    },
+    "income_statement": {
+      "url": "https://stockanalysis.com/quote/ghse/TBL/financials/",
+      "section": "income_statement",
+      "scraped_at": "2026-08-14T17:00:23.472232",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Jun '26Jun 30, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "RevenueRevenue Growth",
+              "1,411",
+              "1,418",
+              "1,252",
+              "1,016",
+              "914.93",
+              "678.06"
+            ],
+            [
+              "Revenue Growth",
+              "1.71%",
+              "13.19%",
+              "23.27%",
+              "11.05%",
+              "34.93%",
+              "10.38%"
+            ],
+            [
+              "Net IncomeNet Income Growth",
+              "297.93",
+              "350.44",
+              "340.05",
+              "258.91",
+              "248.25",
+              "149.59"
+            ],
+            [
+              "Earnings Per ShareEPS Growth",
+              "0.75",
+              "0.88",
+              "0.37",
+              "1.29",
+              "0.75",
+              "0.75"
+            ],
+            [
+              "EPS Growth",
+              "-65.61%",
+              "134.27%",
+              "-71.01%",
+              "72.48%",
+              "0%",
+              "48.42%"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Jun '26Jun 30, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Cash & InvestmentsCash & Investments Growth",
+              "4,186",
+              "3,821",
+              "563.1",
+              "2,001",
+              "2,817",
+              "3,564"
+            ],
+            [
+              "Total DebtTotal Debt Growth",
+              "6.03",
+              "6.03",
+              "409.22",
+              "3.82",
+              "3.44",
+              "50.16"
+            ],
+            [
+              "Net Cash (Debt)Net Cash Growth",
+              "4,180",
+              "3,814",
+              "153.87",
+              "1,997",
+              "2,814",
+              "3,514"
+            ],
+            [
+              "Net Cash Growth",
+              "-",
+              "2378.98%",
+              "-92.30%",
+              "-29.02%",
+              "-19.93%",
+              "-40.40%"
+            ],
+            [
+              "Net Cash Per ShareNet Cash Per Share Growth",
+              "10.46",
+              "9.54",
+              "0.38",
+              "9.99",
+              "14.07",
+              "17.57"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Jun '26Jun 30, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Operating Cash FlowOperating Cash Flow Growth",
+              "-130.5",
+              "2,181",
+              "-1,897",
+              "18.49",
+              "-815.36",
+              "-316.39"
+            ],
+            [
+              "Capital ExpendituresCapEx Growth",
+              "-99.58",
+              "-173.48",
+              "-142.24",
+              "-187.22",
+              "-84.36",
+              "-36.38"
+            ],
+            [
+              "Free Cash FlowFree Cash Flow Growth",
+              "-230.08",
+              "2,007",
+              "-2,039",
+              "-168.73",
+              "-899.72",
+              "-352.76"
+            ],
+            [
+              "Free Cash Flow Growth",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Jun '26Jun 30, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Profit Margin",
+              "21.12%",
+              "24.72%",
+              "27.15%",
+              "25.48%",
+              "27.13%",
+              "22.06%"
+            ],
+            [
+              "FCF Margin",
+              "-16.31%",
+              "141.60%",
+              "-162.80%",
+              "-16.61%",
+              "-98.34%",
+              "-52.02%"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Aug '26Aug 14, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Dividend Per ShareDividend Per Share Growth",
+              "0.147",
+              "0.950",
+              "0.850",
+              "0.750",
+              "0.750",
+              "0.550"
+            ],
+            [
+              "Dividend Per Share Growth",
+              "-22.01%",
+              "11.77%",
+              "13.33%",
+              "0%",
+              "36.36%",
+              "37.50%"
+            ],
+            [
+              "Dividend Yield",
+              "12.27%",
+              "11.66%",
+              "25.54%",
+              "22.35%",
+              "23.04%",
+              "41.17%"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Aug '26Aug 14, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "PE Ratio",
+              "10.45",
+              "9.69",
+              "2.39",
+              "3.57",
+              "4.10",
+              "3.96"
+            ],
+            [
+              "P/FCF Ratio",
+              "-",
+              "1.69",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "PS Ratio",
+              "2.21",
+              "2.40",
+              "0.65",
+              "0.91",
+              "1.11",
+              "0.88"
+            ]
+          ]
+        }
+      ]
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/ghse/TBL/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/ghse/TBL/cash-flow-statement/"
+    },
+    "ratios": {
+      "url": "https://stockanalysis.com/quote/ghse/TBL/financials/ratios/",
+      "section": "ratios",
+      "scraped_at": "2026-08-14T17:00:43.519016",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Jul '26Jul 30, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Market Capitalization",
+              "480",
+              "480",
+              "166",
+              "164",
+              "160",
+              "68"
+            ],
+            [
+              "Market Cap Growth",
+              "20.00%",
+              "189.16%",
+              "1.22%",
+              "2.50%",
+              "135.29%",
+              "0%"
+            ],
+            [
+              "Last Close Price",
+              "1.20",
+              "1.15",
+              "0.68",
+              "0.60",
+              "0.51",
+              "0.15"
+            ],
+            [
+              "PE Ratio",
+              "10.45",
+              "9.69",
+              "2.39",
+              "3.57",
+              "4.10",
+              "3.96"
+            ],
+            [
+              "PS Ratio",
+              "2.21",
+              "2.40",
+              "0.65",
+              "0.91",
+              "1.11",
+              "0.88"
+            ],
+            [
+              "PB Ratio",
+              "1.58",
+              "1.93",
+              "0.52",
+              "0.68",
+              "0.85",
+              "0.54"
+            ],
+            [
+              "P/FCF Ratio",
+              "-",
+              "1.69",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "P/OCF Ratio",
+              "-",
+              "1.56",
+              "-",
+              "50.01",
+              "-",
+              "-"
+            ],
+            [
+              "Debt / Equity Ratio",
+              "0.00",
+              "0.00",
+              "0.26",
+              "0.00",
+              "0.00",
+              "0.05"
+            ],
+            [
+              "Debt / FCF Ratio",
+              "-",
+              "0.00",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "Net Debt / Equity Ratio",
+              "-2.12",
+              "-2.17",
+              "-0.10",
+              "-1.47",
+              "-2.36",
+              "-3.22"
+            ],
+            [
+              "Net Debt / FCF Ratio",
+              "18.17",
+              "-1.90",
+              "0.08",
+              "11.84",
+              "3.13",
+              "9.96"
+            ],
+            [
+              "Return on Equity (ROE)",
+              "15.83%",
+              "21.00%",
+              "23.19%",
+              "20.34%",
+              "21.77%",
+              "14.95%"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "2.00%",
+              "2.54%",
+              "2.79%",
+              "2.35%",
+              "2.41%",
+              "1.51%"
+            ],
+            [
+              "Earnings Yield",
+              "9.57%",
+              "10.32%",
+              "41.77%",
+              "27.99%",
+              "24.44%",
+              "25.83%"
+            ],
+            [
+              "FCF Yield",
+              "-7.39%",
+              "59.11%",
+              "-250.48%",
+              "-18.24%",
+              "-88.46%",
+              "-59.49%"
+            ],
+            [
+              "Dividend Yield",
+              "12.27%",
+              "11.66%",
+              "25.54%",
+              "22.35%",
+              "23.04%",
+              "41.17%"
+            ],
+            [
+              "Payout Ratio",
+              "60.40%",
+              "51.35%",
+              "44.01%",
+              "45.80%",
+              "60.33%",
+              "65.27%"
+            ],
+            [
+              "Buyback Yield / Dilution",
+              "-100.01%",
+              "-",
+              "-100.00%",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "Total Shareholder Return",
+              "-87.74%",
+              "11.66%",
+              "-74.47%",
+              "22.35%",
+              "23.04%",
+              "41.17%"
+            ]
+          ]
+        }
+      ]
+    },
+    "statistics": {
+      "url": "https://stockanalysis.com/quote/ghse/TBL/statistics/",
+      "section": "statistics",
+      "scraped_at": "2026-08-14T17:00:51.963493",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [],
+          "rows": [
+            [
+              "Market Cap",
+              "480.00M"
+            ],
+            [
+              "Enterprise Value",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [],
+          "rows": [
+            [
+              "Earnings Date",
+              "Oct 20, 2026"
+            ],
+            [
+              "Ex-Dividend Date",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [],
+          "rows": [
+            [
+              "Current Share Class",
+              "400.00M"
+            ],
+            [
+              "Shares Outstanding",
+              "400.00M"
+            ],
+            [
+              "Shares Change (YoY)",
+              "+100.01%"
+            ],
+            [
+              "Shares Change (QoQ)",
+              "-0.62%"
+            ],
+            [
+              "Owned by Insiders (%)",
+              "2.65%"
+            ],
+            [
+              "Owned by Institutions (%)",
+              "11.06%"
+            ],
+            [
+              "Float",
+              "341.02M"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [],
+          "rows": [
+            [
+              "PE Ratio",
+              "10.45"
+            ],
+            [
+              "Forward PE",
+              "n/a"
+            ],
+            [
+              "PS Ratio",
+              "2.21"
+            ],
+            [
+              "PB Ratio",
+              "1.58"
+            ],
+            [
+              "P/TBV Ratio",
+              "1.68"
+            ],
+            [
+              "P/FCF Ratio",
+              "n/a"
+            ],
+            [
+              "P/OCF Ratio",
+              "n/a"
+            ],
+            [
+              "PEG Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [],
+          "rows": [
+            [
+              "EV / Earnings",
+              "n/a"
+            ],
+            [
+              "EV / Sales",
+              "n/a"
+            ],
+            [
+              "EV / EBITDA",
+              "n/a"
+            ],
+            [
+              "EV / EBIT",
+              "n/a"
+            ],
+            [
+              "EV / FCF",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [],
+          "rows": [
+            [
+              "Current Ratio",
+              "n/a"
+            ],
+            [
+              "Quick Ratio",
+              "n/a"
+            ],
+            [
+              "Debt / Equity",
+              "n/a"
+            ],
+            [
+              "Debt / EBITDA",
+              "n/a"
+            ],
+            [
+              "Debt / FCF",
+              "-0.03"
+            ],
+            [
+              "Interest Coverage",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 6,
+          "headers": [],
+          "rows": [
+            [
+              "Return on Equity (ROE)",
+              "15.84%"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "2.00%"
+            ],
+            [
+              "Return on Invested Capital (ROIC)",
+              "n/a"
+            ],
+            [
+              "Return on Capital Employed (ROCE)",
+              "n/a"
+            ],
+            [
+              "Weighted Average Cost of Capital (WACC)",
+              "5.36%"
+            ],
+            [
+              "Revenue Per Employee",
+              "508,200"
+            ],
+            [
+              "Profits Per Employee",
+              "107,311"
+            ],
+            [
+              "Employee Count",
+              "428"
+            ],
+            [
+              "Asset Turnover",
+              "n/a"
+            ],
+            [
+              "Inventory Turnover",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 7,
+          "headers": [],
+          "rows": [
+            [
+              "Income Tax",
+              "18.68M"
+            ],
+            [
+              "Effective Tax Rate",
+              "28.91%"
+            ]
+          ]
+        },
+        {
+          "table_index": 8,
+          "headers": [],
+          "rows": [
+            [
+              "Beta (5Y)",
+              "0.20"
+            ],
+            [
+              "52-Week Price Change",
+              "+20.00%"
+            ],
+            [
+              "50-Day Moving Average",
+              "0.70"
+            ],
+            [
+              "200-Day Moving Average",
+              "0.39"
+            ],
+            [
+              "Relative Strength Index (RSI)",
+              "99.31"
+            ],
+            [
+              "Average Volume (20 Days)",
+              "1,815"
+            ]
+          ]
+        },
+        {
+          "table_index": 9,
+          "headers": [],
+          "rows": [
+            [
+              "Short Interest",
+              "n/a"
+            ],
+            [
+              "Short Previous Month",
+              "n/a"
+            ],
+            [
+              "Short % of Shares Out",
+              "n/a"
+            ],
+            [
+              "Short % of Float",
+              "n/a"
+            ],
+            [
+              "Short Ratio (days to cover)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 10,
+          "headers": [],
+          "rows": [
+            [
+              "Revenue",
+              "217.51M"
+            ],
+            [
+              "Gross Profit",
+              "217.51M"
+            ],
+            [
+              "Operating Income",
+              "64.61M"
+            ],
+            [
+              "Pretax Income",
+              "64.61M"
+            ],
+            [
+              "Net Income",
+              "45.93M"
+            ],
+            [
+              "EBITDA",
+              "n/a"
+            ],
+            [
+              "EBIT",
+              "n/a"
+            ],
+            [
+              "Earnings Per Share (EPS)",
+              "0.11"
+            ]
+          ]
+        },
+        {
+          "table_index": 11,
+          "headers": [],
+          "rows": [
+            [
+              "Cash & Cash Equivalents",
+              "645.34M"
+            ],
+            [
+              "Total Debt",
+              "929,586"
+            ],
+            [
+              "Net Cash",
+              "644.41M"
+            ],
+            [
+              "Net Cash Per Share",
+              "1.61"
+            ],
+            [
+              "Equity (Book Value)",
+              "303.99M"
+            ],
+            [
+              "Book Value Per Share",
+              "0.76"
+            ],
+            [
+              "Working Capital",
+              "-626.66M"
+            ]
+          ]
+        },
+        {
+          "table_index": 12,
+          "headers": [],
+          "rows": [
+            [
+              "Operating Cash Flow",
+              "-20.12M"
+            ],
+            [
+              "Capital Expenditures",
+              "-15.35M"
+            ],
+            [
+              "Depreciation & Amortization",
+              "n/a"
+            ],
+            [
+              "Net Borrowing",
+              "n/a"
+            ],
+            [
+              "Free Cash Flow",
+              "-35.47M"
+            ],
+            [
+              "FCF Per Share",
+              "-0.09"
+            ]
+          ]
+        },
+        {
+          "table_index": 13,
+          "headers": [],
+          "rows": [
+            [
+              "Gross Margin",
+              "n/a"
+            ],
+            [
+              "Operating Margin",
+              "29.70%"
+            ],
+            [
+              "Pretax Margin",
+              "29.70%"
+            ],
+            [
+              "Profit Margin",
+              "21.12%"
+            ],
+            [
+              "EBITDA Margin",
+              "n/a"
+            ],
+            [
+              "EBIT Margin",
+              "n/a"
+            ],
+            [
+              "FCF Margin",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 14,
+          "headers": [],
+          "rows": [
+            [
+              "Dividend Per Share",
+              "0.15"
+            ],
+            [
+              "Dividend Yield",
+              "12.27%"
+            ],
+            [
+              "Dividend Growth (YoY)",
+              "-22.01%"
+            ],
+            [
+              "Years of Dividend Growth",
+              "n/a"
+            ],
+            [
+              "Payout Ratio",
+              "60.40%"
+            ],
+            [
+              "Buyback Yield",
+              "-100.01%"
+            ],
+            [
+              "Shareholder Yield",
+              "-87.74%"
+            ],
+            [
+              "Earnings Yield",
+              "9.57%"
+            ],
+            [
+              "FCF Yield",
+              "-7.39%"
+            ]
+          ]
+        },
+        {
+          "table_index": 15,
+          "headers": [],
+          "rows": [
+            [
+              "Lynch Fair Value",
+              "Upgrade"
+            ],
+            [
+              "Lynch Upside",
+              "Upgrade"
+            ],
+            [
+              "Graham Number",
+              "Upgrade"
+            ],
+            [
+              "Graham Upside",
+              "Upgrade"
+            ]
+          ]
+        },
+        {
+          "table_index": 16,
+          "headers": [],
+          "rows": [
+            [
+              "Last Split Date",
+              "Aug 22, 2011"
+            ],
+            [
+              "Split Type",
+              "Forward"
+            ],
+            [
+              "Split Ratio",
+              "3.33"
+            ]
+          ]
+        },
+        {
+          "table_index": 17,
+          "headers": [],
+          "rows": [
+            [
+              "Altman Z-Score",
+              "n/a"
+            ],
+            [
+              "Piotroski F-Score",
+              "2"
+            ]
+          ]
+        }
+      ]
+    },
+    "market_cap": {
+      "url": "https://stockanalysis.com/quote/ghse/TBL/market-cap/",
+      "section": "market_cap",
+      "scraped_at": "2026-08-14T17:00:58.497502",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Market Cap",
+            "% Change"
+          ],
+          "rows": [
+            [
+              "Jul 31, 2026",
+              "480.00M",
+              "-"
+            ],
+            [
+              "May 22, 2026",
+              "480.00M",
+              "-"
+            ],
+            [
+              "Apr 15, 2026",
+              "480.00M",
+              "-"
+            ],
+            [
+              "Apr 10, 2026",
+              "480.00M",
+              "-"
+            ],
+            [
+              "Feb 20, 2026",
+              "480.00M",
+              "-"
+            ],
+            [
+              "Jan 14, 2026",
+              "480.00M",
+              "-"
+            ],
+            [
+              "Nov 13, 2025",
+              "480.00M",
+              "9.09%"
+            ],
+            [
+              "Aug 14, 2025",
+              "440.00M",
+              "-"
+            ],
+            [
+              "Aug 11, 2025",
+              "440.00M",
+              "10.00%"
+            ],
+            [
+              "Jul 21, 2025",
+              "400.00M",
+              "-"
+            ],
+            [
+              "Jul 17, 2025",
+              "400.00M",
+              "9.89%"
+            ],
+            [
+              "May 8, 2025",
+              "364.00M",
+              "-"
+            ],
+            [
+              "Apr 23, 2025",
+              "364.00M",
+              "119.28%"
+            ],
+            [
+              "Oct 31, 2024",
+              "166.00M",
+              "-"
+            ],
+            [
+              "Oct 3, 2024",
+              "166.00M",
+              "-"
+            ],
+            [
+              "Aug 19, 2024",
+              "166.00M",
+              "1.22%"
+            ],
+            [
+              "Nov 10, 2023",
+              "164.00M",
+              "-"
+            ],
+            [
+              "Sep 7, 2023",
+              "164.00M",
+              "-"
+            ],
+            [
+              "May 8, 2023",
+              "164.00M",
+              "-"
+            ],
+            [
+              "Mar 28, 2023",
+              "164.00M",
+              "2.50%"
+            ],
+            [
+              "Mar 23, 2023",
+              "160.00M",
+              "-"
+            ],
+            [
+              "Mar 16, 2023",
+              "160.00M",
+              "-"
+            ],
+            [
+              "Dec 12, 2022",
+              "160.00M",
+              "5.26%"
+            ],
+            [
+              "Nov 24, 2022",
+              "152.00M",
+              "2.70%"
+            ],
+            [
+              "Nov 22, 2022",
+              "148.00M",
+              "2.78%"
+            ],
+            [
+              "Nov 21, 2022",
+              "144.00M",
+              "5.88%"
+            ],
+            [
+              "Nov 16, 2022",
+              "136.00M",
+              "3.03%"
+            ],
+            [
+              "Nov 14, 2022",
+              "132.00M",
+              "10.00%"
+            ],
+            [
+              "Nov 10, 2022",
+              "120.00M",
+              "9.09%"
+            ],
+            [
+              "Oct 25, 2022",
+              "110.00M",
+              "10.00%"
+            ],
+            [
+              "Oct 10, 2022",
+              "100.00M",
+              "4.17%"
+            ],
+            [
+              "Jul 27, 2022",
+              "96.00M",
+              "9.09%"
+            ],
+            [
+              "Jul 22, 2022",
+              "88.00M",
+              "-"
+            ],
+            [
+              "Jun 8, 2022",
+              "88.00M",
+              "10.00%"
+            ],
+            [
+              "Apr 27, 2022",
+              "80.00M",
+              "-"
+            ],
+            [
+              "Mar 21, 2022",
+              "80.00M",
+              "-"
+            ],
+            [
+              "Mar 4, 2022",
+              "80.00M",
+              "5.26%"
+            ],
+            [
+              "Feb 18, 2022",
+              "76.00M",
+              "-"
+            ],
+            [
+              "Jan 19, 2022",
+              "76.00M",
+              "2.70%"
+            ],
+            [
+              "Jan 18, 2022",
+              "74.00M",
+              "5.71%"
+            ],
+            [
+              "Jan 14, 2022",
+              "70.00M",
+              "2.94%"
+            ],
+            [
+              "Jan 12, 2022",
+              "68.00M",
+              "-"
+            ],
+            [
+              "Nov 11, 2021",
+              "68.00M",
+              "-"
+            ],
+            [
+              "Jul 7, 2021",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Apr 7, 2021",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Feb 8, 2021",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jan 13, 2021",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jan 4, 2021",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Nov 12, 2020",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Oct 19, 2020",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jul 30, 2020",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Apr 16, 2020",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Apr 2, 2020",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Mar 26, 2020",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jan 3, 2020",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Oct 16, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Sep 5, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Sep 3, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Aug 29, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Aug 28, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Aug 27, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Aug 26, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Aug 23, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Aug 22, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Aug 21, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Aug 20, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Aug 19, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Aug 9, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Aug 8, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Aug 7, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Aug 6, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Aug 2, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jul 11, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jul 1, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jun 17, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jun 13, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jun 12, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jun 11, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jun 10, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jun 3, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "May 30, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "May 22, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "May 16, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "May 15, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "May 6, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Mar 26, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Mar 22, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Mar 21, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Mar 20, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Mar 14, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Feb 27, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Feb 7, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Feb 1, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jan 25, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jan 9, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 18, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Nov 28, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Nov 22, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Oct 12, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Oct 5, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Sep 27, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Sep 4, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Aug 28, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Aug 24, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jul 23, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jul 5, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jul 4, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jun 26, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jun 22, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jun 6, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "May 31, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "May 28, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "May 18, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "May 17, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "May 7, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "May 4, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "May 2, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Apr 27, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Apr 9, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Apr 5, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Mar 15, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Mar 14, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Mar 13, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Mar 7, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Feb 16, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Feb 14, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Feb 12, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Feb 9, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jan 26, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Nov 8, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Nov 1, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Sep 26, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Sep 20, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Sep 18, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Sep 15, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Sep 14, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Sep 8, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Sep 7, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Sep 5, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Sep 4, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Aug 24, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jul 27, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jun 27, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jun 23, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jun 22, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jun 15, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jun 14, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Apr 25, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Apr 11, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Mar 31, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Mar 23, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Mar 9, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Mar 2, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Feb 28, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Feb 23, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Nov 11, 2016",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Nov 9, 2016",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Sep 27, 2016",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Sep 5, 2016",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Aug 5, 2016",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Company",
+            "Market Cap"
+          ],
+          "rows": [
+            [
+              "Ecobank Ghana",
+              "12.58B"
+            ],
+            [
+              "GCB Bank",
+              "11.41B"
+            ],
+            [
+              "Standard Chartered Bank Ghana",
+              "9.43B"
+            ],
+            [
+              "Agricultural Development Bank",
+              "8.76B"
+            ],
+            [
+              "Access Bank (Ghana)",
+              "5.48B"
+            ],
+            [
+              "Societe Generale Ghana",
+              "4.25B"
+            ],
+            [
+              "Republic Bank (Ghana)",
+              "3.58B"
+            ],
+            [
+              "CalBank",
+              "3.34B"
+            ]
+          ]
+        }
+      ]
+    },
+    "revenue": {
+      "url": "https://stockanalysis.com/quote/ghse/TBL/revenue/",
+      "section": "revenue",
+      "scraped_at": "2026-08-14T17:01:05.916090",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year End",
+            "Revenue",
+            "Change",
+            "Growth"
+          ],
+          "rows": [
+            [
+              "Dec 31, 2025",
+              "1.42B",
+              "165.15M",
+              "13.19%"
+            ],
+            [
+              "Dec 31, 2024",
+              "1.25B",
+              "236.40M",
+              "23.27%"
+            ],
+            [
+              "Dec 31, 2023",
+              "1.02B",
+              "101.13M",
+              "11.05%"
+            ],
+            [
+              "Dec 31, 2022",
+              "914.93M",
+              "236.87M",
+              "34.93%"
+            ],
+            [
+              "Dec 31, 2021",
+              "678.06M",
+              "63.76M",
+              "10.38%"
+            ],
+            [
+              "Dec 31, 2020",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2019",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2018",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2017",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2016",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Company Name",
+            "Revenue"
+          ],
+          "rows": [
+            [
+              "GCB Bank",
+              "7.01B"
+            ],
+            [
+              "Ecobank Ghana",
+              "4.89B"
+            ],
+            [
+              "Standard Chartered Bank Ghana",
+              "1.86B"
+            ],
+            [
+              "Agricultural Development Bank",
+              "1.42B"
+            ],
+            [
+              "Access Bank (Ghana)",
+              "1.38B"
+            ],
+            [
+              "First Atlantic Bank",
+              "1.31B"
+            ],
+            [
+              "CalBank",
+              "1.24B"
+            ],
+            [
+              "Societe Generale Ghana",
+              "1.24B"
+            ]
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "url": "https://stockanalysis.com/quote/ghse/TBL/company/",
+      "scraped_at": "2026-08-14T17:01:13.965470",
+      "description": "Trust Bank Limited, together with its subsidiaries, provides commercial banking products and services in the Gambia.",
+      "company_details": {
+        "Country": "Gambia",
+        "Founded": "1997",
+        "Industry": "Commercial Banks",
+        "Employees": "428",
+        "CEO": "Njilan Senghore",
+        "Phone": "220 4225777",
+        "Website": "trustbankgambia.com",
+        "Ticker Symbol": "TBL",
+        "Exchange": "Ghana Stock Exchange",
+        "Fiscal Year": "January - December",
+        "Reporting Currency": "GMD",
+        "SIC Code": "6020",
+        "Name": "Position",
+        "Njilan Senghore": "Chief Executive Officer",
+        "Momodou Trawally": "Chief Financial Officer"
+      }
+    },
+    "history": {
+      "error": "Failed to load history",
+      "url": "https://stockanalysis.com/quote/ghse/TBL/history/"
+    }
+  },
+  "exchange_name": "Ghana Stock Exchange",
+  "country": "Ghana"
+}

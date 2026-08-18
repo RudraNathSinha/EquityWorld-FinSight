@@ -1,0 +1,813 @@
+{
+  "symbol": "ASKR",
+  "exchange_code": "BUL",
+  "company_name": "Asenova Krepost AD",
+  "main_url": "https://stockanalysis.com/quote/bul/ASKR/",
+  "scraped_at": "2026-08-16T09:20:38.069070",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/bul/ASKR/",
+      "scraped_at": "2026-08-16T09:20:40.485801",
+      "company_name": "Asenova Krepost AD (BUL:ASKR)",
+      "price": "8.50",
+      "key_stats": {
+        "Market Cap": "70.02M+1.9%",
+        "Revenue": "n/a",
+        "Net Income": "n/a",
+        "EPS": "n/a",
+        "Shares Out": "4.30M",
+        "PE Ratio": "n/a",
+        "Forward PE": "n/a",
+        "Dividend": "n/a",
+        "Ex-Dividend Date": "n/a",
+        "Volume": "20",
+        "Open": "8.50",
+        "Previous Close": "n/a",
+        "Day's Range": "8.50 - 8.50",
+        "52-Week Range": "4.36 - 8.60",
+        "Beta": "0.01",
+        "Analysts": "n/a",
+        "Price Target": "n/a",
+        "Earnings Date": "n/a"
+      }
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/bul/ASKR/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/bul/ASKR/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/bul/ASKR/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/bul/ASKR/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/bul/ASKR/financials/ratios/"
+    },
+    "statistics": {
+      "url": "https://stockanalysis.com/quote/bul/ASKR/statistics/",
+      "section": "statistics",
+      "scraped_at": "2026-08-16T09:21:06.649405",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [],
+          "rows": [
+            [
+              "Market Cap",
+              "70.02M"
+            ],
+            [
+              "Enterprise Value",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [],
+          "rows": [
+            [
+              "Earnings Date",
+              "n/a"
+            ],
+            [
+              "Ex-Dividend Date",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [],
+          "rows": [
+            [
+              "Current Share Class",
+              "4.30M"
+            ],
+            [
+              "Shares Outstanding",
+              "4.30M"
+            ],
+            [
+              "Shares Change (YoY)",
+              "n/a"
+            ],
+            [
+              "Shares Change (QoQ)",
+              "n/a"
+            ],
+            [
+              "Owned by Insiders (%)",
+              "0.00%"
+            ],
+            [
+              "Owned by Institutions (%)",
+              "n/a"
+            ],
+            [
+              "Float",
+              "1.93M"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [],
+          "rows": [
+            [
+              "PE Ratio",
+              "n/a"
+            ],
+            [
+              "Forward PE",
+              "n/a"
+            ],
+            [
+              "PS Ratio",
+              "n/a"
+            ],
+            [
+              "PB Ratio",
+              "n/a"
+            ],
+            [
+              "P/TBV Ratio",
+              "n/a"
+            ],
+            [
+              "P/FCF Ratio",
+              "n/a"
+            ],
+            [
+              "P/OCF Ratio",
+              "n/a"
+            ],
+            [
+              "PEG Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [],
+          "rows": [
+            [
+              "EV / Earnings",
+              "n/a"
+            ],
+            [
+              "EV / Sales",
+              "n/a"
+            ],
+            [
+              "EV / EBITDA",
+              "n/a"
+            ],
+            [
+              "EV / EBIT",
+              "n/a"
+            ],
+            [
+              "EV / FCF",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [],
+          "rows": [
+            [
+              "Current Ratio",
+              "n/a"
+            ],
+            [
+              "Quick Ratio",
+              "n/a"
+            ],
+            [
+              "Debt / Equity",
+              "n/a"
+            ],
+            [
+              "Debt / EBITDA",
+              "n/a"
+            ],
+            [
+              "Debt / FCF",
+              "n/a"
+            ],
+            [
+              "Interest Coverage",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 6,
+          "headers": [],
+          "rows": [
+            [
+              "Return on Equity (ROE)",
+              "n/a"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "n/a"
+            ],
+            [
+              "Return on Invested Capital (ROIC)",
+              "n/a"
+            ],
+            [
+              "Return on Capital Employed (ROCE)",
+              "n/a"
+            ],
+            [
+              "Weighted Average Cost of Capital (WACC)",
+              "4.32%"
+            ],
+            [
+              "Revenue Per Employee",
+              "n/a"
+            ],
+            [
+              "Profits Per Employee",
+              "n/a"
+            ],
+            [
+              "Employee Count",
+              "n/a"
+            ],
+            [
+              "Asset Turnover",
+              "n/a"
+            ],
+            [
+              "Inventory Turnover",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 7,
+          "headers": [],
+          "rows": [
+            [
+              "Income Tax",
+              "n/a"
+            ],
+            [
+              "Effective Tax Rate",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 8,
+          "headers": [],
+          "rows": [
+            [
+              "Beta (5Y)",
+              "0.01"
+            ],
+            [
+              "52-Week Price Change",
+              "+3.85%"
+            ],
+            [
+              "50-Day Moving Average",
+              "8.10"
+            ],
+            [
+              "200-Day Moving Average",
+              "7.41"
+            ],
+            [
+              "Relative Strength Index (RSI)",
+              "53.49"
+            ],
+            [
+              "Average Volume (20 Days)",
+              "821"
+            ]
+          ]
+        },
+        {
+          "table_index": 9,
+          "headers": [],
+          "rows": [
+            [
+              "Short Interest",
+              "n/a"
+            ],
+            [
+              "Short Previous Month",
+              "n/a"
+            ],
+            [
+              "Short % of Shares Out",
+              "n/a"
+            ],
+            [
+              "Short % of Float",
+              "n/a"
+            ],
+            [
+              "Short Ratio (days to cover)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 10,
+          "headers": [],
+          "rows": [
+            [
+              "Revenue",
+              "n/a"
+            ],
+            [
+              "Gross Profit",
+              "n/a"
+            ],
+            [
+              "Operating Income",
+              "n/a"
+            ],
+            [
+              "Pretax Income",
+              "n/a"
+            ],
+            [
+              "Net Income",
+              "n/a"
+            ],
+            [
+              "EBITDA",
+              "n/a"
+            ],
+            [
+              "EBIT",
+              "n/a"
+            ],
+            [
+              "Earnings Per Share (EPS)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 11,
+          "headers": [],
+          "rows": [
+            [
+              "Cash & Cash Equivalents",
+              "n/a"
+            ],
+            [
+              "Total Debt",
+              "n/a"
+            ],
+            [
+              "Net Cash",
+              "n/a"
+            ],
+            [
+              "Net Cash Per Share",
+              "n/a"
+            ],
+            [
+              "Equity (Book Value)",
+              "n/a"
+            ],
+            [
+              "Book Value Per Share",
+              "n/a"
+            ],
+            [
+              "Working Capital",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 12,
+          "headers": [],
+          "rows": [
+            [
+              "Operating Cash Flow",
+              "n/a"
+            ],
+            [
+              "Capital Expenditures",
+              "n/a"
+            ],
+            [
+              "Depreciation & Amortization",
+              "n/a"
+            ],
+            [
+              "Net Borrowing",
+              "n/a"
+            ],
+            [
+              "Free Cash Flow",
+              "n/a"
+            ],
+            [
+              "FCF Per Share",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 13,
+          "headers": [],
+          "rows": [
+            [
+              "Gross Margin",
+              "n/a"
+            ],
+            [
+              "Operating Margin",
+              "n/a"
+            ],
+            [
+              "Pretax Margin",
+              "n/a"
+            ],
+            [
+              "Profit Margin",
+              "n/a"
+            ],
+            [
+              "EBITDA Margin",
+              "n/a"
+            ],
+            [
+              "EBIT Margin",
+              "n/a"
+            ],
+            [
+              "FCF Margin",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 14,
+          "headers": [],
+          "rows": [
+            [
+              "Dividend Per Share",
+              "n/a"
+            ],
+            [
+              "Dividend Yield",
+              "n/a"
+            ],
+            [
+              "Dividend Growth (YoY)",
+              "n/a"
+            ],
+            [
+              "Years of Dividend Growth",
+              "n/a"
+            ],
+            [
+              "Payout Ratio",
+              "n/a"
+            ],
+            [
+              "Buyback Yield",
+              "n/a"
+            ],
+            [
+              "Shareholder Yield",
+              "n/a"
+            ],
+            [
+              "Earnings Yield",
+              "n/a"
+            ],
+            [
+              "FCF Yield",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 15,
+          "headers": [],
+          "rows": [
+            [
+              "Lynch Fair Value",
+              "n/a"
+            ],
+            [
+              "Lynch Upside",
+              "n/a"
+            ],
+            [
+              "Graham Number",
+              "n/a"
+            ],
+            [
+              "Graham Upside",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 16,
+          "headers": [],
+          "rows": [
+            [
+              "Last Split Date",
+              "n/a"
+            ],
+            [
+              "Split Type",
+              "n/a"
+            ],
+            [
+              "Split Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 17,
+          "headers": [],
+          "rows": [
+            [
+              "Altman Z-Score",
+              "n/a"
+            ],
+            [
+              "Piotroski F-Score",
+              "n/a"
+            ]
+          ]
+        }
+      ]
+    },
+    "market_cap": {
+      "url": "https://stockanalysis.com/quote/bul/ASKR/market-cap/",
+      "section": "market_cap",
+      "scraped_at": "2026-08-16T09:21:11.864444",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Market Cap",
+            "% Change"
+          ],
+          "rows": [
+            [
+              "Aug 4, 2026",
+              "70.02M",
+              "1.87%"
+            ],
+            [
+              "Dec 1, 2025",
+              "68.74M",
+              "2.56%"
+            ],
+            [
+              "Dec 12, 2024",
+              "67.02M",
+              "2.63%"
+            ],
+            [
+              "Dec 7, 2023",
+              "65.30M",
+              "3.40%"
+            ],
+            [
+              "Dec 15, 2022",
+              "63.15M",
+              "1.38%"
+            ],
+            [
+              "Dec 23, 2021",
+              "62.29M",
+              "11.54%"
+            ],
+            [
+              "Dec 23, 2020",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 19, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Jun 25, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Company",
+            "Market Cap"
+          ],
+          "rows": [
+            [
+              "Green Innovation AD",
+              "85.39M"
+            ],
+            [
+              "Sirma Group JSC",
+              "80.80M"
+            ],
+            [
+              "Neochim AD",
+              "79.51M"
+            ],
+            [
+              "CM Green Energy Fund AD",
+              "79.07M"
+            ],
+            [
+              "Monbat AD",
+              "77.08M"
+            ],
+            [
+              "Fairplay Properties REIT",
+              "75.87M"
+            ],
+            [
+              "TK - Hold AD",
+              "72.95M"
+            ],
+            [
+              "HR Capital AD",
+              "66.90M"
+            ]
+          ]
+        }
+      ]
+    },
+    "revenue": {
+      "error": "Failed to load revenue",
+      "url": "https://stockanalysis.com/quote/bul/ASKR/revenue/"
+    },
+    "profile": {
+      "url": "https://stockanalysis.com/quote/bul/ASKR/company/",
+      "scraped_at": "2026-08-16T09:21:20.857272",
+      "description": "Asenova Krepost AD engages in the production of flexible polymeric packages.",
+      "company_details": {
+        "Country": "Bulgaria",
+        "Founded": "1964",
+        "Industry": "Converted Paper And Paperboard Products, Except Containers And Boxes",
+        "Phone": "359 33 16 04 50",
+        "Website": "asenova-krepost.com",
+        "Ticker Symbol": "ASKR",
+        "Exchange": "Bulgarian Stock Exchange",
+        "Reporting Currency": "BGN",
+        "SIC Code": "2670"
+      }
+    },
+    "history": {
+      "url": "https://stockanalysis.com/quote/bul/ASKR/history/",
+      "section": "history",
+      "scraped_at": "2026-08-16T09:21:25.184923",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Open",
+            "High",
+            "Low",
+            "Close",
+            "Adj. Close",
+            "Change",
+            "Volume"
+          ],
+          "rows": [
+            [
+              "Aug 4, 2026",
+              "8.50",
+              "8.50",
+              "8.50",
+              "8.50",
+              "8.50",
+              "6.25%",
+              "20"
+            ],
+            [
+              "Jul 6, 2026",
+              "8.00",
+              "8.00",
+              "8.00",
+              "8.00",
+              "8.00",
+              "-",
+              "8"
+            ],
+            [
+              "Jun 29, 2026",
+              "8.00",
+              "8.00",
+              "8.00",
+              "8.00",
+              "8.00",
+              "-6.98%",
+              "50"
+            ],
+            [
+              "Jun 25, 2026",
+              "8.00",
+              "8.60",
+              "8.00",
+              "8.60",
+              "8.60",
+              "-",
+              "80"
+            ],
+            [
+              "May 27, 2026",
+              "8.60",
+              "8.60",
+              "8.60",
+              "8.60",
+              "8.60",
+              "1.18%",
+              "20"
+            ],
+            [
+              "Apr 28, 2026",
+              "8.50",
+              "8.50",
+              "8.50",
+              "8.50",
+              "8.50",
+              "-",
+              "30"
+            ],
+            [
+              "Mar 30, 2026",
+              "8.50",
+              "8.50",
+              "8.50",
+              "8.50",
+              "8.50",
+              "-",
+              "25"
+            ],
+            [
+              "Feb 27, 2026",
+              "8.50",
+              "8.50",
+              "8.50",
+              "8.50",
+              "8.50",
+              "-",
+              "800"
+            ],
+            [
+              "Feb 26, 2026",
+              "8.50",
+              "8.50",
+              "8.50",
+              "8.50",
+              "8.50",
+              "-",
+              "2,000"
+            ],
+            [
+              "Feb 25, 2026",
+              "8.50",
+              "8.50",
+              "8.50",
+              "8.50",
+              "8.50",
+              "-",
+              "2,000"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "exchange_name": "Bulgarian Stock Exchange",
+  "country": "Bulgaria"
+}

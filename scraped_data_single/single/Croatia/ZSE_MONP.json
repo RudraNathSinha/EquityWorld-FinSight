@@ -1,0 +1,1202 @@
+{
+  "symbol": "MONP",
+  "exchange_code": "ZSE",
+  "company_name": "Mon Perin d.d.",
+  "main_url": "https://stockanalysis.com/quote/zse/MONP/",
+  "scraped_at": "2026-08-15T04:48:35.469655",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/zse/MONP/",
+      "scraped_at": "2026-08-15T04:48:36.925004",
+      "company_name": "Mon Perin d.d. (ZSE:MONP)",
+      "price": "7.10",
+      "key_stats": {
+        "Market Cap": "75.78M-4.7%",
+        "Revenue": "n/a",
+        "Net Income": "n/a",
+        "EPS": "n/a",
+        "Shares Out": "10.67M",
+        "PE Ratio": "n/a",
+        "Forward PE": "n/a",
+        "Dividend": "1.93 (27.41%)",
+        "Ex-Dividend Date": "Jul 22, 2026",
+        "Volume": "300",
+        "Open": "7.10",
+        "Previous Close": "n/a",
+        "Day's Range": "7.10 - 7.10",
+        "52-Week Range": "5.60 - 7.70",
+        "Beta": "0.06",
+        "Analysts": "n/a",
+        "Price Target": "n/a",
+        "Earnings Date": "n/a"
+      }
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/zse/MONP/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/zse/MONP/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/zse/MONP/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/zse/MONP/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/zse/MONP/financials/ratios/"
+    },
+    "statistics": {
+      "url": "https://stockanalysis.com/quote/zse/MONP/statistics/",
+      "section": "statistics",
+      "scraped_at": "2026-08-15T04:49:18.072132",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [],
+          "rows": [
+            [
+              "Market Cap",
+              "75.78M"
+            ],
+            [
+              "Enterprise Value",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [],
+          "rows": [
+            [
+              "Earnings Date",
+              "n/a"
+            ],
+            [
+              "Ex-Dividend Date",
+              "Jul 22, 2026"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [],
+          "rows": [
+            [
+              "Current Share Class",
+              "10.67M"
+            ],
+            [
+              "Shares Outstanding",
+              "10.67M"
+            ],
+            [
+              "Shares Change (YoY)",
+              "n/a"
+            ],
+            [
+              "Shares Change (QoQ)",
+              "n/a"
+            ],
+            [
+              "Owned by Insiders (%)",
+              "8.30%"
+            ],
+            [
+              "Owned by Institutions (%)",
+              "17.99%"
+            ],
+            [
+              "Float",
+              "5.83M"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [],
+          "rows": [
+            [
+              "PE Ratio",
+              "n/a"
+            ],
+            [
+              "Forward PE",
+              "n/a"
+            ],
+            [
+              "PS Ratio",
+              "n/a"
+            ],
+            [
+              "PB Ratio",
+              "n/a"
+            ],
+            [
+              "P/TBV Ratio",
+              "n/a"
+            ],
+            [
+              "P/FCF Ratio",
+              "n/a"
+            ],
+            [
+              "P/OCF Ratio",
+              "n/a"
+            ],
+            [
+              "PEG Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [],
+          "rows": [
+            [
+              "EV / Earnings",
+              "n/a"
+            ],
+            [
+              "EV / Sales",
+              "n/a"
+            ],
+            [
+              "EV / EBITDA",
+              "n/a"
+            ],
+            [
+              "EV / EBIT",
+              "n/a"
+            ],
+            [
+              "EV / FCF",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [],
+          "rows": [
+            [
+              "Current Ratio",
+              "n/a"
+            ],
+            [
+              "Quick Ratio",
+              "n/a"
+            ],
+            [
+              "Debt / Equity",
+              "n/a"
+            ],
+            [
+              "Debt / EBITDA",
+              "n/a"
+            ],
+            [
+              "Debt / FCF",
+              "n/a"
+            ],
+            [
+              "Interest Coverage",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 6,
+          "headers": [],
+          "rows": [
+            [
+              "Return on Equity (ROE)",
+              "n/a"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "n/a"
+            ],
+            [
+              "Return on Invested Capital (ROIC)",
+              "n/a"
+            ],
+            [
+              "Return on Capital Employed (ROCE)",
+              "n/a"
+            ],
+            [
+              "Weighted Average Cost of Capital (WACC)",
+              "4.55%"
+            ],
+            [
+              "Revenue Per Employee",
+              "n/a"
+            ],
+            [
+              "Profits Per Employee",
+              "n/a"
+            ],
+            [
+              "Employee Count",
+              "62"
+            ],
+            [
+              "Asset Turnover",
+              "n/a"
+            ],
+            [
+              "Inventory Turnover",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 7,
+          "headers": [],
+          "rows": [
+            [
+              "Income Tax",
+              "n/a"
+            ],
+            [
+              "Effective Tax Rate",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 8,
+          "headers": [],
+          "rows": [
+            [
+              "Beta (5Y)",
+              "0.06"
+            ],
+            [
+              "52-Week Price Change",
+              "-2.74%"
+            ],
+            [
+              "50-Day Moving Average",
+              "7.10"
+            ],
+            [
+              "200-Day Moving Average",
+              "6.83"
+            ],
+            [
+              "Relative Strength Index (RSI)",
+              "45.44"
+            ],
+            [
+              "Average Volume (20 Days)",
+              "783"
+            ]
+          ]
+        },
+        {
+          "table_index": 9,
+          "headers": [],
+          "rows": [
+            [
+              "Short Interest",
+              "n/a"
+            ],
+            [
+              "Short Previous Month",
+              "n/a"
+            ],
+            [
+              "Short % of Shares Out",
+              "n/a"
+            ],
+            [
+              "Short % of Float",
+              "n/a"
+            ],
+            [
+              "Short Ratio (days to cover)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 10,
+          "headers": [],
+          "rows": [
+            [
+              "Revenue",
+              "n/a"
+            ],
+            [
+              "Gross Profit",
+              "n/a"
+            ],
+            [
+              "Operating Income",
+              "n/a"
+            ],
+            [
+              "Pretax Income",
+              "n/a"
+            ],
+            [
+              "Net Income",
+              "n/a"
+            ],
+            [
+              "EBITDA",
+              "n/a"
+            ],
+            [
+              "EBIT",
+              "n/a"
+            ],
+            [
+              "Earnings Per Share (EPS)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 11,
+          "headers": [],
+          "rows": [
+            [
+              "Cash & Cash Equivalents",
+              "n/a"
+            ],
+            [
+              "Total Debt",
+              "n/a"
+            ],
+            [
+              "Net Cash",
+              "n/a"
+            ],
+            [
+              "Net Cash Per Share",
+              "n/a"
+            ],
+            [
+              "Equity (Book Value)",
+              "n/a"
+            ],
+            [
+              "Book Value Per Share",
+              "n/a"
+            ],
+            [
+              "Working Capital",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 12,
+          "headers": [],
+          "rows": [
+            [
+              "Operating Cash Flow",
+              "n/a"
+            ],
+            [
+              "Capital Expenditures",
+              "n/a"
+            ],
+            [
+              "Depreciation & Amortization",
+              "n/a"
+            ],
+            [
+              "Net Borrowing",
+              "n/a"
+            ],
+            [
+              "Free Cash Flow",
+              "n/a"
+            ],
+            [
+              "FCF Per Share",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 13,
+          "headers": [],
+          "rows": [
+            [
+              "Gross Margin",
+              "n/a"
+            ],
+            [
+              "Operating Margin",
+              "n/a"
+            ],
+            [
+              "Pretax Margin",
+              "n/a"
+            ],
+            [
+              "Profit Margin",
+              "n/a"
+            ],
+            [
+              "EBITDA Margin",
+              "n/a"
+            ],
+            [
+              "EBIT Margin",
+              "n/a"
+            ],
+            [
+              "FCF Margin",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 14,
+          "headers": [],
+          "rows": [
+            [
+              "Dividend Per Share",
+              "1.93"
+            ],
+            [
+              "Dividend Yield",
+              "27.41%"
+            ],
+            [
+              "Dividend Growth (YoY)",
+              "1.13%"
+            ],
+            [
+              "Years of Dividend Growth",
+              "3"
+            ],
+            [
+              "Payout Ratio",
+              "n/a"
+            ],
+            [
+              "Buyback Yield",
+              "n/a"
+            ],
+            [
+              "Shareholder Yield",
+              "27.41%"
+            ],
+            [
+              "Earnings Yield",
+              "n/a"
+            ],
+            [
+              "FCF Yield",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 15,
+          "headers": [],
+          "rows": [
+            [
+              "Lynch Fair Value",
+              "n/a"
+            ],
+            [
+              "Lynch Upside",
+              "n/a"
+            ],
+            [
+              "Graham Number",
+              "n/a"
+            ],
+            [
+              "Graham Upside",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 16,
+          "headers": [],
+          "rows": [
+            [
+              "Last Split Date",
+              "n/a"
+            ],
+            [
+              "Split Type",
+              "n/a"
+            ],
+            [
+              "Split Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 17,
+          "headers": [],
+          "rows": [
+            [
+              "Altman Z-Score",
+              "n/a"
+            ],
+            [
+              "Piotroski F-Score",
+              "n/a"
+            ]
+          ]
+        }
+      ]
+    },
+    "market_cap": {
+      "url": "https://stockanalysis.com/quote/zse/MONP/market-cap/",
+      "section": "market_cap",
+      "scraped_at": "2026-08-15T04:49:23.090714",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Market Cap",
+            "% Change"
+          ],
+          "rows": [
+            [
+              "Aug 14, 2026",
+              "75.78M",
+              "10.94%"
+            ],
+            [
+              "Dec 22, 2025",
+              "68.30M",
+              "-9.22%"
+            ],
+            [
+              "Dec 30, 2024",
+              "75.24M",
+              "-3.42%"
+            ],
+            [
+              "Dec 29, 2023",
+              "77.91M",
+              "26.54%"
+            ],
+            [
+              "Dec 28, 2022",
+              "61.57M",
+              "5.23%"
+            ],
+            [
+              "Mar 30, 2022",
+              "58.51M",
+              "-"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Company",
+            "Market Cap"
+          ],
+          "rows": [
+            [
+              "AD Plastik d.d.",
+              "108.33M"
+            ],
+            [
+              "Span d.d.",
+              "99.02M"
+            ],
+            [
+              "Istarska kreditna banka Umag d.d.",
+              "88.06M"
+            ],
+            [
+              "Adriatic Croatia International Club, za djelatnost marina d.d.",
+              "87.74M"
+            ],
+            [
+              "Agram banka d.d.",
+              "77.12M"
+            ],
+            [
+              "Luka Ploce d.d.",
+              "77.09M"
+            ],
+            [
+              "TOKIC d.d.",
+              "68.14M"
+            ],
+            [
+              "Brodogradiliste Viktor Lenac d.d.",
+              "61.55M"
+            ]
+          ]
+        }
+      ]
+    },
+    "revenue": {
+      "error": "Failed to load revenue",
+      "url": "https://stockanalysis.com/quote/zse/MONP/revenue/"
+    },
+    "profile": {
+      "url": "https://stockanalysis.com/quote/zse/MONP/company/",
+      "scraped_at": "2026-08-15T04:49:33.916883",
+      "description": "Mon Perin d.d. operates as a tourism company in Bale-Valle, Croatia.",
+      "company_details": {
+        "Country": "Croatia",
+        "Founded": "2005",
+        "Industry": "Hotels, Rooming Houses, Camps, and Other Lodging Places",
+        "Employees": "62",
+        "CEO": "Massimo Piutti",
+        "Phone": "385 5 28 24 338",
+        "Website": "monperin.hr",
+        "Ticker Symbol": "MONP",
+        "Exchange": "Zagreb Stock Exchange",
+        "Reporting Currency": "HRK",
+        "SIC Code": "7000",
+        "Name": "Position",
+        "Massimo Piutti": "Chief Executive Officer"
+      }
+    },
+    "history": {
+      "url": "https://stockanalysis.com/quote/zse/MONP/history/",
+      "section": "history",
+      "scraped_at": "2026-08-15T04:49:41.449367",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Open",
+            "High",
+            "Low",
+            "Close",
+            "Adj. Close",
+            "Change",
+            "Volume"
+          ],
+          "rows": [
+            [
+              "Aug 14, 2026",
+              "7.10",
+              "7.10",
+              "7.10",
+              "7.10",
+              "7.10",
+              "0.71%",
+              "300"
+            ],
+            [
+              "Aug 7, 2026",
+              "7.15",
+              "7.15",
+              "7.05",
+              "7.05",
+              "7.05",
+              "-6.00%",
+              "500"
+            ],
+            [
+              "Aug 6, 2026",
+              "7.50",
+              "7.50",
+              "7.50",
+              "7.50",
+              "7.50",
+              "4.90%",
+              "10"
+            ],
+            [
+              "Aug 3, 2026",
+              "7.20",
+              "7.20",
+              "7.15",
+              "7.15",
+              "7.15",
+              "-1.38%",
+              "450"
+            ],
+            [
+              "Jul 29, 2026",
+              "7.50",
+              "7.50",
+              "7.25",
+              "7.25",
+              "7.25",
+              "-3.33%",
+              "64"
+            ],
+            [
+              "Jul 28, 2026",
+              "7.40",
+              "7.50",
+              "7.40",
+              "7.50",
+              "7.50",
+              "0.54%",
+              "1,000"
+            ],
+            [
+              "Jul 20, 2026",
+              "7.65",
+              "7.70",
+              "7.65",
+              "7.70",
+              "7.46",
+              "4.76%",
+              "150"
+            ],
+            [
+              "Jul 17, 2026",
+              "7.40",
+              "7.40",
+              "7.35",
+              "7.35",
+              "7.12",
+              "-1.34%",
+              "310"
+            ],
+            [
+              "Jul 15, 2026",
+              "7.60",
+              "7.65",
+              "7.45",
+              "7.45",
+              "7.22",
+              "-1.97%",
+              "1,012"
+            ],
+            [
+              "Jul 14, 2026",
+              "7.60",
+              "7.60",
+              "7.60",
+              "7.60",
+              "7.36",
+              "1.33%",
+              "1,000"
+            ],
+            [
+              "Jul 13, 2026",
+              "7.50",
+              "7.50",
+              "7.50",
+              "7.50",
+              "7.27",
+              "-0.66%",
+              "150"
+            ],
+            [
+              "Jul 8, 2026",
+              "7.55",
+              "7.55",
+              "7.55",
+              "7.55",
+              "7.31",
+              "-",
+              "197"
+            ],
+            [
+              "Jul 6, 2026",
+              "7.55",
+              "7.55",
+              "7.55",
+              "7.55",
+              "7.31",
+              "-",
+              "567"
+            ],
+            [
+              "Jul 3, 2026",
+              "7.55",
+              "7.55",
+              "7.55",
+              "7.55",
+              "7.31",
+              "1.34%",
+              "633"
+            ],
+            [
+              "Jul 1, 2026",
+              "7.45",
+              "7.45",
+              "7.45",
+              "7.45",
+              "7.22",
+              "0.68%",
+              "350"
+            ],
+            [
+              "Jun 25, 2026",
+              "7.50",
+              "7.50",
+              "7.40",
+              "7.40",
+              "7.17",
+              "-1.33%",
+              "1,011"
+            ],
+            [
+              "Jun 24, 2026",
+              "7.50",
+              "7.50",
+              "7.50",
+              "7.50",
+              "7.27",
+              "-",
+              "461"
+            ],
+            [
+              "Jun 23, 2026",
+              "7.45",
+              "7.50",
+              "7.45",
+              "7.50",
+              "7.27",
+              "0.67%",
+              "5,786"
+            ],
+            [
+              "Jun 19, 2026",
+              "7.45",
+              "7.45",
+              "7.45",
+              "7.45",
+              "7.22",
+              "-",
+              "780"
+            ],
+            [
+              "Jun 18, 2026",
+              "7.40",
+              "7.45",
+              "7.40",
+              "7.45",
+              "7.22",
+              "1.36%",
+              "922"
+            ],
+            [
+              "Jun 17, 2026",
+              "7.25",
+              "7.35",
+              "7.15",
+              "7.35",
+              "7.12",
+              "2.80%",
+              "749"
+            ],
+            [
+              "Jun 16, 2026",
+              "7.10",
+              "7.25",
+              "7.10",
+              "7.15",
+              "6.93",
+              "0.70%",
+              "127"
+            ],
+            [
+              "Jun 15, 2026",
+              "7.00",
+              "7.10",
+              "7.00",
+              "7.10",
+              "6.88",
+              "1.43%",
+              "542"
+            ],
+            [
+              "Jun 10, 2026",
+              "7.00",
+              "7.00",
+              "7.00",
+              "7.00",
+              "6.78",
+              "-",
+              "310"
+            ],
+            [
+              "Jun 5, 2026",
+              "7.15",
+              "7.15",
+              "7.00",
+              "7.00",
+              "6.78",
+              "-",
+              "42"
+            ],
+            [
+              "Jun 3, 2026",
+              "7.10",
+              "7.10",
+              "7.00",
+              "7.00",
+              "6.78",
+              "-1.41%",
+              "310"
+            ],
+            [
+              "Jun 2, 2026",
+              "7.10",
+              "7.10",
+              "7.10",
+              "7.10",
+              "6.88",
+              "-4.05%",
+              "20"
+            ],
+            [
+              "Jun 1, 2026",
+              "7.40",
+              "7.40",
+              "7.40",
+              "7.40",
+              "7.17",
+              "4.23%",
+              "89"
+            ],
+            [
+              "May 29, 2026",
+              "7.10",
+              "7.10",
+              "7.10",
+              "7.10",
+              "6.88",
+              "-2.74%",
+              "80"
+            ],
+            [
+              "May 25, 2026",
+              "7.30",
+              "7.30",
+              "7.30",
+              "7.30",
+              "7.07",
+              "-",
+              "97"
+            ],
+            [
+              "May 22, 2026",
+              "7.15",
+              "7.30",
+              "7.15",
+              "7.30",
+              "7.07",
+              "3.55%",
+              "5,055"
+            ],
+            [
+              "May 21, 2026",
+              "7.05",
+              "7.05",
+              "7.05",
+              "7.05",
+              "6.83",
+              "-",
+              "500"
+            ],
+            [
+              "May 20, 2026",
+              "7.05",
+              "7.05",
+              "7.05",
+              "7.05",
+              "6.83",
+              "-2.76%",
+              "67"
+            ],
+            [
+              "May 19, 2026",
+              "7.25",
+              "7.25",
+              "7.25",
+              "7.25",
+              "7.02",
+              "-0.68%",
+              "20"
+            ],
+            [
+              "May 15, 2026",
+              "7.30",
+              "7.30",
+              "7.30",
+              "7.30",
+              "7.07",
+              "2.82%",
+              "250"
+            ],
+            [
+              "May 14, 2026",
+              "7.10",
+              "7.10",
+              "7.10",
+              "7.10",
+              "6.88",
+              "-1.39%",
+              "5,500"
+            ],
+            [
+              "May 12, 2026",
+              "6.95",
+              "7.20",
+              "6.95",
+              "7.20",
+              "6.98",
+              "4.35%",
+              "36,996"
+            ],
+            [
+              "May 7, 2026",
+              "6.60",
+              "6.90",
+              "6.60",
+              "6.90",
+              "6.68",
+              "7.81%",
+              "21,352"
+            ],
+            [
+              "May 6, 2026",
+              "6.45",
+              "6.45",
+              "6.40",
+              "6.40",
+              "6.20",
+              "-3.03%",
+              "1,500"
+            ],
+            [
+              "Apr 30, 2026",
+              "6.60",
+              "6.60",
+              "6.60",
+              "6.60",
+              "6.39",
+              "3.94%",
+              "2,000"
+            ],
+            [
+              "Apr 27, 2026",
+              "6.45",
+              "6.45",
+              "6.35",
+              "6.35",
+              "6.15",
+              "-1.55%",
+              "500"
+            ],
+            [
+              "Apr 24, 2026",
+              "6.50",
+              "6.50",
+              "6.45",
+              "6.45",
+              "6.25",
+              "-0.77%",
+              "500"
+            ],
+            [
+              "Apr 23, 2026",
+              "6.50",
+              "6.50",
+              "6.50",
+              "6.50",
+              "6.30",
+              "-4.41%",
+              "59"
+            ],
+            [
+              "Apr 20, 2026",
+              "6.65",
+              "6.80",
+              "6.60",
+              "6.80",
+              "6.59",
+              "5.43%",
+              "685"
+            ],
+            [
+              "Apr 16, 2026",
+              "6.80",
+              "6.80",
+              "6.45",
+              "6.45",
+              "6.25",
+              "-9.79%",
+              "480"
+            ],
+            [
+              "Apr 10, 2026",
+              "6.55",
+              "7.15",
+              "6.55",
+              "7.15",
+              "6.93",
+              "10.00%",
+              "2,823"
+            ],
+            [
+              "Apr 9, 2026",
+              "6.50",
+              "6.50",
+              "6.50",
+              "6.50",
+              "6.30",
+              "3.17%",
+              "1,675"
+            ],
+            [
+              "Apr 2, 2026",
+              "6.30",
+              "6.30",
+              "6.30",
+              "6.30",
+              "6.10",
+              "-",
+              "15"
+            ],
+            [
+              "Apr 1, 2026",
+              "6.30",
+              "6.30",
+              "6.30",
+              "6.30",
+              "6.10",
+              "2.44%",
+              "200"
+            ],
+            [
+              "Mar 27, 2026",
+              "6.15",
+              "6.15",
+              "6.15",
+              "6.15",
+              "5.96",
+              "-3.15%",
+              "500"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "exchange_name": "Zagreb Stock Exchange",
+  "country": "Croatia"
+}

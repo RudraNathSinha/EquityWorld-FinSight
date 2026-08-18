@@ -1,0 +1,3257 @@
+[
+    {
+        "Symbol":"AAPL",
+        "Company_Name":"Apple Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Radio and Television Broadcasting and Communications Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"994529",
+        "Company_Name":"NVIDIA Corporation",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"NVDA",
+        "Company_Name":"NVIDIA Corporation",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"GOOGL",
+        "Company_Name":"Alphabet Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Internet Content & Information",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"MSFT",
+        "Company_Name":"Microsoft Corporation",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"AMZN",
+        "Company_Name":"Amazon.com, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Catalog and Mail-Order Houses",
+        "Sector":null
+    },
+    {
+        "Symbol":"SPCX",
+        "Company_Name":"Space Exploration Technologies Corp.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Communications Services, Not Elsewhere Classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"META",
+        "Company_Name":"Meta Platforms, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"TSLA",
+        "Company_Name":"Tesla, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Motor Vehicles and Passenger Car Bodies",
+        "Sector":null
+    },
+    {
+        "Symbol":"BRK",
+        "Company_Name":"Berkshire Hathaway Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Conglomerates",
+        "Sector":null
+    },
+    {
+        "Symbol":"LLY",
+        "Company_Name":"Eli Lilly and Company",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Drug Manufacturers - General",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"MU",
+        "Company_Name":"Micron Technology, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"AMD",
+        "Company_Name":"Advanced Micro Devices, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"V",
+        "Company_Name":"Visa Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Functions Related to Depository Banking, Not Elsewhere Classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"XOM",
+        "Company_Name":"ExxonMobil Holdings Corporation",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Oil & Gas Integrated",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"ASML",
+        "Company_Name":"ASML Holding N.V.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Semiconductor Equipment & Materials",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"INTC",
+        "Company_Name":"Intel Corporation",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"CSCO",
+        "Company_Name":"Cisco Systems, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Computer Communications Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"BAC",
+        "Company_Name":"Bank of America Corporation",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"AMAT",
+        "Company_Name":"Applied Materials, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Special Industry Machinery, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"UNH",
+        "Company_Name":"UnitedHealth Group Incorporated",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Hospital and Medical Service Plans",
+        "Sector":null
+    },
+    {
+        "Symbol":"KO",
+        "Company_Name":"The Coca-Cola Company",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Beverages - Non-Alcoholic",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"CVX",
+        "Company_Name":"Chevron Corporation",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Petroleum Refining",
+        "Sector":null
+    },
+    {
+        "Symbol":"CAT",
+        "Company_Name":"Caterpillar Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Farm & Heavy Construction Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"GE",
+        "Company_Name":"General Electric Company",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"ORCL",
+        "Company_Name":"Oracle Corporation",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Software - Infrastructure",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"RO",
+        "Company_Name":"Roche Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Drug Manufacturers - General",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"ROP",
+        "Company_Name":"Roche Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Drug Manufacturers - General",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"PG",
+        "Company_Name":"The Procter & Gamble Company",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Soap, Detergents, And Cleaning Preparations; Perfumes, Cosmetics, and Other Toilet Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"NFLX",
+        "Company_Name":"Netflix, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Video Tape Rental",
+        "Sector":null
+    },
+    {
+        "Symbol":"PMI",
+        "Company_Name":"Philip Morris International Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Tobacco",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"NOVN",
+        "Company_Name":"Novartis AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Drug Manufacturers - General",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"NOVNEE",
+        "Company_Name":"Novartis AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Drug Manufacturers - General",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"PLTR",
+        "Company_Name":"Palantir Technologies Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"RTX",
+        "Company_Name":"RTX Corporation",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Aircraft Engines and Engine Parts",
+        "Sector":null
+    },
+    {
+        "Symbol":"MC",
+        "Company_Name":"LVMH MoÃ«t Hennessy - Louis Vuitton, SociÃ©tÃ© EuropÃ©enne",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Luxury Goods",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"NESN",
+        "Company_Name":"NestlÃ© S.A.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Packaged Foods",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"WFC",
+        "Company_Name":"Wells Fargo & Company",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"TXN",
+        "Company_Name":"Texas Instruments Incorporated",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"SIE",
+        "Company_Name":"Siemens Aktiengesellschaft",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Conglomerates",
+        "Sector":null
+    },
+    {
+        "Symbol":"AXP",
+        "Company_Name":"American Express Company",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Personal Credit Institutions",
+        "Sector":null
+    },
+    {
+        "Symbol":"IBM",
+        "Company_Name":"International Business Machines Corporation",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"SAP",
+        "Company_Name":"SAP SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"TMUS",
+        "Company_Name":"T-Mobile US, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Telecommunications Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"TTE",
+        "Company_Name":"TotalEnergies SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Petroleum Refining",
+        "Sector":null
+    },
+    {
+        "Symbol":"PEP",
+        "Company_Name":"PepsiCo, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Beverages - Non-Alcoholic",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"MCD",
+        "Company_Name":"McDonald's Corporation",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Eating Places",
+        "Sector":null
+    },
+    {
+        "Symbol":"ABT",
+        "Company_Name":"Abbott Laboratories",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical Devices",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"ABBN",
+        "Company_Name":"ABB Ltd",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Electrical Equipment & Parts",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"ABBNE",
+        "Company_Name":"ABB Ltd",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Switchgear and Switchboard Apparatus",
+        "Sector":null
+    },
+    {
+        "Symbol":"DIS",
+        "Company_Name":"The Walt Disney Company",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Diversified Multi-Media",
+        "Sector":null
+    },
+    {
+        "Symbol":"GILD",
+        "Company_Name":"Gilead Sciences, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"QCOM",
+        "Company_Name":"QUALCOMM Incorporated",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"UBSG",
+        "Company_Name":"UBS Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"MRVL",
+        "Company_Name":"Marvell Technology, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"T",
+        "Company_Name":"AT&T Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Radiotelephone Communications",
+        "Sector":null
+    },
+    {
+        "Symbol":"BKNG",
+        "Company_Name":"Booking Holdings Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Travel Services",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"DTE",
+        "Company_Name":"Deutsche Telekom AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Telephone Communications, Except Radiotelephone",
+        "Sector":null
+    },
+    {
+        "Symbol":"CRM",
+        "Company_Name":"Salesforce, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"ENR",
+        "Company_Name":"Siemens Energy AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Engines And Turbines",
+        "Sector":null
+    },
+    {
+        "Symbol":"UBER",
+        "Company_Name":"Uber Technologies, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"PFE",
+        "Company_Name":"Pfizer Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Other",
+        "Sector":null
+    },
+    {
+        "Symbol":"CFR",
+        "Company_Name":"Compagnie FinanciÃ¨re Richemont SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Luxury Goods",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"BNP",
+        "Company_Name":"BNP Paribas SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"LMT",
+        "Company_Name":"Lockheed Martin Corporation",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Aerospace & Defense",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"BMY",
+        "Company_Name":"Bristol-Myers Squibb Company",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical - Pharmaceuticals",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"ISP",
+        "Company_Name":"Intesa Sanpaolo S.p.A.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"GLW",
+        "Company_Name":"Corning Incorporated",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Electronic Components",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"ZURN",
+        "Company_Name":"Zurich Insurance Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Insurance - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"ENEL",
+        "Company_Name":"Enel SpA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Electric Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"MO",
+        "Company_Name":"Altria Group, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Cigarettes",
+        "Sector":null
+    },
+    {
+        "Symbol":"MDT",
+        "Company_Name":"Medtronic plc",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Electromedical and Electrotherapeutic Apparatus",
+        "Sector":null
+    },
+    {
+        "Symbol":"SPOT",
+        "Company_Name":"Spotify Technology S.A.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"CS",
+        "Company_Name":"AXA SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Life Insurance",
+        "Sector":null
+    },
+    {
+        "Symbol":"SNOW",
+        "Company_Name":"Snowflake Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"SAN",
+        "Company_Name":"Sanofi",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Pharmaceutical Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"INGA",
+        "Company_Name":"ING Groep N.V.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"ADBE",
+        "Company_Name":"Adobe Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"PRX",
+        "Company_Name":"Prosus N.V.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Catalog and Mail-Order Houses",
+        "Sector":null
+    },
+    {
+        "Symbol":"FCX",
+        "Company_Name":"Freeport-McMoRan Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Metal Mining",
+        "Sector":null
+    },
+    {
+        "Symbol":"MMM",
+        "Company_Name":"3M Company",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Conglomerates",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"IFX",
+        "Company_Name":"Infineon Technologies AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"EMR",
+        "Company_Name":"Emerson Electric Co.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Consumer Electronics",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"ENI",
+        "Company_Name":"Eni S.p.A.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Petroleum Refining",
+        "Sector":null
+    },
+    {
+        "Symbol":"MDLZ",
+        "Company_Name":"Mondelez International, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Cookies and Crackers",
+        "Sector":null
+    },
+    {
+        "Symbol":"HOOD",
+        "Company_Name":"Robinhood Markets, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Security Brokers, Dealers, and Flotation Companies",
+        "Sector":null
+    },
+    {
+        "Symbol":"AEM",
+        "Company_Name":"Agnico Eagle Mines Limited",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Gold And Silver Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"MUV2",
+        "Company_Name":"MÃ¼nchener RÃ¼ckversicherungs-Gesellschaft Aktiengesellschaft in MÃ¼nchen",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Insurance - Reinsurance",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"DHL",
+        "Company_Name":"Deutsche Post AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Trucking And Courier Services, Except Air",
+        "Sector":null
+    },
+    {
+        "Symbol":"CL",
+        "Company_Name":"Colgate-Palmolive Company",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Perfumes, Cosmetics, and Other Toilet Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"MER",
+        "Company_Name":"Merck KGaA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"DBK",
+        "Company_Name":"Deutsche Bank Aktiengesellschaft",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"B",
+        "Company_Name":"Barrick Mining Corporation",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Gold And Silver Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"NKE",
+        "Company_Name":"NIKE, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Rubber and Plastics Footwear",
+        "Sector":null
+    },
+    {
+        "Symbol":"RHM",
+        "Company_Name":"Rheinmetall AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Aerospace & Defense",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"EOAN",
+        "Company_Name":"E.ON SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Regulated Electric",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"OXY",
+        "Company_Name":"Occidental Petroleum Corporation",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Crude Petroleum and Natural Gas",
+        "Sector":null
+    },
+    {
+        "Symbol":"BAYN",
+        "Company_Name":"Bayer Aktiengesellschaft",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Drug Manufacturers - General",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"DB1",
+        "Company_Name":"Deutsche BÃ¶rse AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Financial Data & Stock Exchanges",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"AAM",
+        "Company_Name":"Anglo American plc",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"GALD",
+        "Company_Name":"Galderma Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"HOLN",
+        "Company_Name":"Holcim AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Building Materials",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"BAS",
+        "Company_Name":"BASF SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"BN",
+        "Company_Name":"Danone S.A.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Food and Kindred Products",
+        "Sector":null
+    },
+    {
+        "Symbol":"CARR",
+        "Company_Name":"Carrier Global Corporation",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Air-Conditioning and Warm Air Heating Equipment and Commercial and Industrial Refrigeration Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"MBG",
+        "Company_Name":"Mercedes-Benz Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Auto Manufacturers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"LONN",
+        "Company_Name":"Lonza Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Diagnostics & Research",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"SREN",
+        "Company_Name":"Swiss Re AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Insurance - Reinsurance",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"SRENE",
+        "Company_Name":"Swiss Re AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Fire, Marine, and Casualty Insurance",
+        "Sector":null
+    },
+    {
+        "Symbol":"SHL",
+        "Company_Name":"Siemens Healthineers AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Electromedical and Electrotherapeutic Apparatus",
+        "Sector":null
+    },
+    {
+        "Symbol":"CBK",
+        "Company_Name":"Commerzbank AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"RWE",
+        "Company_Name":"RWE Aktiengesellschaft",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Utilities - Renewable",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"VOW3",
+        "Company_Name":"Volkswagen AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Motor Vehicles and Passenger Car Bodies",
+        "Sector":null
+    },
+    {
+        "Symbol":"COIN",
+        "Company_Name":"Coinbase Global, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Security and Commodity Brokers, Dealers, Exchanges, and Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"GOB",
+        "Company_Name":"Compagnie de Saint-Gobain S.A.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Building Products & Equipment",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"DTG",
+        "Company_Name":"Daimler Truck Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Truck and Bus Bodies",
+        "Sector":null
+    },
+    {
+        "Symbol":"BMW",
+        "Company_Name":"Bayerische Motoren Werke Aktiengesellschaft",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Auto Manufacturers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"MCHP",
+        "Company_Name":"Microchip Technology Incorporated",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"SCMN",
+        "Company_Name":"Swisscom AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Telecom Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"HOT",
+        "Company_Name":"HOCHTIEF Aktiengesellschaft",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Engineering & Construction",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"GIVN",
+        "Company_Name":"Givaudan SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"SDZ",
+        "Company_Name":"Sandoz Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"SIKA",
+        "Company_Name":"Sika AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"AD",
+        "Company_Name":"Koninklijke Ahold Delhaize N.V.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Grocery Stores",
+        "Sector":null
+    },
+    {
+        "Symbol":"HNR1",
+        "Company_Name":"Hannover RÃ¼ck SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Insurance - Life",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"HEN",
+        "Company_Name":"Henkel AG & Co. KGaA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Soap, Detergents, And Cleaning Preparations; Perfumes, Cosmetics, and Other Toilet Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"TLX",
+        "Company_Name":"Talanx AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Insurance - Life",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"ALC",
+        "Company_Name":"Alcon Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical Instruments & Supplies",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"ALCE",
+        "Company_Name":"Alcon Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Ophthalmic Goods",
+        "Sector":null
+    },
+    {
+        "Symbol":"NTR",
+        "Company_Name":"Nutrien Ltd.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Agricultural Chemicals",
+        "Sector":null
+    },
+    {
+        "Symbol":"HEID",
+        "Company_Name":"Heidelberg Materials AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Building Materials",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"SLHN",
+        "Company_Name":"Swiss Life Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Insurance - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"SCHN",
+        "Company_Name":"Schindler Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"SCHNE",
+        "Company_Name":"Schindler Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Construction, Mining, And Materials Handling",
+        "Sector":null
+    },
+    {
+        "Symbol":"SCHP",
+        "Company_Name":"Schindler Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"SCHPE",
+        "Company_Name":"Schindler Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Construction, Mining, And Materials Handling",
+        "Sector":null
+    },
+    {
+        "Symbol":"ON",
+        "Company_Name":"ON Semiconductor Corporation",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"ADS",
+        "Company_Name":"adidas AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Rubber and Plastics Footwear",
+        "Sector":null
+    },
+    {
+        "Symbol":"KHC",
+        "Company_Name":"The Kraft Heinz Company",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Packaged Foods",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"KNIN",
+        "Company_Name":"Kuehne + Nagel International AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Integrated Freight & Logistics",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"FRE",
+        "Company_Name":"Fresenius SE & Co. KGaA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical Care Facilities",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"KG",
+        "Company_Name":"Kinross Gold Corporation",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"AMRZ",
+        "Company_Name":"Amrize AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Building Materials",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"AMRZE",
+        "Company_Name":"Amrize AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Cement, Hydraulic",
+        "Sector":null
+    },
+    {
+        "Symbol":"LISN",
+        "Company_Name":"Chocoladefabriken Lindt & SprÃ¼ngli AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Confectioners",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"LISNE",
+        "Company_Name":"Chocoladefabriken Lindt & SprÃ¼ngli AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Sugar And Confectionery Products",
+        "Sector":null
+    },
+    {
+        "Symbol":"LISP",
+        "Company_Name":"Chocoladefabriken Lindt & SprÃ¼ngli AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Confectioners",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"LISPE",
+        "Company_Name":"Chocoladefabriken Lindt & SprÃ¼ngli AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Sugar And Confectionery Products",
+        "Sector":null
+    },
+    {
+        "Symbol":"HBAN",
+        "Company_Name":"Helvetia Baloise Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Insurance - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"DSFIR",
+        "Company_Name":"DSM-Firmenich AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"HAL",
+        "Company_Name":"Halliburton Company",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"EMSN",
+        "Company_Name":"EMS-CHEMIE HOLDING AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"SGSN",
+        "Company_Name":"SGS SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Consulting Services",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"VACN",
+        "Company_Name":"VAT Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"MTX",
+        "Company_Name":"MTU Aero Engines AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Aircraft Engines and Engine Parts",
+        "Sector":null
+    },
+    {
+        "Symbol":"FSLR",
+        "Company_Name":"First Solar, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Solar",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"GEBN",
+        "Company_Name":"Geberit AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Building Products & Equipment",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"GEBNE",
+        "Company_Name":"Geberit AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Building Products & Equipment",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"PGHN",
+        "Company_Name":"Partners Group Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"VNA",
+        "Company_Name":"Vonovia SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate",
+        "Sector":null
+    },
+    {
+        "Symbol":"BEI",
+        "Company_Name":"Beiersdorf Aktiengesellschaft",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Household & Personal Products",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"KBX",
+        "Company_Name":"Knorr-Bremse AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Auto Parts",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"STMN",
+        "Company_Name":"Straumann Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical Instruments & Supplies",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"PAAS",
+        "Company_Name":"Pan American Silver Corp.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Gold And Silver Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"ZBH",
+        "Company_Name":"Zimmer Biomet Holdings, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical Devices",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"BAER",
+        "Company_Name":"Julius BÃ¤r Gruppe AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"SMCI",
+        "Company_Name":"Super Micro Computer, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Computer And Office Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"WKL",
+        "Company_Name":"Wolters Kluwer N.V.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Legal Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"CON",
+        "Company_Name":"Continental Aktiengesellschaft",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"DWS",
+        "Company_Name":"DWS Group GmbH & Co. KGaA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Security and Commodity Brokers, Dealers, Exchanges, and Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"WILL",
+        "Company_Name":"OmniVision Integrated Circuits Group, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"SOON",
+        "Company_Name":"Sonova Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical Devices",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"CDE",
+        "Company_Name":"Coeur Mining, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Gold And Silver Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"SRT3",
+        "Company_Name":"Sartorius Aktiengesellschaft",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Laboratory Analytical Instruments",
+        "Sector":null
+    },
+    {
+        "Symbol":"LOGNE",
+        "Company_Name":"Logitech International S.A.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Computer Peripheral Equipment, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"LOGN",
+        "Company_Name":"Logitech International S.A.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Computer Hardware",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"SY1",
+        "Company_Name":"Symrise AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Perfumes, Cosmetics, and Other Toilet Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"FME",
+        "Company_Name":"Fresenius Medical Care AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical Care Facilities",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"BCVN",
+        "Company_Name":"Banque Cantonale Vaudoise",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"DHER",
+        "Company_Name":"Delivery Hero SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Catalog and Mail-Order Houses",
+        "Sector":null
+    },
+    {
+        "Symbol":"SPSN",
+        "Company_Name":"Swiss Prime Site AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate - Diversified",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"BEAN",
+        "Company_Name":"BELIMO Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Building Products & Equipment",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"LHA",
+        "Company_Name":"Deutsche Lufthansa AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Airlines",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"G1A",
+        "Company_Name":"GEA Group Aktiengesellschaft",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Special Industry Machinery, Except Metalworking",
+        "Sector":null
+    },
+    {
+        "Symbol":"DFSH",
+        "Company_Name":"Jiangsu Eastern Shenghong Co.,Ltd.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Textile Mill Products",
+        "Sector":null
+    },
+    {
+        "Symbol":"UHR",
+        "Company_Name":"The Swatch Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Luxury Goods",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"UHRN",
+        "Company_Name":"The Swatch Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Luxury Goods",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"HUAYO",
+        "Company_Name":"Zhejiang Huayou Cobalt Co., Ltd",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Industrial Inorganic Chemicals",
+        "Sector":null
+    },
+    {
+        "Symbol":"HAG",
+        "Company_Name":"Hensoldt AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Search, Detection, Navigation, Guidance, Aeronautical, and Nautical Systems and Instruments",
+        "Sector":null
+    },
+    {
+        "Symbol":"NDX1",
+        "Company_Name":"Nordex SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Engines And Turbines",
+        "Sector":null
+    },
+    {
+        "Symbol":"PAH3",
+        "Company_Name":"Porsche Automobil Holding SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Motor Vehicles and Passenger Car Bodies",
+        "Sector":null
+    },
+    {
+        "Symbol":"BNR",
+        "Company_Name":"Brenntag SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Industrial Distribution",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"HL",
+        "Company_Name":"Hecla Mining Company",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Gold And Silver Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"AAL",
+        "Company_Name":"American Airlines Group Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Air Transportation, Scheduled",
+        "Sector":null
+    },
+    {
+        "Symbol":"EVK",
+        "Company_Name":"Evonik Industries AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"SUPCON",
+        "Company_Name":"Supcon Technology Co.,Ltd",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"General Industrial Machinery and Equipment, Not Elsewhere",
+        "Sector":null
+    },
+    {
+        "Symbol":"NDA",
+        "Company_Name":"Aurubis AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Primary Smelting And Refining Of Nonferrous Metals",
+        "Sector":null
+    },
+    {
+        "Symbol":"FHZN",
+        "Company_Name":"Flughafen ZÃ¼rich AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Airports & Air Services",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"HLE",
+        "Company_Name":"HELLA GmbH & Co. KGaA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Auto Parts",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"RAA",
+        "Company_Name":"RATIONAL Aktiengesellschaft",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Industrial - Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"BKW",
+        "Company_Name":"BKW AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Utilities - Renewable",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"TKA",
+        "Company_Name":"thyssenkrupp AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Miscellaneous Primary Metal Products",
+        "Sector":null
+    },
+    {
+        "Symbol":"AVOL",
+        "Company_Name":"Avolta AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"ACLN",
+        "Company_Name":"Accelleron Industries AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"ACLNE",
+        "Company_Name":"Accelleron Industries AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Motors and Generators",
+        "Sector":null
+    },
+    {
+        "Symbol":"PSPN",
+        "Company_Name":"PSP Swiss Property AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"ZAL",
+        "Company_Name":"Zalando SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"SQN",
+        "Company_Name":"Swissquote Group Holding SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Capital Markets",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"BARN",
+        "Company_Name":"Barry Callebaut AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Confectioners",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"VZN",
+        "Company_Name":"VZ Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"NEMA",
+        "Company_Name":"Nemetschek SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"GOTION",
+        "Company_Name":"Gotion High-tech Co.,Ltd.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Switchgear and Switchboard Apparatus",
+        "Sector":null
+    },
+    {
+        "Symbol":"GRKP",
+        "Company_Name":"GraubÃ¼ndner Kantonalbank",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"FRA",
+        "Company_Name":"Fraport AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Airports, Flying Fields, and Airport Terminal Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"SIGN",
+        "Company_Name":"SIG Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Packaging & Containers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"BANB",
+        "Company_Name":"Bachem Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"SCR",
+        "Company_Name":"SCOR SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Insurance-Reinsurance",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"LUKN",
+        "Company_Name":"Luzerner Kantonalbank AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"EVD",
+        "Company_Name":"CTS Eventim AG & Co. KGaA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Miscellaneous Amusement And Recreation",
+        "Sector":null
+    },
+    {
+        "Symbol":"O2D",
+        "Company_Name":"TelefÃ³nica Deutschland Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Telecommunications Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"YJET",
+        "Company_Name":"Yangzhou Yangjie Electronic Technology Co., Ltd.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"SFSN",
+        "Company_Name":"SFS Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Tools & Accessories",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"YPSN",
+        "Company_Name":"Ypsomed Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical Instruments & Supplies",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"G24",
+        "Company_Name":"Scout24 SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Business Services",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"EFGN",
+        "Company_Name":"EFG International AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"KGX",
+        "Company_Name":"KION GROUP AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Industrial - Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"SUN",
+        "Company_Name":"Sulzer AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"VONN",
+        "Company_Name":"Vontobel Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"EMMN",
+        "Company_Name":"Emmi AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Packaged Foods",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"OSR",
+        "Company_Name":"OSRAM Licht AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Electrical Equipment & Parts",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"TEMN",
+        "Company_Name":"Temenos AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"RRTL",
+        "Company_Name":"RTL Group S.A.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Television Broadcasting Stations",
+        "Sector":null
+    },
+    {
+        "Symbol":"R3NK",
+        "Company_Name":"RENK Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Miscellaneous Transportation Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"DKSH",
+        "Company_Name":"DKSH Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Consulting Services",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"GALE",
+        "Company_Name":"Galenica AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical Distribution",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"GSI",
+        "Company_Name":"Hangzhou Greatstar Industrial Co., Ltd",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Cutlery, Handtools, And General Hardware",
+        "Sector":null
+    },
+    {
+        "Symbol":"GF",
+        "Company_Name":"Georg Fischer AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"BC8",
+        "Company_Name":"Bechtle AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"SWD",
+        "Company_Name":"Sunwoda Electronic Co.,Ltd",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Miscellaneous Electrical Machinery, Equipment, and Supplies",
+        "Sector":null
+    },
+    {
+        "Symbol":"BSKP",
+        "Company_Name":"Basler Kantonalbank",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"GEM",
+        "Company_Name":"GEM Co., Ltd.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Industrial Inorganic Chemicals",
+        "Sector":null
+    },
+    {
+        "Symbol":"WCH",
+        "Company_Name":"Wacker Chemie AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Plastics Materials, Synthetic Resins, and Nonvulcanizable Elastomers",
+        "Sector":null
+    },
+    {
+        "Symbol":"ADEN",
+        "Company_Name":"Adecco Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Staffing & Employment Services",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"UEC",
+        "Company_Name":"Uranium Energy Corp.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Miscellaneous Metal Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"SGKN",
+        "Company_Name":"St. Galler Kantonalbank AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"PUM",
+        "Company_Name":"PUMA SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Footwear & Accessories",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"IFCN",
+        "Company_Name":"INFICON Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Scientific & Technical Instruments",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"DESN",
+        "Company_Name":"Dottikon ES Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"KEDA",
+        "Company_Name":"Keda Industrial Group Co., Ltd.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Industrial and Commercial Machinery and Computer Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"LEG",
+        "Company_Name":"LEG Immobilien SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"REIT - Residential",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"AIXA",
+        "Company_Name":"AIXTRON SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Special Industry Machinery, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"BEKN",
+        "Company_Name":"Berner Kantonalbank AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"ALLN",
+        "Company_Name":"Allreal Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"HUBN",
+        "Company_Name":"Huber+Suhner AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Communication Equipment",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"TUI1",
+        "Company_Name":"TUI AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Transportation Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"LLBN",
+        "Company_Name":"Liechtensteinische Landesbank Aktiengesellschaft",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"KRN",
+        "Company_Name":"Krones AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"General Industrial Machinery And Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"TKBP",
+        "Company_Name":"Thurgauer Kantonalbank",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"SFZN",
+        "Company_Name":"Siegfried Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"SSNE",
+        "Company_Name":"Ningbo Shanshan Co.,Ltd.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Apparel and Other Finished Products Made From Fabrics and Similar Materials",
+        "Sector":null
+    },
+    {
+        "Symbol":"1U1",
+        "Company_Name":"1&1 AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Telephone Communications, Except Radiotelephone",
+        "Sector":null
+    },
+    {
+        "Symbol":"FIE",
+        "Company_Name":"Fielmann Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Ophthalmic Goods",
+        "Sector":null
+    },
+    {
+        "Symbol":"BUCN",
+        "Company_Name":"Bucher Industries AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"SUNN",
+        "Company_Name":"Sunrise Communications AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Telecom Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"ZUGER",
+        "Company_Name":"Zuger Kantonalbank",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"SIX2",
+        "Company_Name":"Sixt SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Automotive Rental And Leasing, Without Drivers",
+        "Sector":null
+    },
+    {
+        "Symbol":"CLN",
+        "Company_Name":"Clariant AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"LEPU",
+        "Company_Name":"Lepu Medical Technology (Beijing) Co., Ltd.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Surgical and Medical Instruments and Apparatus",
+        "Sector":null
+    },
+    {
+        "Symbol":"GBF",
+        "Company_Name":"Bilfinger SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Engineering & Construction",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"MOVE",
+        "Company_Name":"Medacta Group SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical Devices",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"FNTN",
+        "Company_Name":"freenet AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Radiotelephone Communications",
+        "Sector":null
+    },
+    {
+        "Symbol":"CMBN",
+        "Company_Name":"Cembra Money Bank AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"COTN",
+        "Company_Name":"Comet Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Scientific & Technical Instruments",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"MOBN",
+        "Company_Name":"Mobimo Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"SMG",
+        "Company_Name":"SMG Swiss Marketplace Group Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Internet Content & Information",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"SZG",
+        "Company_Name":"Salzgitter AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Steel Works, Blast Furnaces (Including Coke Ovens), and Rolling Mills",
+        "Sector":null
+    },
+    {
+        "Symbol":"WKBN",
+        "Company_Name":"Walliser Kantonalbank",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"SRAIL",
+        "Company_Name":"Stadler Rail AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Railroads",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"VATN",
+        "Company_Name":"Valiant Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"VATNE",
+        "Company_Name":"Valiant Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"AFX",
+        "Company_Name":"Carl Zeiss Meditec AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Electromedical and Electrotherapeutic Apparatus",
+        "Sector":null
+    },
+    {
+        "Symbol":"SDF",
+        "Company_Name":"K+S Aktiengesellschaft",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Agricultural Inputs",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"BOSS",
+        "Company_Name":"Hugo Boss AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Footwear & Accessories",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"ALSN",
+        "Company_Name":"ALSO Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Electronics & Computer Distribution",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"DOKA",
+        "Company_Name":"dormakaba Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Building Products & Equipment",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"DAE",
+        "Company_Name":"DÃ¤twyler Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Industrial Distribution",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"FDCB",
+        "Company_Name":"FangDa Carbon New Material Co.,Ltd",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Electrical Industrial Apparatus",
+        "Sector":null
+    },
+    {
+        "Symbol":"UUUU",
+        "Company_Name":"Energy Fuels Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Miscellaneous Metal Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"PLUG",
+        "Company_Name":"Plug Power Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"VAHN",
+        "Company_Name":"Vaudoise Assurances Holding SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Insurance - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"TECN",
+        "Company_Name":"Tecan Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical Instruments & Supplies",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"BLKB",
+        "Company_Name":"Basellandschaftliche Kantonalbank",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"BCGE",
+        "Company_Name":"Banque Cantonale de GenÃ¨ve SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"CFT",
+        "Company_Name":"Compagnie FinanciÃ¨re Tradition SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Capital Markets",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"CFTE",
+        "Company_Name":"Compagnie FinanciÃ¨re Tradition SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Security Brokers, Dealers, and Flotation Companies",
+        "Sector":null
+    },
+    {
+        "Symbol":"SENIOR",
+        "Company_Name":"Shenzhen Senior Technology Material Co., Ltd.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Chemicals and Allied Products",
+        "Sector":null
+    },
+    {
+        "Symbol":"SZU",
+        "Company_Name":"SÃ¼dzucker AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Sugar And Confectionery Products",
+        "Sector":null
+    },
+    {
+        "Symbol":"JCARE",
+        "Company_Name":"Joincare Pharmaceutical Group Industry Co.,Ltd.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Pharmaceutical Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"WAF",
+        "Company_Name":"Siltronic AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Industrial - Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"AT1",
+        "Company_Name":"Aroundtown SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate Operators (except Developers) And Lessors",
+        "Sector":null
+    },
+    {
+        "Symbol":"KARN",
+        "Company_Name":"Kardex Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"IREN",
+        "Company_Name":"Investis Holding SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"JEN",
+        "Company_Name":"Jenoptik AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Hardware, Equipment & Parts",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"SWON",
+        "Company_Name":"SoftwareOne Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"KUDO",
+        "Company_Name":"Kunshan Dongwei Technology Co., Ltd.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Special Industry Machinery, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"BOSN",
+        "Company_Name":"Bossard Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Industrial Distribution",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"ISN",
+        "Company_Name":"Intershop Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"GT",
+        "Company_Name":"The Goodyear Tire & Rubber Company",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Auto Parts",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"BCHN",
+        "Company_Name":"Burckhardt Compression Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"IDIA",
+        "Company_Name":"Idorsia Ltd",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"AMS",
+        "Company_Name":"ams-OSRAM AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"JFN",
+        "Company_Name":"Jungfraubahn Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Railroads",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"OERL",
+        "Company_Name":"OC Oerlikon Corporation AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"AERO",
+        "Company_Name":"Montana Aerospace AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Aerospace & Defense",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"ZHT",
+        "Company_Name":"Zhejiang HangKe Technology Incorporated Company",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Instruments for Measuring and Testing of Electricity and Electrical Signals",
+        "Sector":null
+    },
+    {
+        "Symbol":"PPGN",
+        "Company_Name":"PolyPeptide Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"BRKN",
+        "Company_Name":"Burkhalter Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Engineering & Construction",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"TXGN",
+        "Company_Name":"TX Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Publishing",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"TXGNE",
+        "Company_Name":"TX Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Printing, Publishing, and Allied Industries",
+        "Sector":null
+    },
+    {
+        "Symbol":"WAC",
+        "Company_Name":"Wacker Neuson SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Agricultural - Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"HIAG",
+        "Company_Name":"HIAG Immobilien Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate - Diversified",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"ARYN",
+        "Company_Name":"ARYZTA AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Packaged Foods",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"SKAN",
+        "Company_Name":"SKAN Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical Instruments & Supplies",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"LAND",
+        "Company_Name":"Landis+Gyr Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Electrical Equipment & Parts",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"REHN",
+        "Company_Name":"Romande Energie Holding SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Utilities - Renewable",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"SMHN",
+        "Company_Name":"SUSS MicroTec SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Special Industry Machinery, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"WUW",
+        "Company_Name":"WÃ¼stenrot & WÃ¼rttembergische AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Insurance - Life",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"FORN",
+        "Company_Name":"Forbo Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Building Products & Equipment",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"RDC",
+        "Company_Name":"Redcare Pharmacy NV",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Drug Stores and Proprietary Stores",
+        "Sector":null
+    },
+    {
+        "Symbol":"INRN",
+        "Company_Name":"Interroll Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"IMPN",
+        "Company_Name":"Implenia AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Engineering & Construction",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"DUE",
+        "Company_Name":"DÃ¼rr Aktiengesellschaft",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"General Industrial Machinery And Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"ZUGN",
+        "Company_Name":"Zug Estates Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate - Diversified",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"AI",
+        "Company_Name":"C3.ai, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"CHAM",
+        "Company_Name":"Cham Swiss Properties AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Other",
+        "Sector":null
+    },
+    {
+        "Symbol":"SENS",
+        "Company_Name":"Sensirion Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Scientific & Technical Instruments",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"BELL",
+        "Company_Name":"Bell Food Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Packaged Foods",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"AEVS",
+        "Company_Name":"Aevis Victoria SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical Care Facilities",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"MED",
+        "Company_Name":"Medartis Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical Devices",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"COPN",
+        "Company_Name":"Cosmo N.V.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Drug Manufacturers - General",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"NEAG",
+        "Company_Name":"naturenergie holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Utilities - Renewable",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"EPIC",
+        "Company_Name":"EPIC Suisse AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"KURN",
+        "Company_Name":"Kuros Biosciences AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical Devices",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"PLAN",
+        "Company_Name":"Plazza AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate - Diversified",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"GXI",
+        "Company_Name":"Gerresheimer AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical Instruments & Supplies",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"INFRAC",
+        "Company_Name":"Infracore SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate - Diversified",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"RSGN",
+        "Company_Name":"R&S Group Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Electrical Equipment & Parts",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"ZEHN",
+        "Company_Name":"Zehnder Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Building Products & Equipment",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"AUTN",
+        "Company_Name":"Autoneum Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Auto Parts",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"COK",
+        "Company_Name":"Cancom SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Computer Integrated Systems Design",
+        "Sector":null
+    },
+    {
+        "Symbol":"BSLN",
+        "Company_Name":"Basilea Pharmaceutica AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"BMAG",
+        "Company_Name":"Bajaj Mobility AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Auto Manufacturers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"MOZN",
+        "Company_Name":"mobilezone holding ag",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"WARN",
+        "Company_Name":"Warteck Invest AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"APGN",
+        "Company_Name":"APG|SGA SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Advertising Agencies",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"VPBN",
+        "Company_Name":"VP Bank AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"FREN",
+        "Company_Name":"Fundamenta Real Estate AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"LEHN",
+        "Company_Name":"LEM Holding SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Electronic Components",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"EVT",
+        "Company_Name":"Evotec SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical - Pharmaceuticals",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"NOEJ",
+        "Company_Name":"NORMA Group SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Industrial - Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"CICN",
+        "Company_Name":"Cicor Technologies Ltd.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Electronic Components",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"HYQ",
+        "Company_Name":"Hypoport SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Financial - Credit Services",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"DOCM",
+        "Company_Name":"DocMorris AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Pharmaceutical Retailers",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"CNTL",
+        "Company_Name":"Centiel AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Electrical Equipment & Parts",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"SWTQ",
+        "Company_Name":"Schweiter Technologies AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Building Products & Equipment",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"2HQ",
+        "Company_Name":"Tilray Brands, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Pharmaceutical Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"RIEN",
+        "Company_Name":"Rieter Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"NREN",
+        "Company_Name":"Novavest Real Estate AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate - Diversified",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"HDD",
+        "Company_Name":"Heidelberger Druckmaschinen Aktiengesellschaft",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Information Technology Services",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"VETN",
+        "Company_Name":"Vetropack Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Packaging & Containers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"PMN",
+        "Company_Name":"Phoenix Mecano AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"MTG",
+        "Company_Name":"Meier Tobler Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"METN",
+        "Company_Name":"Metall Zug AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical Devices",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"MEDX",
+        "Company_Name":"medmix AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"CPHN",
+        "Company_Name":"CPH Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Paper & Paper Products",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"GLKBN",
+        "Company_Name":"Glarner Kantonalbank",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"SFPN",
+        "Company_Name":"SF Urban Properties AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"BVZN",
+        "Company_Name":"BVZ Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Railroads",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"CLTN",
+        "Company_Name":"COLTENE Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical Instruments & Supplies",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"LEON",
+        "Company_Name":"Leonteq AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"VBSN",
+        "Company_Name":"IVF Hartmann Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical Instruments & Supplies",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"HBLN",
+        "Company_Name":"Hypothekarbank Lenzburg AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Mortgage Finance",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"ELMN",
+        "Company_Name":"Elma Electronic AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Computer Hardware",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"BYS",
+        "Company_Name":"Bystronic AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"SNBN",
+        "Company_Name":"Schweizerische Nationalbank",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"MIKN",
+        "Company_Name":"Mikron Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"VZUG",
+        "Company_Name":"V-ZUG Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Furnishings, Fixtures & Appliances",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"OFN",
+        "Company_Name":"Orell FÃ¼ssli AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Business Services",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"PEAN",
+        "Company_Name":"Peach Property Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"ARBN",
+        "Company_Name":"Arbonia AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Building Products & Equipment",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"KOMN",
+        "Company_Name":"Komax Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"EPH",
+        "Company_Name":"EPH European Property Holdings PLC",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"NWRN",
+        "Company_Name":"Newron Pharmaceuticals S.p.A.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"BCJ",
+        "Company_Name":"Banque Cantonale du Jura SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"SANN",
+        "Company_Name":"Santhera Pharmaceuticals Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"STGN",
+        "Company_Name":"StarragTornos Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"MCHN",
+        "Company_Name":"MCH Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Advertising Agencies",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"ZUBN",
+        "Company_Name":"ZÃ¼blin Immobilien Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"TIBN",
+        "Company_Name":"Bergbahnen Engelberg-TrÃ¼bsee-Titlis AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Leisure",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"ASCN",
+        "Company_Name":"Ascom Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Health Information Services",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"ASCNE",
+        "Company_Name":"Ascom Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Telephone and Telegraph Apparatus",
+        "Sector":null
+    },
+    {
+        "Symbol":"BIOV",
+        "Company_Name":"BioVersys AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"FTON",
+        "Company_Name":"Feintool International Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"LMN",
+        "Company_Name":"lastminute.com N.V.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Travel Services",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"LECN",
+        "Company_Name":"LeclanchÃ© SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Electrical Equipment & Parts",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"VARN",
+        "Company_Name":"Varia US Properties AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"GURN",
+        "Company_Name":"Gurit Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"MOLN",
+        "Company_Name":"Molecular Partners AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"CURN",
+        "Company_Name":"Curatis Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"AAD",
+        "Company_Name":"Amadeus FiRe AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Employment Agencies",
+        "Sector":null
+    },
+    {
+        "Symbol":"GAV",
+        "Company_Name":"Carlo Gavazzi Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Electrical Equipment & Parts",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"ADE",
+        "Company_Name":"Bitcoin Group SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Security and Commodity Brokers, Dealers, Exchanges, and Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"CALN",
+        "Company_Name":"CALIDA Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Apparel Manufacturing",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"BBN",
+        "Company_Name":"Bellevue Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"XLS",
+        "Company_Name":"Xlife Sciences AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"KLIN",
+        "Company_Name":"Klingelnberg AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"ORON",
+        "Company_Name":"ORIOR AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Packaged Foods",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"ESUN",
+        "Company_Name":"Edisun Power Europe AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Utilities - Renewable",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"GMI",
+        "Company_Name":"Groupe Minoteries SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Farm Products",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"ALPN",
+        "Company_Name":"Alpine Select AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"ALPNE",
+        "Company_Name":"Alpine Select AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Investors, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"GAM",
+        "Company_Name":"GAM Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"HLEE",
+        "Company_Name":"Highlight Event and Entertainment AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Entertainment",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"CCAP",
+        "Company_Name":"Youngtimers AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Electric Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"KUD",
+        "Company_Name":"Kudelski SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"VILN",
+        "Company_Name":"Villars Holding S.A.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Grocery Stores",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"NBEN",
+        "Company_Name":"nebag ag",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"SQL",
+        "Company_Name":"Matador Secondary Private Equity AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Investment Advice",
+        "Sector":null
+    },
+    {
+        "Symbol":"WIHN",
+        "Company_Name":"WISeKey International Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"SHLTN",
+        "Company_Name":"SHL Telemedicine Ltd.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Health Information Services",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"ADVN",
+        "Company_Name":"Adval Tech Holding AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Metal Fabrication",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"VLRT",
+        "Company_Name":"Valartis Group AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Capital Markets",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"MMTX",
+        "Company_Name":"MindMaze Therapeutics Holding SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"STRN",
+        "Company_Name":"Schlatter Industries AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"EVE",
+        "Company_Name":"EvoNext Holdings SA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Shell Companies",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"PEDU",
+        "Company_Name":"Perrot Duval Holding S.A.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"ASWN",
+        "Company_Name":"Asmallworld AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Travel Services",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"ADXN",
+        "Company_Name":"Addex Therapeutics Ltd",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"EEII",
+        "Company_Name":"EEII AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"WMT",
+        "Company_Name":"Walmart Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"JNJ",
+        "Company_Name":"Johnson & Johnson",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Medical - Pharmaceuticals",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"HD",
+        "Company_Name":"The Home Depot, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Home Improvement",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"GS",
+        "Company_Name":"The Goldman Sachs Group, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Investment - Banking & Investment Services",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"OR",
+        "Company_Name":"L'OrÃ©al S.A.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Household & Personal Products",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"RMS",
+        "Company_Name":"HermÃ¨s International SociÃ©tÃ© en commandite par actions",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Leather and Leather Products",
+        "Sector":null
+    },
+    {
+        "Symbol":"BA",
+        "Company_Name":"The Boeing Company",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Aerospace & Defense",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"GM",
+        "Company_Name":"General Motors Company",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Auto Manufacturers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"EBAY",
+        "Company_Name":"eBay Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Specialty Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"AIG",
+        "Company_Name":"American International Group, Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Insurance - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"HEN3",
+        "Company_Name":"Henkel AG & Co. KGaA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Household & Personal Products",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"HPQ",
+        "Company_Name":"HP Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Computer Hardware",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"UTDI",
+        "Company_Name":"United Internet AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"SHOP",
+        "Company_Name":"Shopify Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"UCG",
+        "Company_Name":"UniCredit S.p.A.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"AG",
+        "Company_Name":"First Majestic Silver Corp.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Gold And Silver Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"ALM",
+        "Company_Name":"Almonty Industries Inc.",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Metal Mining",
+        "Sector":null
+    },
+    {
+        "Symbol":"KWS",
+        "Company_Name":"KWS SAAT SE & Co. KGaA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Agricultural Farm Products",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"HHFA",
+        "Company_Name":"Hamburger Hafen und Logistik Aktiengesellschaft",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"General Transportation",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"LXS",
+        "Company_Name":"LANXESS Aktiengesellschaft",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"PSM",
+        "Company_Name":"ProSiebenSat.1 Media SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Broadcasting",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"MLP",
+        "Company_Name":"MLP SE",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"CWC",
+        "Company_Name":"CEWE Stiftung & Co. KGaA",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Personal Products & Services",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"VIB3",
+        "Company_Name":"Villeroy & Boch AG",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Pottery And Related Products",
+        "Sector":null
+    },
+    {
+        "Symbol":"BVB",
+        "Company_Name":"Borussia Dortmund GmbH & Co. Kommanditgesellschaft auf Aktien",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Media & Entertainment",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"BYW6",
+        "Company_Name":"BayWa Aktiengesellschaft",
+        "Stock_Exchange":"SIX Swiss Exchange",
+        "Industry":"Industrial Distribution",
+        "Sector":"Industrials"
+    }
+]

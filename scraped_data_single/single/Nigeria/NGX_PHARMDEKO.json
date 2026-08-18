@@ -1,0 +1,827 @@
+{
+  "symbol": "PHARMDEKO",
+  "exchange_code": "NGX",
+  "company_name": "Pharma Deko Plc",
+  "main_url": "https://stockanalysis.com/quote/ngx/PHARMDEKO/",
+  "scraped_at": "2026-08-16T15:58:38.263365",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/ngx/PHARMDEKO/",
+      "scraped_at": "2026-08-16T15:59:03.590115",
+      "company_name": "Pharma Deko Plc (NGX:PHARMDEKO)",
+      "price": "1.830",
+      "key_stats": {
+        "Market Cap": "396.78M-0.1%",
+        "Revenue (ttm)": "469.58M-6.7%",
+        "Net Income": "-296.19M",
+        "EPS": "-1.37",
+        "Shares Out": "216.82M",
+        "PE Ratio": "n/a",
+        "Forward PE": "n/a",
+        "Dividend": "n/a",
+        "Ex-Dividend Date": "n/a",
+        "Volume": "n/a",
+        "Open": "n/a",
+        "Previous Close": "1.830",
+        "Day's Range": "n/a",
+        "52-Week Range": "1.830 - 1.830",
+        "Beta": "-0.13",
+        "Analysts": "n/a",
+        "Price Target": "n/a",
+        "Earnings Date": "n/a"
+      }
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/ngx/PHARMDEKO/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/ngx/PHARMDEKO/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/ngx/PHARMDEKO/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/ngx/PHARMDEKO/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/ngx/PHARMDEKO/financials/ratios/"
+    },
+    "statistics": {
+      "url": "https://stockanalysis.com/quote/ngx/PHARMDEKO/statistics/",
+      "section": "statistics",
+      "scraped_at": "2026-08-16T16:01:27.011115",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [],
+          "rows": [
+            [
+              "Market Cap",
+              "396.78M"
+            ],
+            [
+              "Enterprise Value",
+              "418.77M"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [],
+          "rows": [
+            [
+              "Earnings Date",
+              "n/a"
+            ],
+            [
+              "Ex-Dividend Date",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [],
+          "rows": [
+            [
+              "Current Share Class",
+              "216.82M"
+            ],
+            [
+              "Shares Outstanding",
+              "216.82M"
+            ],
+            [
+              "Shares Change (YoY)",
+              "n/a"
+            ],
+            [
+              "Shares Change (QoQ)",
+              "n/a"
+            ],
+            [
+              "Owned by Insiders (%)",
+              "n/a"
+            ],
+            [
+              "Owned by Institutions (%)",
+              "n/a"
+            ],
+            [
+              "Float",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [],
+          "rows": [
+            [
+              "PE Ratio",
+              "n/a"
+            ],
+            [
+              "Forward PE",
+              "n/a"
+            ],
+            [
+              "PS Ratio",
+              "0.84"
+            ],
+            [
+              "PB Ratio",
+              "0.39"
+            ],
+            [
+              "P/TBV Ratio",
+              "0.39"
+            ],
+            [
+              "P/FCF Ratio",
+              "n/a"
+            ],
+            [
+              "P/OCF Ratio",
+              "n/a"
+            ],
+            [
+              "PEG Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [],
+          "rows": [
+            [
+              "EV / Earnings",
+              "n/a"
+            ],
+            [
+              "EV / Sales",
+              "0.89"
+            ],
+            [
+              "EV / EBITDA",
+              "n/a"
+            ],
+            [
+              "EV / EBIT",
+              "n/a"
+            ],
+            [
+              "EV / FCF",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [],
+          "rows": [
+            [
+              "Current Ratio",
+              "0.21"
+            ],
+            [
+              "Quick Ratio",
+              "0.06"
+            ],
+            [
+              "Debt / Equity",
+              "0.03"
+            ],
+            [
+              "Debt / EBITDA",
+              "n/a"
+            ],
+            [
+              "Debt / FCF",
+              "-0.95"
+            ],
+            [
+              "Interest Coverage",
+              "-31.97"
+            ]
+          ]
+        },
+        {
+          "table_index": 6,
+          "headers": [],
+          "rows": [
+            [
+              "Return on Equity (ROE)",
+              "-25.54%"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "-7.80%"
+            ],
+            [
+              "Return on Invested Capital (ROIC)",
+              "-25.68%"
+            ],
+            [
+              "Return on Capital Employed (ROCE)",
+              "-26.59%"
+            ],
+            [
+              "Weighted Average Cost of Capital (WACC)",
+              "4.94%"
+            ],
+            [
+              "Revenue Per Employee",
+              "9.39M"
+            ],
+            [
+              "Profits Per Employee",
+              "-5.92M"
+            ],
+            [
+              "Employee Count",
+              "50"
+            ],
+            [
+              "Asset Turnover",
+              "0.21"
+            ],
+            [
+              "Inventory Turnover",
+              "2.23"
+            ]
+          ]
+        },
+        {
+          "table_index": 7,
+          "headers": [],
+          "rows": [
+            [
+              "Income Tax",
+              "2.49M"
+            ],
+            [
+              "Effective Tax Rate",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 8,
+          "headers": [],
+          "rows": [
+            [
+              "Beta (5Y)",
+              "-0.13"
+            ],
+            [
+              "52-Week Price Change",
+              "n/a"
+            ],
+            [
+              "50-Day Moving Average",
+              "1.83"
+            ],
+            [
+              "200-Day Moving Average",
+              "1.83"
+            ],
+            [
+              "Relative Strength Index (RSI)",
+              "41.10"
+            ],
+            [
+              "Average Volume (20 Days)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 9,
+          "headers": [],
+          "rows": [
+            [
+              "Short Interest",
+              "n/a"
+            ],
+            [
+              "Short Previous Month",
+              "n/a"
+            ],
+            [
+              "Short % of Shares Out",
+              "n/a"
+            ],
+            [
+              "Short % of Float",
+              "n/a"
+            ],
+            [
+              "Short Ratio (days to cover)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 10,
+          "headers": [],
+          "rows": [
+            [
+              "Revenue",
+              "469.58M"
+            ],
+            [
+              "Gross Profit",
+              "97.62M"
+            ],
+            [
+              "Operating Income",
+              "-285.38M"
+            ],
+            [
+              "Pretax Income",
+              "-293.70M"
+            ],
+            [
+              "Net Income",
+              "-296.19M"
+            ],
+            [
+              "EBITDA",
+              "-216.37M"
+            ],
+            [
+              "EBIT",
+              "-285.38M"
+            ],
+            [
+              "Loss Per Share",
+              "-1.37"
+            ]
+          ]
+        },
+        {
+          "table_index": 11,
+          "headers": [],
+          "rows": [
+            [
+              "Cash & Cash Equivalents",
+              "9.79M"
+            ],
+            [
+              "Total Debt",
+              "31.78M"
+            ],
+            [
+              "Net Cash",
+              "-21.99M"
+            ],
+            [
+              "Net Cash Per Share",
+              "-0.10"
+            ],
+            [
+              "Equity (Book Value)",
+              "1.01B"
+            ],
+            [
+              "Book Value Per Share",
+              "4.66"
+            ],
+            [
+              "Working Capital",
+              "-918.91M"
+            ]
+          ]
+        },
+        {
+          "table_index": 12,
+          "headers": [],
+          "rows": [
+            [
+              "Operating Cash Flow",
+              "-28.69M"
+            ],
+            [
+              "Capital Expenditures",
+              "-4.66M"
+            ],
+            [
+              "Depreciation & Amortization",
+              "69.01M"
+            ],
+            [
+              "Net Borrowing",
+              "3.78M"
+            ],
+            [
+              "Free Cash Flow",
+              "-33.36M"
+            ],
+            [
+              "FCF Per Share",
+              "-0.15"
+            ]
+          ]
+        },
+        {
+          "table_index": 13,
+          "headers": [],
+          "rows": [
+            [
+              "Gross Margin",
+              "20.79%"
+            ],
+            [
+              "Operating Margin",
+              "-60.77%"
+            ],
+            [
+              "Pretax Margin",
+              "-62.54%"
+            ],
+            [
+              "Profit Margin",
+              "-63.07%"
+            ],
+            [
+              "EBITDA Margin",
+              "-46.08%"
+            ],
+            [
+              "EBIT Margin",
+              "-60.77%"
+            ],
+            [
+              "FCF Margin",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 14,
+          "headers": [],
+          "rows": [
+            [
+              "Dividend Per Share",
+              "n/a"
+            ],
+            [
+              "Dividend Yield",
+              "n/a"
+            ],
+            [
+              "Dividend Growth (YoY)",
+              "n/a"
+            ],
+            [
+              "Years of Dividend Growth",
+              "n/a"
+            ],
+            [
+              "Payout Ratio",
+              "n/a"
+            ],
+            [
+              "Buyback Yield",
+              "n/a"
+            ],
+            [
+              "Shareholder Yield",
+              "n/a"
+            ],
+            [
+              "Earnings Yield",
+              "-74.65%"
+            ],
+            [
+              "FCF Yield",
+              "-8.41%"
+            ]
+          ]
+        },
+        {
+          "table_index": 15,
+          "headers": [],
+          "rows": [
+            [
+              "Lynch Fair Value",
+              "n/a"
+            ],
+            [
+              "Lynch Upside",
+              "n/a"
+            ],
+            [
+              "Graham Number",
+              "n/a"
+            ],
+            [
+              "Graham Upside",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 16,
+          "headers": [],
+          "rows": [
+            [
+              "Last Split Date",
+              "n/a"
+            ],
+            [
+              "Split Type",
+              "n/a"
+            ],
+            [
+              "Split Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 17,
+          "headers": [],
+          "rows": [
+            [
+              "Altman Z-Score",
+              "-1.28"
+            ],
+            [
+              "Piotroski F-Score",
+              "2"
+            ]
+          ]
+        }
+      ]
+    },
+    "market_cap": {
+      "url": "https://stockanalysis.com/quote/ngx/PHARMDEKO/market-cap/",
+      "section": "market_cap",
+      "scraped_at": "2026-08-16T16:01:30.532893",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Market Cap",
+            "% Change"
+          ],
+          "rows": [
+            [
+              "Aug 14, 2026",
+              "396.78M",
+              "-0.05%"
+            ],
+            [
+              "Dec 31, 2025",
+              "396.98M",
+              "-"
+            ],
+            [
+              "Dec 31, 2024",
+              "396.98M",
+              "-"
+            ],
+            [
+              "Dec 29, 2023",
+              "396.98M",
+              "-12.86%"
+            ],
+            [
+              "Dec 30, 2022",
+              "455.56M",
+              "-4.55%"
+            ],
+            [
+              "Dec 30, 2021",
+              "477.25M",
+              "46.67%"
+            ],
+            [
+              "Dec 31, 2020",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 29, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 30, 2016",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Company",
+            "Market Cap"
+          ],
+          "rows": [
+            [
+              "Austin Laz & Company",
+              "3.04B"
+            ],
+            [
+              "Ekocorp",
+              "2.89B"
+            ],
+            [
+              "Tripple Gee & Company",
+              "2.85B"
+            ],
+            [
+              "University Press",
+              "2.31B"
+            ],
+            [
+              "Multi-Trex Integrated Foods",
+              "2.24B"
+            ],
+            [
+              "Aluminium Extrusion Industries",
+              "2.18B"
+            ],
+            [
+              "Juli plc",
+              "1.45B"
+            ],
+            [
+              "Trans-Nationwide Express",
+              "1.29B"
+            ]
+          ]
+        }
+      ]
+    },
+    "revenue": {
+      "url": "https://stockanalysis.com/quote/ngx/PHARMDEKO/revenue/",
+      "section": "revenue",
+      "scraped_at": "2026-08-16T16:01:33.366505",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year End",
+            "Revenue",
+            "Change",
+            "Growth"
+          ],
+          "rows": [
+            [
+              "Dec 31, 2022",
+              "469.58M",
+              "-33.96M",
+              "-6.74%"
+            ],
+            [
+              "Dec 31, 2021",
+              "503.55M",
+              "42.71M",
+              "9.27%"
+            ],
+            [
+              "Dec 31, 2020",
+              "460.84M",
+              "-23.74M",
+              "-4.90%"
+            ],
+            [
+              "Dec 31, 2019",
+              "484.57M",
+              "-539.23M",
+              "-52.67%"
+            ],
+            [
+              "Dec 31, 2018",
+              "1.02B",
+              "-569.57M",
+              "-35.75%"
+            ],
+            [
+              "Dec 31, 2017",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2016",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2015",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2014",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2013",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Company Name",
+            "Revenue"
+          ],
+          "rows": [
+            [
+              "University Press",
+              "3.98B"
+            ],
+            [
+              "Tripple Gee & Company",
+              "2.24B"
+            ],
+            [
+              "Aluminium Extrusion Industries",
+              "1.70B"
+            ],
+            [
+              "Ekocorp",
+              "882.99M"
+            ],
+            [
+              "Juli plc",
+              "357.48M"
+            ],
+            [
+              "Afromedia",
+              "345.99M"
+            ],
+            [
+              "Trans-Nationwide Express",
+              "172.56M"
+            ],
+            [
+              "Thomas Wyatt Nigeria",
+              "86.40M"
+            ]
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "url": "https://stockanalysis.com/quote/ngx/PHARMDEKO/company/",
+      "scraped_at": "2026-08-16T16:01:36.430986",
+      "description": "Pharma Deko Plc engages in manufacturing, packaging, and marketing pharmaceutical and consumer products in Nigeria.",
+      "company_details": {
+        "Country": "Nigeria",
+        "Founded": "1962",
+        "Industry": "Pharmaceutical Preparations",
+        "Employees": "50",
+        "CEO": "Isola Olukayode",
+        "Phone": "234 81 6962 2189",
+        "Website": "pharmadekoplc.com",
+        "Ticker Symbol": "PHARMDEKO",
+        "Exchange": "Nigerian Stock Exchange",
+        "Fiscal Year": "January - December",
+        "Reporting Currency": "NGN",
+        "SIC Code": "2834",
+        "Name": "Position",
+        "Isola Olukayode": "Chief Executive Officer",
+        "Olusola Adeyinka": "Chief Financial Officer",
+        "Ojelabi Dapo": "Chief Operating Officer"
+      }
+    },
+    "history": {
+      "error": "Failed to load history",
+      "url": "https://stockanalysis.com/quote/ngx/PHARMDEKO/history/"
+    }
+  },
+  "exchange_name": "Nigerian Stock Exchange",
+  "country": "Nigeria"
+}

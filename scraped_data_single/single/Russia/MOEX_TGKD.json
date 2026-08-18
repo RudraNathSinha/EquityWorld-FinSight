@@ -1,0 +1,745 @@
+{
+  "symbol": "TGKD",
+  "exchange_code": "MOEX",
+  "company_name": "Quadra - Power Generation",
+  "main_url": "https://stockanalysis.com/quote/moex/TGKD/",
+  "scraped_at": "2026-08-17T05:14:43.196016",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/moex/TGKD/",
+      "scraped_at": "2026-08-17T05:14:47.748066",
+      "company_name": "Quadra - Power Generation (MOEX:TGKD)",
+      "price": "0.0123",
+      "key_stats": {
+        "Market Cap": "24.16B",
+        "Revenue (ttm)": "60.35B+4.9%",
+        "Net Income": "-4.14B",
+        "EPS": "-0.00",
+        "Shares Out": "1.99T",
+        "PE Ratio": "n/a",
+        "Forward PE": "n/a",
+        "Dividend": "n/a",
+        "Ex-Dividend Date": "n/a",
+        "Volume": "111,000,000",
+        "Open": "0.0123",
+        "Previous Close": "0.0122",
+        "Day's Range": "0.0122 - 0.0127",
+        "52-Week Range": "0.005365 - 0.013605",
+        "Beta": "-0.39",
+        "Analysts": "n/a",
+        "Price Target": "n/a",
+        "Earnings Date": "n/a"
+      }
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/moex/TGKD/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/moex/TGKD/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/moex/TGKD/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/moex/TGKD/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/moex/TGKD/financials/ratios/"
+    },
+    "statistics": {
+      "url": "https://stockanalysis.com/quote/moex/TGKD/statistics/",
+      "section": "statistics",
+      "scraped_at": "2026-08-17T05:15:20.550480",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [],
+          "rows": [
+            [
+              "Market Cap",
+              "24.16B"
+            ],
+            [
+              "Enterprise Value",
+              "50.85B"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [],
+          "rows": [
+            [
+              "Earnings Date",
+              "n/a"
+            ],
+            [
+              "Ex-Dividend Date",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [],
+          "rows": [
+            [
+              "Current Share Class",
+              "1.91T"
+            ],
+            [
+              "Shares Outstanding",
+              "1.99T"
+            ],
+            [
+              "Shares Change (YoY)",
+              "n/a"
+            ],
+            [
+              "Shares Change (QoQ)",
+              "n/a"
+            ],
+            [
+              "Owned by Insiders (%)",
+              "n/a"
+            ],
+            [
+              "Owned by Institutions (%)",
+              "n/a"
+            ],
+            [
+              "Float",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [],
+          "rows": [
+            [
+              "PE Ratio",
+              "n/a"
+            ],
+            [
+              "Forward PE",
+              "n/a"
+            ],
+            [
+              "PS Ratio",
+              "0.40"
+            ],
+            [
+              "PB Ratio",
+              "0.60"
+            ],
+            [
+              "P/TBV Ratio",
+              "0.62"
+            ],
+            [
+              "P/FCF Ratio",
+              "20.44"
+            ],
+            [
+              "P/OCF Ratio",
+              "3.71"
+            ],
+            [
+              "PEG Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [],
+          "rows": [
+            [
+              "EV / Earnings",
+              "n/a"
+            ],
+            [
+              "EV / Sales",
+              "0.84"
+            ],
+            [
+              "EV / EBITDA",
+              "5.35"
+            ],
+            [
+              "EV / EBIT",
+              "15.46"
+            ],
+            [
+              "EV / FCF",
+              "43.01"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [],
+          "rows": [
+            [
+              "Current Ratio",
+              "0.44"
+            ],
+            [
+              "Quick Ratio",
+              "0.28"
+            ],
+            [
+              "Debt / Equity",
+              "0.68"
+            ],
+            [
+              "Debt / EBITDA",
+              "2.88"
+            ],
+            [
+              "Debt / FCF",
+              "23.13"
+            ],
+            [
+              "Interest Coverage",
+              "1.07"
+            ]
+          ]
+        },
+        {
+          "table_index": 6,
+          "headers": [],
+          "rows": [
+            [
+              "Return on Equity (ROE)",
+              "-9.62%"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "2.46%"
+            ],
+            [
+              "Return on Invested Capital (ROIC)",
+              "2.89%"
+            ],
+            [
+              "Return on Capital Employed (ROCE)",
+              "5.27%"
+            ],
+            [
+              "Weighted Average Cost of Capital (WACC)",
+              "5.72%"
+            ],
+            [
+              "Revenue Per Employee",
+              "5.18M"
+            ],
+            [
+              "Profits Per Employee",
+              "-355,621"
+            ],
+            [
+              "Employee Count",
+              "11,653"
+            ],
+            [
+              "Asset Turnover",
+              "0.72"
+            ],
+            [
+              "Inventory Turnover",
+              "23.44"
+            ]
+          ]
+        },
+        {
+          "table_index": 7,
+          "headers": [],
+          "rows": [
+            [
+              "Income Tax",
+              "-1.06B"
+            ],
+            [
+              "Effective Tax Rate",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 8,
+          "headers": [],
+          "rows": [
+            [
+              "Beta (5Y)",
+              "-0.39"
+            ],
+            [
+              "52-Week Price Change",
+              "+73.24%"
+            ],
+            [
+              "50-Day Moving Average",
+              "0.01"
+            ],
+            [
+              "200-Day Moving Average",
+              "0.01"
+            ],
+            [
+              "Relative Strength Index (RSI)",
+              "60.22"
+            ],
+            [
+              "Average Volume (20 Days)",
+              "117,685,000"
+            ]
+          ]
+        },
+        {
+          "table_index": 9,
+          "headers": [],
+          "rows": [
+            [
+              "Short Interest",
+              "n/a"
+            ],
+            [
+              "Short Previous Month",
+              "n/a"
+            ],
+            [
+              "Short % of Shares Out",
+              "n/a"
+            ],
+            [
+              "Short % of Float",
+              "n/a"
+            ],
+            [
+              "Short Ratio (days to cover)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 10,
+          "headers": [],
+          "rows": [
+            [
+              "Revenue",
+              "60.35B"
+            ],
+            [
+              "Gross Profit",
+              "13.30B"
+            ],
+            [
+              "Operating Income",
+              "3.29B"
+            ],
+            [
+              "Pretax Income",
+              "-5.20B"
+            ],
+            [
+              "Net Income",
+              "-4.14B"
+            ],
+            [
+              "EBITDA",
+              "9.28B"
+            ],
+            [
+              "EBIT",
+              "3.29B"
+            ],
+            [
+              "Loss Per Share",
+              "-0.00"
+            ]
+          ]
+        },
+        {
+          "table_index": 11,
+          "headers": [],
+          "rows": [
+            [
+              "Cash & Cash Equivalents",
+              "273.79M"
+            ],
+            [
+              "Total Debt",
+              "27.35B"
+            ],
+            [
+              "Net Cash",
+              "-27.07B"
+            ],
+            [
+              "Net Cash Per Share",
+              "-0.01"
+            ],
+            [
+              "Equity (Book Value)",
+              "40.09B"
+            ],
+            [
+              "Book Value Per Share",
+              "0.02"
+            ],
+            [
+              "Working Capital",
+              "-9.28B"
+            ]
+          ]
+        },
+        {
+          "table_index": 12,
+          "headers": [],
+          "rows": [
+            [
+              "Operating Cash Flow",
+              "6.52B"
+            ],
+            [
+              "Capital Expenditures",
+              "-5.34B"
+            ],
+            [
+              "Depreciation & Amortization",
+              "6.07B"
+            ],
+            [
+              "Net Borrowing",
+              "-1.38B"
+            ],
+            [
+              "Free Cash Flow",
+              "1.18B"
+            ],
+            [
+              "FCF Per Share",
+              "0.00"
+            ]
+          ]
+        },
+        {
+          "table_index": 13,
+          "headers": [],
+          "rows": [
+            [
+              "Gross Margin",
+              "22.04%"
+            ],
+            [
+              "Operating Margin",
+              "5.45%"
+            ],
+            [
+              "Pretax Margin",
+              "-8.62%"
+            ],
+            [
+              "Profit Margin",
+              "-6.87%"
+            ],
+            [
+              "EBITDA Margin",
+              "15.37%"
+            ],
+            [
+              "EBIT Margin",
+              "5.45%"
+            ],
+            [
+              "FCF Margin",
+              "1.96%"
+            ]
+          ]
+        },
+        {
+          "table_index": 14,
+          "headers": [],
+          "rows": [
+            [
+              "Dividend Per Share",
+              "n/a"
+            ],
+            [
+              "Dividend Yield",
+              "n/a"
+            ],
+            [
+              "Dividend Growth (YoY)",
+              "n/a"
+            ],
+            [
+              "Years of Dividend Growth",
+              "n/a"
+            ],
+            [
+              "Payout Ratio",
+              "n/a"
+            ],
+            [
+              "Buyback Yield",
+              "n/a"
+            ],
+            [
+              "Shareholder Yield",
+              "n/a"
+            ],
+            [
+              "Earnings Yield",
+              "-17.15%"
+            ],
+            [
+              "FCF Yield",
+              "4.89%"
+            ]
+          ]
+        },
+        {
+          "table_index": 15,
+          "headers": [],
+          "rows": [
+            [
+              "Lynch Fair Value",
+              "n/a"
+            ],
+            [
+              "Lynch Upside",
+              "n/a"
+            ],
+            [
+              "Graham Number",
+              "n/a"
+            ],
+            [
+              "Graham Upside",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 16,
+          "headers": [],
+          "rows": [
+            [
+              "Last Split Date",
+              "n/a"
+            ],
+            [
+              "Split Type",
+              "n/a"
+            ],
+            [
+              "Split Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 17,
+          "headers": [],
+          "rows": [
+            [
+              "Altman Z-Score",
+              "n/a"
+            ],
+            [
+              "Piotroski F-Score",
+              "4"
+            ]
+          ]
+        }
+      ]
+    },
+    "market_cap": {
+      "url": "https://stockanalysis.com/quote/moex/TGKD/market-cap/",
+      "section": "market_cap",
+      "scraped_at": "2026-08-17T05:15:25.895582",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Market Cap",
+            "% Change"
+          ],
+          "rows": [
+            [
+              "Jul 8, 2022",
+              "24.16B",
+              "51.06%"
+            ],
+            [
+              "Dec 30, 2021",
+              "16.00B",
+              "119.45%"
+            ],
+            [
+              "Dec 30, 2020",
+              "7.29B",
+              "18.31%"
+            ],
+            [
+              "Dec 30, 2019",
+              "6.16B",
+              "9.83%"
+            ],
+            [
+              "Dec 29, 2018",
+              "5.61B",
+              "-7.88%"
+            ],
+            [
+              "Dec 29, 2017",
+              "6.09B",
+              "-8.10%"
+            ],
+            [
+              "Dec 30, 2016",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 30, 2015",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 30, 2014",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 30, 2013",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 28, 2012",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        }
+      ]
+    },
+    "revenue": {
+      "url": "https://stockanalysis.com/quote/moex/TGKD/revenue/",
+      "section": "revenue",
+      "scraped_at": "2026-08-17T05:15:31.772048",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year End",
+            "Revenue",
+            "Change",
+            "Growth"
+          ],
+          "rows": [
+            [
+              "Dec 31, 2021",
+              "60.28B",
+              "5.20B",
+              "9.44%"
+            ],
+            [
+              "Dec 31, 2020",
+              "55.08B",
+              "1.22B",
+              "2.26%"
+            ],
+            [
+              "Dec 31, 2019",
+              "53.87B",
+              "2.74B",
+              "5.35%"
+            ],
+            [
+              "Dec 31, 2018",
+              "51.13B",
+              "945.14M",
+              "1.88%"
+            ],
+            [
+              "Dec 31, 2017",
+              "50.19B",
+              "3.00B",
+              "6.36%"
+            ],
+            [
+              "Dec 31, 2016",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2015",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2014",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2013",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2012",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "url": "https://stockanalysis.com/quote/moex/TGKD/company/",
+      "scraped_at": "2026-08-17T05:15:38.188760",
+      "description": "Public Joint Stock Company \"Quadra - Power Generation\", together with its subsidiaries, generates and sells electricity and thermal energy in Russia.",
+      "company_details": {
+        "Country": "Russia",
+        "Founded": "1901",
+        "Industry": "Electric Services",
+        "Employees": "11,653",
+        "CEO": "Kseniya Sukhotina",
+        "Phone": "7 4872 25 43 59",
+        "Website": "quadra.ru",
+        "Ticker Symbol": "TGKD",
+        "Exchange": "Moscow Stock Exchange",
+        "Fiscal Year": "January - December",
+        "Reporting Currency": "RUB",
+        "SIC Code": "4911",
+        "Name": "Position",
+        "Kseniya Sukhotina": "Chief Executive Officer",
+        "Oleg Pastukhov": "Chief Operating Officer",
+        "Daniel Wolfe": "Head of Investor Relations"
+      }
+    },
+    "history": {
+      "error": "Failed to load history",
+      "url": "https://stockanalysis.com/quote/moex/TGKD/history/"
+    }
+  },
+  "exchange_name": "Moscow Stock Exchange",
+  "country": "Russia"
+}

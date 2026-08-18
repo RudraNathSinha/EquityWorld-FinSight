@@ -1,0 +1,135 @@
+{
+  "symbol": "4335",
+  "exchange_code": "HKG",
+  "company_name": "Intel Corporation",
+  "main_url": "https://stockanalysis.com/quote/hkg/4335/",
+  "scraped_at": "2026-08-16T13:33:00.075917",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/hkg/4335/",
+      "scraped_at": "2026-08-16T13:33:02.930272",
+      "company_name": "Intel Corporation (HKG:4335)",
+      "price": "300.00",
+      "key_stats": {
+        "Market Cap": "4.23T+453.6%",
+        "Revenue (ttm)": "447.24B+7.5%",
+        "Net Income": "-88.53B",
+        "EPS": "-18.04",
+        "Shares Out": "n/a",
+        "PE Ratio": "n/a",
+        "Forward PE": "63.40",
+        "Dividend": "n/a",
+        "Ex-Dividend Date": "n/a",
+        "Volume": "10",
+        "Open": "300.00",
+        "Previous Close": "300.00",
+        "Day's Range": "300.00 - 300.00",
+        "52-Week Range": "100.00 - 300.00",
+        "Beta": "0.88",
+        "Analysts": "n/a",
+        "Price Target": "n/a",
+        "Earnings Date": "Jul 23, 2026"
+      }
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/hkg/4335/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/hkg/4335/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/hkg/4335/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/hkg/4335/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/hkg/4335/financials/ratios/"
+    },
+    "statistics": {
+      "error": "Failed to load statistics",
+      "url": "https://stockanalysis.com/quote/hkg/4335/statistics/"
+    },
+    "market_cap": {
+      "error": "Failed to load market_cap",
+      "url": "https://stockanalysis.com/quote/hkg/4335/market-cap/"
+    },
+    "revenue": {
+      "error": "Failed to load revenue",
+      "url": "https://stockanalysis.com/quote/hkg/4335/revenue/"
+    },
+    "profile": {
+      "error": "Failed",
+      "url": "https://stockanalysis.com/quote/hkg/4335/company/"
+    },
+    "history": {
+      "url": "https://stockanalysis.com/quote/hkg/4335/history/",
+      "section": "history",
+      "scraped_at": "2026-08-16T13:34:30.046401",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Open",
+            "High",
+            "Low",
+            "Close",
+            "Adj. Close",
+            "Change",
+            "Volume"
+          ],
+          "rows": [
+            [
+              "Apr 21, 2026",
+              "300.00",
+              "300.00",
+              "300.00",
+              "300.00",
+              "300.00",
+              "-",
+              "10"
+            ],
+            [
+              "Mar 5, 2026",
+              "300.00",
+              "300.00",
+              "300.00",
+              "300.00",
+              "300.00",
+              "-",
+              "10"
+            ],
+            [
+              "Jan 22, 2026",
+              "300.00",
+              "300.00",
+              "300.00",
+              "300.00",
+              "300.00",
+              "-",
+              "10"
+            ],
+            [
+              "Dec 4, 2025",
+              "300.00",
+              "300.00",
+              "300.00",
+              "300.00",
+              "300.00",
+              "-",
+              "100"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "exchange_name": "Hong Kong Stock Exchange",
+  "country": "Hong Kong"
+}

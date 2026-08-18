@@ -1,0 +1,842 @@
+[
+  {
+    "Symbol":"DXT",
+    "Company_Name":"Dexterra Group Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Services To Dwellings And Other Buildings",
+    "Sector":null,
+    "Assigned_Sector":"Industrials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"PBL",
+    "Company_Name":"Pollard Banknote Limited",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Converted Paper And Paperboard Products, Except Containers And Boxes",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"WILD",
+    "Company_Name":"WildBrain Ltd.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Motion Picture and Video Tape Production",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"CMCG",
+    "Company_Name":"Power Metallic Mines Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"EM",
+    "Company_Name":"Errington Metals Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Other",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Weak Keyword",
+    "Confidence_Score":0.45
+  },
+  {
+    "Symbol":"A.H",
+    "Company_Name":"Armor Minerals Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"ESAF",
+    "Company_Name":"Syntholene Energy Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Petroleum Refining",
+    "Sector":null,
+    "Assigned_Sector":"Energy",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"CGM",
+    "Company_Name":"Canadian Goldfields Discovery Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Other",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Weak Keyword",
+    "Confidence_Score":0.45
+  },
+  {
+    "Symbol":"ECM.H",
+    "Company_Name":"Ecolomondo Corporation",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Special Industry Machinery, not elsewhere classified",
+    "Sector":null,
+    "Assigned_Sector":"Industrials",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"MAGA.H",
+    "Company_Name":"Patriot Resources Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Miscellaneous Manufacturing Industries",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"CSO.H",
+    "Company_Name":"Corsa Coal Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Bituminous Coal And Lignite Mining",
+    "Sector":null,
+    "Assigned_Sector":"Energy",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"TGC",
+    "Company_Name":"Toogood Gold Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Gold Ores",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"OEC.H",
+    "Company_Name":"Oracle Energy Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Crude Petroleum and Natural Gas",
+    "Sector":null,
+    "Assigned_Sector":"Energy",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"CEN.H",
+    "Company_Name":"Claren Energy Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Crude Petroleum and Natural Gas",
+    "Sector":null,
+    "Assigned_Sector":"Energy",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"GHR.H",
+    "Company_Name":"Golden Harp Resources Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Other",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Weak Keyword",
+    "Confidence_Score":0.45
+  },
+  {
+    "Symbol":"TNX",
+    "Company_Name":"Unknown",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":null,
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"ELXR.H",
+    "Company_Name":"Elixxer Ltd.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Investors, not elsewhere classified",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"BLOK.H",
+    "Company_Name":"BLOK Digital Ltd.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"OVL.H",
+    "Company_Name":"Olivier Ventures Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Crude Petroleum and Natural Gas",
+    "Sector":null,
+    "Assigned_Sector":"Energy",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"CFA.H",
+    "Company_Name":"Clear Gold Resources Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"KLT.H",
+    "Company_Name":"KGL Resources Ltd.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Gold And Silver Ores",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"ODD.H",
+    "Company_Name":"Odd Burger Corporation",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Eating Places",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"CZ.H",
+    "Company_Name":"Cassius Ventures Ltd.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"GMI.H",
+    "Company_Name":"Green Mining Innovation Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Miscellaneous Metal Ores, Not Elsewhere Classified",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"OEG.H",
+    "Company_Name":"ONEnergy Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Cogeneration Services and Small Power Producers",
+    "Sector":null,
+    "Assigned_Sector":"Utilities",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"JJJJ",
+    "Company_Name":"J4 Ventures Resources Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Unit Investment Trusts, Face-Amount Certificate Offices, and Closed-End Management Investment Offices",
+    "Sector":null,
+    "Assigned_Sector":"Real Estate",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"ATI.H",
+    "Company_Name":"Altai Resources Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"SMR.H",
+    "Company_Name":"Shine Minerals Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"NEW.H",
+    "Company_Name":"New Target Mining Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Gold Ores",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"FV.H",
+    "Company_Name":"Firestone Ventures Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"NXO.H",
+    "Company_Name":"NexOptic Technology Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Electronic Components And Accessories",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Weak Keyword",
+    "Confidence_Score":0.45
+  },
+  {
+    "Symbol":"MVY.H",
+    "Company_Name":"Moovly Media Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"IVC.H",
+    "Company_Name":"Interconnect Ventures Corporation",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"BP.H",
+    "Company_Name":"Backstageplay Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Other",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"TWY.H",
+    "Company_Name":"Twyford Ventures Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"MML.H",
+    "Company_Name":"MML Acquisition Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"LSD.H",
+    "Company_Name":"Lightspeed Discoveries Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"CSL.H",
+    "Company_Name":"Comstock Metals Ltd.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Gold And Silver Ores",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"GNT.H",
+    "Company_Name":"Gentor Resources Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Non-operating Establishments",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"TEA.H",
+    "Company_Name":"Tearlach Resources Limited",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"VEC.H",
+    "Company_Name":"Vanadian Energy Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"LET.H",
+    "Company_Name":"Letho Resources Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Oil and Gas Extraction",
+    "Sector":null,
+    "Assigned_Sector":"Energy",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"HCM.H",
+    "Company_Name":"Highcliff Metals Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Non-operating Establishments",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Weak Keyword",
+    "Confidence_Score":0.45
+  },
+  {
+    "Symbol":"KEON.H",
+    "Company_Name":"Keon Capital Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Miscellaneous Metal Ores, Not Elsewhere Classified",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"ACR.H",
+    "Company_Name":"Auscan Resources Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Industrial Inorganic Chemicals",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"WRI.H",
+    "Company_Name":"Waseco Resources Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"BCC.H",
+    "Company_Name":"Bantam Capital Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Non-operating Establishments",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"PEC.H",
+    "Company_Name":"Peak Discovery Capital Ltd.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Non-operating Establishments",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"SAF.H",
+    "Company_Name":"Seasif Exploration Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"BRTA.H",
+    "Company_Name":"Beretta Ventures Ltd.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Unit Investment Trusts, Face-Amount Certificate Offices, and Closed-End Management Investment Offices",
+    "Sector":null,
+    "Assigned_Sector":"Real Estate",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"SIQ.H",
+    "Company_Name":"SiQ Mountain Industries Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Sporting and Athletic Goods, not elsewhere classified",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"DHR.H",
+    "Company_Name":"Discovery Harbour Resources Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"OTGO.H",
+    "Company_Name":"O2Gold Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Gold Ores",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"VAX.H",
+    "Company_Name":"Vantex Resources Ltd.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Gold And Silver Ores",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"SVP.H",
+    "Company_Name":"Sceptre Ventures Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Unit Investment Trusts, Face-Amount Certificate Offices, and Closed-End Management Investment Offices",
+    "Sector":null,
+    "Assigned_Sector":"Real Estate",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"HCC.H",
+    "Company_Name":"Hanna Capital Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Mining and Quarrying Of Nonmetallic Minerals, except Fuels",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"JAEG.H",
+    "Company_Name":"Jaeger Resources Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"MPTH.H",
+    "Company_Name":"Mapath Capital Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Non-operating Establishments",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"SHK.P",
+    "Company_Name":"Sparrowhawk Opportunity Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Unit Investment Trusts, Face-Amount Certificate Offices, and Closed-End Management Investment Offices",
+    "Sector":null,
+    "Assigned_Sector":"Real Estate",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"NZN.H",
+    "Company_Name":"Nevada Zinc Corporation",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Gold And Silver Ores",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"TZR.H",
+    "Company_Name":"Terrace Energy Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Crude Petroleum and Natural Gas",
+    "Sector":null,
+    "Assigned_Sector":"Energy",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"FSTV.P",
+    "Company_Name":"Falconstar Ventures Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Unit Investment Trusts, Face-Amount Certificate Offices, and Closed-End Management Investment Offices",
+    "Sector":null,
+    "Assigned_Sector":"Real Estate",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"WAV.H",
+    "Company_Name":"Pepcap Resources, Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Coal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Energy",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"IZ.H",
+    "Company_Name":"International Zeolite Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"SN.H",
+    "Company_Name":"Sennen Potash Corporation",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"OMR.H",
+    "Company_Name":"Ord Mountain Resources Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Unit Investment Trusts, Face-Amount Certificate Offices, and Closed-End Management Investment Offices",
+    "Sector":null,
+    "Assigned_Sector":"Real Estate",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"BTV.H",
+    "Company_Name":"BlueRush Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"Z.H",
+    "Company_Name":"Zinc One Resources Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Gold And Silver Ores",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"DGTL.H",
+    "Company_Name":"DGTL Holdings Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Prepackaged Software",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"CHIP.H",
+    "Company_Name":"Health Logic Interactive Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Non-operating Establishments",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"PHA.H",
+    "Company_Name":"Premier Health of America Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Employment Agencies",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"IDI.H",
+    "Company_Name":"Indico Resources Ltd.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"NIR.H",
+    "Company_Name":"Noble Iron Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Prepackaged Software",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"TEST.H",
+    "Company_Name":"FluroTech Ltd.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Non-operating Establishments",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"MVM.H",
+    "Company_Name":"MillenMin Ventures Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Unit Investment Trusts, Face-Amount Certificate Offices, and Closed-End Management Investment Offices",
+    "Sector":null,
+    "Assigned_Sector":"Real Estate",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"BDGC.H",
+    "Company_Name":"Boundary Gold and Copper Mining Ltd.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Gold And Silver Ores",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"DAT.H",
+    "Company_Name":"Datum Ventures Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Unit Investment Trusts, Face-Amount Certificate Offices, and Closed-End Management Investment Offices",
+    "Sector":null,
+    "Assigned_Sector":"Real Estate",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"VER.H",
+    "Company_Name":"Verisante Technology Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Non-operating Establishments",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Weak Keyword",
+    "Confidence_Score":0.45
+  },
+  {
+    "Symbol":"KPEN.P",
+    "Company_Name":"KP3993 Resources Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Unit Investment Trusts, Face-Amount Certificate Offices, and Closed-End Management Investment Offices",
+    "Sector":null,
+    "Assigned_Sector":"Real Estate",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"HXC.H",
+    "Company_Name":"HFX Holding Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"LTNG",
+    "Company_Name":"Lightning Resource Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"BUSH.P",
+    "Company_Name":"Bushido Capital Corp.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Unit Investment Trusts, Face-Amount Certificate Offices, and Closed-End Management Investment Offices",
+    "Sector":null,
+    "Assigned_Sector":"Real Estate",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"GERA",
+    "Company_Name":"Unknown",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":null,
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"SPAR",
+    "Company_Name":"Spartacus Metals Inc.",
+    "Stock_Exchange":"TSX Venture Exchange",
+    "Industry":"Miscellaneous Metal Ores",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  }
+]

@@ -1,0 +1,2453 @@
+{
+  "symbol": "1860",
+  "exchange_code": "HKG",
+  "company_name": "Mobvista Inc.",
+  "main_url": "https://stockanalysis.com/quote/hkg/1860/",
+  "scraped_at": "2026-08-16T23:42:06.515393",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/hkg/1860/",
+      "scraped_at": "2026-08-16T23:42:09.096094",
+      "company_name": "Mobvista Inc. (HKG:1860)",
+      "price": "11.39",
+      "key_stats": {
+        "Market Cap": "17.49B-3.1%",
+        "Revenue (ttm)": "17.16B+33.0%",
+        "Net Income": "584.32M+153.0%",
+        "EPS": "0.38+152.3%",
+        "Shares Out": "1.54B",
+        "PE Ratio": "30.02",
+        "Forward PE": "16.78",
+        "Dividend": "n/a",
+        "Ex-Dividend Date": "n/a",
+        "Volume": "17,574,642",
+        "Open": "10.97",
+        "Previous Close": "10.93",
+        "Day's Range": "10.94 - 11.70",
+        "52-Week Range": "9.65 - 21.62",
+        "Beta": "0.09",
+        "Analysts": "Strong Buy",
+        "Price Target": "18.28 (+60.49%)",
+        "Earnings Date": "Aug 24, 2026"
+      }
+    },
+    "financials": {
+      "url": "https://stockanalysis.com/quote/hkg/1860/financials/",
+      "section": "financials",
+      "scraped_at": "2026-08-16T23:42:13.918134",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Mar '26Mar 31, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "RevenueRevenue Growth",
+              "2,188",
+              "2,047",
+              "1,508",
+              "1,054",
+              "894.41",
+              "755.41"
+            ],
+            [
+              "Revenue Growth",
+              "32.95%",
+              "35.74%",
+              "43.04%",
+              "17.85%",
+              "18.40%",
+              "46.36%"
+            ],
+            [
+              "Gross ProfitGross Profit Growth",
+              "459.91",
+              "434.1",
+              "316.35",
+              "217.29",
+              "177.03",
+              "121.92"
+            ],
+            [
+              "Operating IncomeOperating Income Growth",
+              "95.91",
+              "97.67",
+              "43.19",
+              "27.09",
+              "-40.7",
+              "-17.24"
+            ],
+            [
+              "Net IncomeNet Income Growth",
+              "74.53",
+              "61.62",
+              "15.74",
+              "21.8",
+              "14.99",
+              "-24.96"
+            ],
+            [
+              "Earnings Per ShareEPS Growth",
+              "0.05",
+              "0.04",
+              "0.01",
+              "0.01",
+              "0.00",
+              "-0.02"
+            ],
+            [
+              "EPS Growth",
+              "152.29%",
+              "288.35%",
+              "-27.04%",
+              "595.81%",
+              "-",
+              "-"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Mar '26Mar 31, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Advertising Technology ServicesAdvertising Technology Services Growth",
+              "2,170",
+              "2,029",
+              "1,490",
+              "1,038",
+              "881.81",
+              "752.67"
+            ],
+            [
+              "Marketing Technology BusinessMarketing Technology Business Growth",
+              "18.05",
+              "17.96",
+              "17.52",
+              "15.6",
+              "12.59",
+              "2.74"
+            ],
+            [
+              "TotalTotal Growth",
+              "2,188",
+              "2,047",
+              "1,508",
+              "1,054",
+              "894.41",
+              "755.41"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Mar '26Mar 31, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Cash & InvestmentsCash & Investments Growth",
+              "225.23",
+              "180.88",
+              "188.54",
+              "185.37",
+              "137.28",
+              "173.29"
+            ],
+            [
+              "Total DebtTotal Debt Growth",
+              "26.11",
+              "23.73",
+              "128.02",
+              "127.66",
+              "87.46",
+              "93.62"
+            ],
+            [
+              "Net Cash (Debt)Net Cash Growth",
+              "199.12",
+              "157.15",
+              "60.52",
+              "57.71",
+              "49.82",
+              "79.67"
+            ],
+            [
+              "Net Cash Growth",
+              "13708.46%",
+              "159.69%",
+              "4.86%",
+              "15.84%",
+              "-37.46%",
+              "202.41%"
+            ],
+            [
+              "Net Cash Per ShareNet Cash Per Share Growth",
+              "0.13",
+              "0.10",
+              "0.04",
+              "0.04",
+              "0.03",
+              "0.05"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Mar '26Mar 31, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Operating Cash FlowOperating Cash Flow Growth",
+              "-",
+              "214.29",
+              "284.59",
+              "108.01",
+              "97.89",
+              "42.48"
+            ],
+            [
+              "Capital ExpendituresCapEx Growth",
+              "-",
+              "-0.28",
+              "-0.16",
+              "-1.37",
+              "-0.74",
+              "-0.56"
+            ],
+            [
+              "Free Cash FlowFree Cash Flow Growth",
+              "-",
+              "214.01",
+              "284.43",
+              "106.64",
+              "97.15",
+              "41.92"
+            ],
+            [
+              "Free Cash Flow Growth",
+              "-",
+              "-24.76%",
+              "166.73%",
+              "9.77%",
+              "131.78%",
+              "173.54%"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Mar '26Mar 31, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Gross Margin",
+              "21.02%",
+              "21.21%",
+              "20.98%",
+              "20.61%",
+              "19.79%",
+              "16.14%"
+            ],
+            [
+              "Operating Margin",
+              "4.38%",
+              "4.77%",
+              "2.86%",
+              "2.57%",
+              "-4.55%",
+              "-2.28%"
+            ],
+            [
+              "Pretax Margin",
+              "4.39%",
+              "3.86%",
+              "1.16%",
+              "2.33%",
+              "1.25%",
+              "-4.07%"
+            ],
+            [
+              "Profit Margin",
+              "3.41%",
+              "3.01%",
+              "1.04%",
+              "2.07%",
+              "1.68%",
+              "-3.30%"
+            ],
+            [
+              "FCF Margin",
+              "-",
+              "10.46%",
+              "18.87%",
+              "10.12%",
+              "10.86%",
+              "5.55%"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Aug '26Aug 16, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "PE Ratio",
+              "30.02",
+              "48.81",
+              "103.10",
+              "25.69",
+              "52.74",
+              "-"
+            ],
+            [
+              "Forward PE",
+              "16.78",
+              "27.04",
+              "39.04",
+              "17.03",
+              "207.76",
+              "35.29"
+            ],
+            [
+              "P/FCF Ratio",
+              "10.41",
+              "14.05",
+              "5.71",
+              "5.25",
+              "8.14",
+              "34.86"
+            ],
+            [
+              "PS Ratio",
+              "1.02",
+              "1.47",
+              "1.08",
+              "0.53",
+              "0.88",
+              "1.93"
+            ]
+          ]
+        }
+      ]
+    },
+    "income_statement": {
+      "url": "https://stockanalysis.com/quote/hkg/1860/financials/",
+      "section": "income_statement",
+      "scraped_at": "2026-08-16T23:42:17.664867",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Mar '26Mar 31, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "RevenueRevenue Growth",
+              "2,188",
+              "2,047",
+              "1,508",
+              "1,054",
+              "894.41",
+              "755.41"
+            ],
+            [
+              "Revenue Growth",
+              "32.95%",
+              "35.74%",
+              "43.04%",
+              "17.85%",
+              "18.40%",
+              "46.36%"
+            ],
+            [
+              "Gross ProfitGross Profit Growth",
+              "459.91",
+              "434.1",
+              "316.35",
+              "217.29",
+              "177.03",
+              "121.92"
+            ],
+            [
+              "Operating IncomeOperating Income Growth",
+              "95.91",
+              "97.67",
+              "43.19",
+              "27.09",
+              "-40.7",
+              "-17.24"
+            ],
+            [
+              "Net IncomeNet Income Growth",
+              "74.53",
+              "61.62",
+              "15.74",
+              "21.8",
+              "14.99",
+              "-24.96"
+            ],
+            [
+              "Earnings Per ShareEPS Growth",
+              "0.05",
+              "0.04",
+              "0.01",
+              "0.01",
+              "0.00",
+              "-0.02"
+            ],
+            [
+              "EPS Growth",
+              "152.29%",
+              "288.35%",
+              "-27.04%",
+              "595.81%",
+              "-",
+              "-"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Mar '26Mar 31, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Advertising Technology ServicesAdvertising Technology Services Growth",
+              "2,170",
+              "2,029",
+              "1,490",
+              "1,038",
+              "881.81",
+              "752.67"
+            ],
+            [
+              "Marketing Technology BusinessMarketing Technology Business Growth",
+              "18.05",
+              "17.96",
+              "17.52",
+              "15.6",
+              "12.59",
+              "2.74"
+            ],
+            [
+              "TotalTotal Growth",
+              "2,188",
+              "2,047",
+              "1,508",
+              "1,054",
+              "894.41",
+              "755.41"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Mar '26Mar 31, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Cash & InvestmentsCash & Investments Growth",
+              "225.23",
+              "180.88",
+              "188.54",
+              "185.37",
+              "137.28",
+              "173.29"
+            ],
+            [
+              "Total DebtTotal Debt Growth",
+              "26.11",
+              "23.73",
+              "128.02",
+              "127.66",
+              "87.46",
+              "93.62"
+            ],
+            [
+              "Net Cash (Debt)Net Cash Growth",
+              "199.12",
+              "157.15",
+              "60.52",
+              "57.71",
+              "49.82",
+              "79.67"
+            ],
+            [
+              "Net Cash Growth",
+              "13708.46%",
+              "159.69%",
+              "4.86%",
+              "15.84%",
+              "-37.46%",
+              "202.41%"
+            ],
+            [
+              "Net Cash Per ShareNet Cash Per Share Growth",
+              "0.13",
+              "0.10",
+              "0.04",
+              "0.04",
+              "0.03",
+              "0.05"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Mar '26Mar 31, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Operating Cash FlowOperating Cash Flow Growth",
+              "-",
+              "214.29",
+              "284.59",
+              "108.01",
+              "97.89",
+              "42.48"
+            ],
+            [
+              "Capital ExpendituresCapEx Growth",
+              "-",
+              "-0.28",
+              "-0.16",
+              "-1.37",
+              "-0.74",
+              "-0.56"
+            ],
+            [
+              "Free Cash FlowFree Cash Flow Growth",
+              "-",
+              "214.01",
+              "284.43",
+              "106.64",
+              "97.15",
+              "41.92"
+            ],
+            [
+              "Free Cash Flow Growth",
+              "-",
+              "-24.76%",
+              "166.73%",
+              "9.77%",
+              "131.78%",
+              "173.54%"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Mar '26Mar 31, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Gross Margin",
+              "21.02%",
+              "21.21%",
+              "20.98%",
+              "20.61%",
+              "19.79%",
+              "16.14%"
+            ],
+            [
+              "Operating Margin",
+              "4.38%",
+              "4.77%",
+              "2.86%",
+              "2.57%",
+              "-4.55%",
+              "-2.28%"
+            ],
+            [
+              "Pretax Margin",
+              "4.39%",
+              "3.86%",
+              "1.16%",
+              "2.33%",
+              "1.25%",
+              "-4.07%"
+            ],
+            [
+              "Profit Margin",
+              "3.41%",
+              "3.01%",
+              "1.04%",
+              "2.07%",
+              "1.68%",
+              "-3.30%"
+            ],
+            [
+              "FCF Margin",
+              "-",
+              "10.46%",
+              "18.87%",
+              "10.12%",
+              "10.86%",
+              "5.55%"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Aug '26Aug 16, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "PE Ratio",
+              "30.02",
+              "48.81",
+              "103.10",
+              "25.69",
+              "52.74",
+              "-"
+            ],
+            [
+              "Forward PE",
+              "16.78",
+              "27.04",
+              "39.04",
+              "17.03",
+              "207.76",
+              "35.29"
+            ],
+            [
+              "P/FCF Ratio",
+              "10.41",
+              "14.05",
+              "5.71",
+              "5.25",
+              "8.14",
+              "34.86"
+            ],
+            [
+              "PS Ratio",
+              "1.02",
+              "1.47",
+              "1.08",
+              "0.53",
+              "0.88",
+              "1.93"
+            ]
+          ]
+        }
+      ]
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/hkg/1860/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/hkg/1860/cash-flow-statement/"
+    },
+    "ratios": {
+      "url": "https://stockanalysis.com/quote/hkg/1860/financials/ratios/",
+      "section": "ratios",
+      "scraped_at": "2026-08-16T23:42:28.386326",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Aug '26Aug 13, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Market Capitalization",
+              "17,488",
+              "23,411",
+              "12,605",
+              "4,376",
+              "6,166",
+              "11,394"
+            ],
+            [
+              "Market Cap Growth",
+              "-3.12%",
+              "85.72%",
+              "188.07%",
+              "-29.03%",
+              "-45.88%",
+              "54.08%"
+            ],
+            [
+              "Enterprise Value",
+              "15,982",
+              "22,505",
+              "12,916",
+              "4,336",
+              "6,267",
+              "10,876"
+            ],
+            [
+              "Last Close Price",
+              "11.39",
+              "15.28",
+              "8.34",
+              "2.90",
+              "4.05",
+              "6.88"
+            ],
+            [
+              "PE Ratio",
+              "30.02",
+              "48.81",
+              "103.10",
+              "25.69",
+              "52.74",
+              "-"
+            ],
+            [
+              "Forward PE",
+              "16.78",
+              "27.04",
+              "39.04",
+              "17.03",
+              "207.76",
+              "35.29"
+            ],
+            [
+              "PS Ratio",
+              "1.02",
+              "1.47",
+              "1.08",
+              "0.53",
+              "0.88",
+              "1.93"
+            ],
+            [
+              "PB Ratio",
+              "6.60",
+              "10.15",
+              "7.30",
+              "2.16",
+              "3.19",
+              "4.07"
+            ],
+            [
+              "P/TBV Ratio",
+              "22.20",
+              "52.16",
+              "-",
+              "-",
+              "-",
+              "14.08"
+            ],
+            [
+              "P/FCF Ratio",
+              "10.41",
+              "14.05",
+              "5.71",
+              "5.25",
+              "8.14",
+              "34.86"
+            ],
+            [
+              "P/OCF Ratio",
+              "10.40",
+              "14.04",
+              "5.70",
+              "5.19",
+              "8.08",
+              "34.40"
+            ],
+            [
+              "PEG Ratio",
+              "0.41",
+              "0.40",
+              "0.40",
+              "0.40",
+              "0.40",
+              "0.38"
+            ],
+            [
+              "EV/Sales Ratio",
+              "0.93",
+              "1.41",
+              "1.10",
+              "0.53",
+              "0.90",
+              "1.85"
+            ],
+            [
+              "EV/EBITDA Ratio",
+              "18.46",
+              "26.90",
+              "30.93",
+              "14.74",
+              "-",
+              "-"
+            ],
+            [
+              "EV/EBIT Ratio",
+              "21.25",
+              "29.60",
+              "38.50",
+              "20.49",
+              "-",
+              "-"
+            ],
+            [
+              "EV/FCF Ratio",
+              "9.52",
+              "13.51",
+              "5.85",
+              "5.21",
+              "8.27",
+              "33.28"
+            ],
+            [
+              "Debt / Equity Ratio",
+              "0.08",
+              "0.08",
+              "0.58",
+              "0.49",
+              "0.35",
+              "0.26"
+            ],
+            [
+              "Debt / EBITDA Ratio",
+              "0.24",
+              "0.21",
+              "2.19",
+              "3.03",
+              "-",
+              "-"
+            ],
+            [
+              "Debt / FCF Ratio",
+              "-",
+              "0.11",
+              "0.45",
+              "1.20",
+              "0.90",
+              "2.23"
+            ],
+            [
+              "Net Debt / Equity Ratio",
+              "-0.59",
+              "-0.53",
+              "-0.27",
+              "-0.22",
+              "-0.20",
+              "-0.22"
+            ],
+            [
+              "Net Debt / EBITDA Ratio",
+              "-1.89",
+              "-1.46",
+              "-1.12",
+              "-1.53",
+              "1.66",
+              "5.67"
+            ],
+            [
+              "Net Debt / FCF Ratio",
+              "-",
+              "-0.73",
+              "-0.21",
+              "-0.54",
+              "-0.51",
+              "-1.90"
+            ],
+            [
+              "Asset Turnover",
+              "2.54",
+              "2.41",
+              "2.00",
+              "1.63",
+              "1.33",
+              "1.21"
+            ],
+            [
+              "Quick Ratio",
+              "1.00",
+              "0.87",
+              "0.75",
+              "0.98",
+              "0.90",
+              "0.98"
+            ],
+            [
+              "Current Ratio",
+              "1.04",
+              "0.97",
+              "0.87",
+              "1.12",
+              "1.01",
+              "1.38"
+            ],
+            [
+              "Return on Equity (ROE)",
+              "26.11%",
+              "23.76%",
+              "5.74%",
+              "7.33%",
+              "3.36%",
+              "-7.90%"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "6.97%",
+              "7.19%",
+              "3.58%",
+              "2.62%",
+              "-3.77%",
+              "-1.73%"
+            ],
+            [
+              "Return on Invested Capital (ROIC)",
+              "54.51%",
+              "50.61%",
+              "18.79%",
+              "10.28%",
+              "-15.58%",
+              "-6.62%"
+            ],
+            [
+              "Return on Capital Employed (ROCE)",
+              "27.60%",
+              "31.90%",
+              "18.50%",
+              "8.10%",
+              "-14.00%",
+              "-4.30%"
+            ],
+            [
+              "Earnings Yield",
+              "3.34%",
+              "2.05%",
+              "0.97%",
+              "3.89%",
+              "1.90%",
+              "-1.71%"
+            ],
+            [
+              "FCF Yield",
+              "9.60%",
+              "7.12%",
+              "17.53%",
+              "19.04%",
+              "12.29%",
+              "2.87%"
+            ],
+            [
+              "Buyback Yield / Dilution",
+              "-0.23%",
+              "-0.70%",
+              "3.94%",
+              "1.49%",
+              "-3.11%",
+              "-4.20%"
+            ]
+          ]
+        }
+      ]
+    },
+    "statistics": {
+      "url": "https://stockanalysis.com/quote/hkg/1860/statistics/",
+      "section": "statistics",
+      "scraped_at": "2026-08-16T23:42:31.991903",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [],
+          "rows": [
+            [
+              "Market Cap",
+              "17.49B"
+            ],
+            [
+              "Enterprise Value",
+              "15.98B"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [],
+          "rows": [
+            [
+              "Earnings Date",
+              "Aug 24, 2026"
+            ],
+            [
+              "Ex-Dividend Date",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [],
+          "rows": [
+            [
+              "Current Share Class",
+              "1.54B"
+            ],
+            [
+              "Shares Outstanding",
+              "1.54B"
+            ],
+            [
+              "Shares Change (YoY)",
+              "+0.23%"
+            ],
+            [
+              "Shares Change (QoQ)",
+              "-3.21%"
+            ],
+            [
+              "Owned by Insiders (%)",
+              "0.51%"
+            ],
+            [
+              "Owned by Institutions (%)",
+              "11.67%"
+            ],
+            [
+              "Float",
+              "932.93M"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [],
+          "rows": [
+            [
+              "PE Ratio",
+              "30.02"
+            ],
+            [
+              "Forward PE",
+              "16.78"
+            ],
+            [
+              "PS Ratio",
+              "1.02"
+            ],
+            [
+              "PB Ratio",
+              "6.60"
+            ],
+            [
+              "P/TBV Ratio",
+              "22.20"
+            ],
+            [
+              "P/FCF Ratio",
+              "10.41"
+            ],
+            [
+              "P/OCF Ratio",
+              "10.40"
+            ],
+            [
+              "PEG Ratio",
+              "0.41"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [],
+          "rows": [
+            [
+              "EV / Earnings",
+              "27.35"
+            ],
+            [
+              "EV / Sales",
+              "0.93"
+            ],
+            [
+              "EV / EBITDA",
+              "18.46"
+            ],
+            [
+              "EV / EBIT",
+              "21.25"
+            ],
+            [
+              "EV / FCF",
+              "9.52"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [],
+          "rows": [
+            [
+              "Current Ratio",
+              "1.04"
+            ],
+            [
+              "Quick Ratio",
+              "1.00"
+            ],
+            [
+              "Debt / Equity",
+              "0.08"
+            ],
+            [
+              "Debt / EBITDA",
+              "0.24"
+            ],
+            [
+              "Debt / FCF",
+              "0.12"
+            ],
+            [
+              "Interest Coverage",
+              "33.94"
+            ]
+          ]
+        },
+        {
+          "table_index": 6,
+          "headers": [],
+          "rows": [
+            [
+              "Return on Equity (ROE)",
+              "26.11%"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "6.97%"
+            ],
+            [
+              "Return on Invested Capital (ROIC)",
+              "54.51%"
+            ],
+            [
+              "Return on Capital Employed (ROCE)",
+              "27.61%"
+            ],
+            [
+              "Weighted Average Cost of Capital (WACC)",
+              "4.78%"
+            ],
+            [
+              "Revenue Per Employee",
+              "24.86M"
+            ],
+            [
+              "Profits Per Employee",
+              "846,839"
+            ],
+            [
+              "Employee Count",
+              "690"
+            ],
+            [
+              "Asset Turnover",
+              "2.54"
+            ],
+            [
+              "Inventory Turnover",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 7,
+          "headers": [],
+          "rows": [
+            [
+              "Income Tax",
+              "157.69M"
+            ],
+            [
+              "Effective Tax Rate",
+              "20.94%"
+            ]
+          ]
+        },
+        {
+          "table_index": 8,
+          "headers": [],
+          "rows": [
+            [
+              "Beta (5Y)",
+              "0.09"
+            ],
+            [
+              "52-Week Price Change",
+              "-4.21%"
+            ],
+            [
+              "50-Day Moving Average",
+              "11.44"
+            ],
+            [
+              "200-Day Moving Average",
+              "14.35"
+            ],
+            [
+              "Relative Strength Index (RSI)",
+              "52.43"
+            ],
+            [
+              "Average Volume (20 Days)",
+              "11,918,061"
+            ]
+          ]
+        },
+        {
+          "table_index": 9,
+          "headers": [],
+          "rows": [
+            [
+              "Short Interest",
+              "n/a"
+            ],
+            [
+              "Short Previous Month",
+              "n/a"
+            ],
+            [
+              "Short % of Shares Out",
+              "n/a"
+            ],
+            [
+              "Short % of Float",
+              "n/a"
+            ],
+            [
+              "Short Ratio (days to cover)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 10,
+          "headers": [],
+          "rows": [
+            [
+              "Revenue",
+              "17.16B"
+            ],
+            [
+              "Gross Profit",
+              "3.61B"
+            ],
+            [
+              "Operating Income",
+              "751.97M"
+            ],
+            [
+              "Pretax Income",
+              "753.24M"
+            ],
+            [
+              "Net Income",
+              "584.32M"
+            ],
+            [
+              "EBITDA",
+              "827.33M"
+            ],
+            [
+              "EBIT",
+              "751.97M"
+            ],
+            [
+              "Earnings Per Share (EPS)",
+              "0.38"
+            ]
+          ]
+        },
+        {
+          "table_index": 11,
+          "headers": [],
+          "rows": [
+            [
+              "Cash & Cash Equivalents",
+              "1.77B"
+            ],
+            [
+              "Total Debt",
+              "204.70M"
+            ],
+            [
+              "Net Cash",
+              "1.56B"
+            ],
+            [
+              "Net Cash Per Share",
+              "1.02"
+            ],
+            [
+              "Equity (Book Value)",
+              "2.65B"
+            ],
+            [
+              "Book Value Per Share",
+              "1.70"
+            ],
+            [
+              "Working Capital",
+              "184.50M"
+            ]
+          ]
+        },
+        {
+          "table_index": 12,
+          "headers": [],
+          "rows": [
+            [
+              "Operating Cash Flow",
+              "1.68B"
+            ],
+            [
+              "Capital Expenditures",
+              "-2.18M"
+            ],
+            [
+              "Depreciation & Amortization",
+              "75.43M"
+            ],
+            [
+              "Net Borrowing",
+              "-1.38B"
+            ],
+            [
+              "Free Cash Flow",
+              "1.68B"
+            ],
+            [
+              "FCF Per Share",
+              "1.09"
+            ]
+          ]
+        },
+        {
+          "table_index": 13,
+          "headers": [],
+          "rows": [
+            [
+              "Gross Margin",
+              "21.02%"
+            ],
+            [
+              "Operating Margin",
+              "4.38%"
+            ],
+            [
+              "Pretax Margin",
+              "4.39%"
+            ],
+            [
+              "Profit Margin",
+              "3.41%"
+            ],
+            [
+              "EBITDA Margin",
+              "4.82%"
+            ],
+            [
+              "EBIT Margin",
+              "4.38%"
+            ],
+            [
+              "FCF Margin",
+              "10.46%"
+            ]
+          ]
+        },
+        {
+          "table_index": 14,
+          "headers": [],
+          "rows": [
+            [
+              "Dividend Per Share",
+              "n/a"
+            ],
+            [
+              "Dividend Yield",
+              "n/a"
+            ],
+            [
+              "Dividend Growth (YoY)",
+              "n/a"
+            ],
+            [
+              "Years of Dividend Growth",
+              "n/a"
+            ],
+            [
+              "Payout Ratio",
+              "n/a"
+            ],
+            [
+              "Buyback Yield",
+              "-0.23%"
+            ],
+            [
+              "Shareholder Yield",
+              "-0.23%"
+            ],
+            [
+              "Earnings Yield",
+              "3.34%"
+            ],
+            [
+              "FCF Yield",
+              "9.60%"
+            ]
+          ]
+        },
+        {
+          "table_index": 15,
+          "headers": [],
+          "rows": [
+            [
+              "Lynch Fair Value",
+              "n/a"
+            ],
+            [
+              "Lynch Upside",
+              "n/a"
+            ],
+            [
+              "Graham Number",
+              "Upgrade"
+            ],
+            [
+              "Graham Upside",
+              "Upgrade"
+            ]
+          ]
+        },
+        {
+          "table_index": 16,
+          "headers": [],
+          "rows": [
+            [
+              "Price Target",
+              "18.28"
+            ],
+            [
+              "Price Target Difference",
+              "60.49%"
+            ],
+            [
+              "Analyst Consensus",
+              "Strong Buy"
+            ],
+            [
+              "Analyst Count",
+              "3"
+            ],
+            [
+              "Revenue Growth Forecast (3Y)",
+              "25.74%"
+            ],
+            [
+              "EPS Growth Forecast (3Y)",
+              "40.51%"
+            ]
+          ]
+        },
+        {
+          "table_index": 17,
+          "headers": [],
+          "rows": [
+            [
+              "Last Split Date",
+              "n/a"
+            ],
+            [
+              "Split Type",
+              "n/a"
+            ],
+            [
+              "Split Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 18,
+          "headers": [],
+          "rows": [
+            [
+              "Altman Z-Score",
+              "n/a"
+            ],
+            [
+              "Piotroski F-Score",
+              "6"
+            ]
+          ]
+        }
+      ]
+    },
+    "market_cap": {
+      "url": "https://stockanalysis.com/quote/hkg/1860/market-cap/",
+      "section": "market_cap",
+      "scraped_at": "2026-08-16T23:42:35.146727",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Market Cap",
+            "% Change"
+          ],
+          "rows": [
+            [
+              "Aug 14, 2026",
+              "17.49B",
+              "-25.30%"
+            ],
+            [
+              "Dec 31, 2025",
+              "23.41B",
+              "85.72%"
+            ],
+            [
+              "Dec 31, 2024",
+              "12.61B",
+              "188.07%"
+            ],
+            [
+              "Dec 29, 2023",
+              "4.38B",
+              "-29.03%"
+            ],
+            [
+              "Dec 30, 2022",
+              "6.17B",
+              "-45.89%"
+            ],
+            [
+              "Dec 31, 2021",
+              "11.39B",
+              "54.08%"
+            ],
+            [
+              "Dec 31, 2020",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 12, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Company",
+            "Market Cap"
+          ],
+          "rows": [
+            [
+              "Rego Interactive",
+              "5.15B"
+            ],
+            [
+              "Pico Far East Holdings",
+              "2.87B"
+            ],
+            [
+              "Wanka Online",
+              "2.43B"
+            ],
+            [
+              "Uju Holding",
+              "2.07B"
+            ],
+            [
+              "Qunabox Group",
+              "2.06B"
+            ],
+            [
+              "Many Idea Cloud Holdings",
+              "1.98B"
+            ],
+            [
+              "China National Culture Group",
+              "1.29B"
+            ],
+            [
+              "Most Kwai Chung",
+              "1.24B"
+            ]
+          ]
+        }
+      ]
+    },
+    "revenue": {
+      "url": "https://stockanalysis.com/quote/hkg/1860/revenue/",
+      "section": "revenue",
+      "scraped_at": "2026-08-16T23:42:39.679292",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year End",
+            "Revenue",
+            "Change",
+            "Growth"
+          ],
+          "rows": [
+            [
+              "Dec 31, 2025",
+              "2.05B",
+              "538.95M",
+              "35.74%"
+            ],
+            [
+              "Dec 31, 2024",
+              "1.51B",
+              "453.68M",
+              "43.04%"
+            ],
+            [
+              "Dec 31, 2023",
+              "1.05B",
+              "159.69M",
+              "17.85%"
+            ],
+            [
+              "Dec 31, 2022",
+              "894.41M",
+              "138.99M",
+              "18.40%"
+            ],
+            [
+              "Dec 31, 2021",
+              "755.41M",
+              "239.26M",
+              "46.36%"
+            ],
+            [
+              "Dec 31, 2020",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2019",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2018",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2017",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2016",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Company Name",
+            "Revenue"
+          ],
+          "rows": [
+            [
+              "Uju Holding",
+              "12.55B"
+            ],
+            [
+              "Pico Far East Holdings",
+              "7.09B"
+            ],
+            [
+              "Wanka Online",
+              "4.78B"
+            ],
+            [
+              "Many Idea Cloud Holdings",
+              "2.16B"
+            ],
+            [
+              "Qunabox Group",
+              "1.85B"
+            ],
+            [
+              "Easou Technology Holdings",
+              "869.81M"
+            ],
+            [
+              "Rego Interactive",
+              "560.40M"
+            ],
+            [
+              "Golden Bridge Group Holdings",
+              "425.41M"
+            ]
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "url": "https://stockanalysis.com/quote/hkg/1860/company/",
+      "scraped_at": "2026-08-16T23:42:43.994316",
+      "description": "Mobvista Inc., together with its subsidiaries, engages in the provision of advertising and marketing technology services required to develop the mobile internet ecosystem in Singapore, the Asia Pacific, and internationally.",
+      "company_details": {
+        "Country": "Cayman Islands",
+        "Founded": "2013",
+        "Industry": "Advertising Agencies",
+        "Sector": "Communication Services",
+        "Employees": "690",
+        "CEO": "Xiaohuan Cao",
+        "Phone": "65 20 3716 9062",
+        "Website": "mobvista.com",
+        "Ticker Symbol": "1860",
+        "Exchange": "Hong Kong Stock Exchange",
+        "Fiscal Year": "January - December",
+        "Reporting Currency": "USD",
+        "ISIN Number": "KYG622681008",
+        "SIC Code": "7310",
+        "Name": "Position",
+        "Xiaohuan Cao": "Co-Founder, Group Chief Executive Officer and Executive Chairman",
+        "Wei Duan": "Co-Founder and Executive Director",
+        "Xiaofei Song": "Group Chief Financial Officer and Executive Director",
+        "Zikai Fang": "Chief Product Officer",
+        "Chao Cai": "Vice President of Technology and Group Chief Engineering Architect",
+        "Ying Yang": "Head of Southeast Asia and Europe Regions",
+        "Tony Bai": "Group Senior Vice President",
+        "Castro Greg": "Head of Global Partnerships",
+        "Ruofan Jiang": "Executive Director and Board Secretary",
+        "Pik Man Chu": "Company Secretary"
+      }
+    },
+    "history": {
+      "url": "https://stockanalysis.com/quote/hkg/1860/history/",
+      "section": "history",
+      "scraped_at": "2026-08-16T23:42:48.694604",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Open",
+            "High",
+            "Low",
+            "Close",
+            "Adj. Close",
+            "Change",
+            "Volume"
+          ],
+          "rows": [
+            [
+              "Aug 14, 2026",
+              "10.97",
+              "11.70",
+              "10.94",
+              "11.39",
+              "11.39",
+              "4.21%",
+              "17,602,642"
+            ],
+            [
+              "Aug 13, 2026",
+              "11.02",
+              "11.48",
+              "10.90",
+              "10.93",
+              "10.93",
+              "-1.00%",
+              "10,609,000"
+            ],
+            [
+              "Aug 12, 2026",
+              "11.30",
+              "11.30",
+              "10.94",
+              "11.04",
+              "11.04",
+              "-1.43%",
+              "7,218,760"
+            ],
+            [
+              "Aug 11, 2026",
+              "11.43",
+              "11.74",
+              "11.16",
+              "11.20",
+              "11.20",
+              "-2.01%",
+              "8,914,805"
+            ],
+            [
+              "Aug 10, 2026",
+              "11.25",
+              "11.62",
+              "11.09",
+              "11.43",
+              "11.43",
+              "3.44%",
+              "17,464,293"
+            ],
+            [
+              "Aug 7, 2026",
+              "11.05",
+              "11.17",
+              "10.65",
+              "11.05",
+              "11.05",
+              "0.09%",
+              "11,538,000"
+            ],
+            [
+              "Aug 6, 2026",
+              "11.47",
+              "11.67",
+              "10.78",
+              "11.04",
+              "11.04",
+              "-7.38%",
+              "23,658,950"
+            ],
+            [
+              "Aug 5, 2026",
+              "11.60",
+              "12.11",
+              "11.35",
+              "11.92",
+              "11.92",
+              "4.29%",
+              "14,367,000"
+            ],
+            [
+              "Aug 4, 2026",
+              "11.28",
+              "11.53",
+              "10.95",
+              "11.43",
+              "11.43",
+              "3.25%",
+              "12,219,000"
+            ],
+            [
+              "Aug 3, 2026",
+              "11.66",
+              "11.66",
+              "10.82",
+              "11.07",
+              "11.07",
+              "-0.72%",
+              "13,003,310"
+            ],
+            [
+              "Jul 31, 2026",
+              "10.81",
+              "11.74",
+              "10.50",
+              "11.15",
+              "11.15",
+              "5.99%",
+              "27,222,192"
+            ],
+            [
+              "Jul 30, 2026",
+              "10.89",
+              "11.07",
+              "10.45",
+              "10.52",
+              "10.52",
+              "-3.40%",
+              "9,357,000"
+            ],
+            [
+              "Jul 29, 2026",
+              "10.50",
+              "10.90",
+              "10.48",
+              "10.89",
+              "10.89",
+              "5.52%",
+              "12,887,000"
+            ],
+            [
+              "Jul 28, 2026",
+              "10.71",
+              "11.10",
+              "10.21",
+              "10.32",
+              "10.32",
+              "-2.18%",
+              "8,435,000"
+            ],
+            [
+              "Jul 27, 2026",
+              "10.11",
+              "10.73",
+              "10.11",
+              "10.55",
+              "10.55",
+              "3.03%",
+              "4,637,000"
+            ],
+            [
+              "Jul 24, 2026",
+              "10.65",
+              "10.65",
+              "10.24",
+              "10.24",
+              "10.24",
+              "-5.54%",
+              "6,245,000"
+            ],
+            [
+              "Jul 23, 2026",
+              "10.97",
+              "11.05",
+              "10.72",
+              "10.84",
+              "10.84",
+              "-1.19%",
+              "5,679,000"
+            ],
+            [
+              "Jul 22, 2026",
+              "10.90",
+              "11.15",
+              "10.62",
+              "10.97",
+              "10.97",
+              "2.05%",
+              "9,041,000"
+            ],
+            [
+              "Jul 21, 2026",
+              "10.42",
+              "10.90",
+              "10.33",
+              "10.75",
+              "10.75",
+              "3.07%",
+              "7,784,270"
+            ],
+            [
+              "Jul 20, 2026",
+              "10.20",
+              "10.46",
+              "10.05",
+              "10.43",
+              "10.43",
+              "3.57%",
+              "10,478,000"
+            ],
+            [
+              "Jul 17, 2026",
+              "10.78",
+              "10.84",
+              "9.94",
+              "10.07",
+              "10.07",
+              "-7.36%",
+              "13,069,410"
+            ],
+            [
+              "Jul 16, 2026",
+              "10.30",
+              "11.17",
+              "10.30",
+              "10.87",
+              "10.87",
+              "3.92%",
+              "17,994,910"
+            ],
+            [
+              "Jul 15, 2026",
+              "10.46",
+              "10.66",
+              "9.88",
+              "10.46",
+              "10.46",
+              "0.38%",
+              "15,259,690"
+            ],
+            [
+              "Jul 14, 2026",
+              "10.32",
+              "10.42",
+              "9.65",
+              "10.42",
+              "10.42",
+              "-0.10%",
+              "34,137,720"
+            ],
+            [
+              "Jul 13, 2026",
+              "11.00",
+              "11.03",
+              "10.24",
+              "10.43",
+              "10.43",
+              "-6.04%",
+              "13,523,940"
+            ],
+            [
+              "Jul 10, 2026",
+              "11.28",
+              "11.65",
+              "10.83",
+              "11.10",
+              "11.10",
+              "-0.45%",
+              "15,826,685"
+            ],
+            [
+              "Jul 9, 2026",
+              "11.42",
+              "11.63",
+              "11.05",
+              "11.15",
+              "11.15",
+              "-3.04%",
+              "13,659,410"
+            ],
+            [
+              "Jul 8, 2026",
+              "10.80",
+              "11.64",
+              "10.56",
+              "11.50",
+              "11.50",
+              "7.28%",
+              "19,749,860"
+            ],
+            [
+              "Jul 7, 2026",
+              "11.05",
+              "11.45",
+              "10.60",
+              "10.72",
+              "10.72",
+              "-2.63%",
+              "10,720,430"
+            ],
+            [
+              "Jul 6, 2026",
+              "11.06",
+              "11.27",
+              "10.60",
+              "11.01",
+              "11.01",
+              "1.19%",
+              "9,331,110"
+            ],
+            [
+              "Jul 3, 2026",
+              "10.85",
+              "11.20",
+              "10.58",
+              "10.88",
+              "10.88",
+              "0.18%",
+              "13,706,629"
+            ],
+            [
+              "Jul 2, 2026",
+              "10.80",
+              "11.23",
+              "10.48",
+              "10.86",
+              "10.86",
+              "7.21%",
+              "19,564,950"
+            ],
+            [
+              "Jun 30, 2026",
+              "10.78",
+              "10.78",
+              "10.02",
+              "10.13",
+              "10.13",
+              "-3.52%",
+              "15,334,145"
+            ],
+            [
+              "Jun 29, 2026",
+              "10.50",
+              "10.85",
+              "10.42",
+              "10.50",
+              "10.50",
+              "3.04%",
+              "17,157,001"
+            ],
+            [
+              "Jun 26, 2026",
+              "10.70",
+              "10.70",
+              "10.04",
+              "10.19",
+              "10.19",
+              "-6.08%",
+              "17,905,780"
+            ],
+            [
+              "Jun 25, 2026",
+              "11.28",
+              "11.28",
+              "10.62",
+              "10.85",
+              "10.85",
+              "-2.25%",
+              "13,865,851"
+            ],
+            [
+              "Jun 24, 2026",
+              "11.45",
+              "11.66",
+              "10.80",
+              "11.10",
+              "11.10",
+              "-4.31%",
+              "20,188,248"
+            ],
+            [
+              "Jun 23, 2026",
+              "12.08",
+              "12.25",
+              "11.40",
+              "11.60",
+              "11.60",
+              "-3.65%",
+              "17,091,214"
+            ],
+            [
+              "Jun 22, 2026",
+              "12.87",
+              "12.87",
+              "11.90",
+              "12.04",
+              "12.04",
+              "-5.79%",
+              "12,648,122"
+            ],
+            [
+              "Jun 18, 2026",
+              "13.06",
+              "13.06",
+              "12.28",
+              "12.78",
+              "12.78",
+              "-2.07%",
+              "18,512,690"
+            ],
+            [
+              "Jun 17, 2026",
+              "13.40",
+              "13.44",
+              "13.02",
+              "13.05",
+              "13.05",
+              "-1.66%",
+              "8,003,956"
+            ],
+            [
+              "Jun 16, 2026",
+              "14.15",
+              "14.15",
+              "13.26",
+              "13.27",
+              "13.27",
+              "-5.15%",
+              "8,784,370"
+            ],
+            [
+              "Jun 15, 2026",
+              "14.08",
+              "14.23",
+              "13.65",
+              "13.99",
+              "13.99",
+              "1.16%",
+              "9,317,790"
+            ],
+            [
+              "Jun 12, 2026",
+              "13.40",
+              "13.87",
+              "13.02",
+              "13.83",
+              "13.83",
+              "5.57%",
+              "21,813,370"
+            ],
+            [
+              "Jun 11, 2026",
+              "12.90",
+              "13.26",
+              "12.28",
+              "13.10",
+              "13.10",
+              "1.71%",
+              "9,953,920"
+            ],
+            [
+              "Jun 10, 2026",
+              "12.71",
+              "13.40",
+              "12.44",
+              "12.88",
+              "12.88",
+              "1.82%",
+              "23,668,390"
+            ],
+            [
+              "Jun 9, 2026",
+              "13.56",
+              "13.91",
+              "12.55",
+              "12.65",
+              "12.65",
+              "-4.60%",
+              "21,249,992"
+            ],
+            [
+              "Jun 8, 2026",
+              "13.53",
+              "13.93",
+              "13.23",
+              "13.26",
+              "13.26",
+              "-4.74%",
+              "11,138,660"
+            ],
+            [
+              "Jun 5, 2026",
+              "14.09",
+              "14.26",
+              "13.35",
+              "13.92",
+              "13.92",
+              "-0.71%",
+              "13,063,710"
+            ],
+            [
+              "Jun 4, 2026",
+              "14.01",
+              "14.43",
+              "13.92",
+              "14.02",
+              "14.02",
+              "-0.71%",
+              "12,920,428"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "exchange_name": "Hong Kong Stock Exchange",
+  "country": "Hong Kong"
+}

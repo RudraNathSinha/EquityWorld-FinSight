@@ -1,0 +1,824 @@
+{
+  "symbol": "EKOCORP",
+  "exchange_code": "NGX",
+  "company_name": "Ekocorp Plc",
+  "main_url": "https://stockanalysis.com/quote/ngx/EKOCORP/",
+  "scraped_at": "2026-08-16T15:45:21.160863",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/ngx/EKOCORP/",
+      "scraped_at": "2026-08-16T15:45:23.344131",
+      "company_name": "Ekocorp Plc (NGX:EKOCORP)",
+      "price": "5.80",
+      "key_stats": {
+        "Market Cap": "2.89B",
+        "Revenue (ttm)": "882.99M-14.2%",
+        "Net Income": "-447.82M",
+        "EPS": "-0.90",
+        "Shares Out": "498.60M",
+        "PE Ratio": "n/a",
+        "Forward PE": "n/a",
+        "Dividend": "n/a",
+        "Ex-Dividend Date": "n/a",
+        "Volume": "n/a",
+        "Open": "n/a",
+        "Previous Close": "5.80",
+        "Day's Range": "n/a",
+        "52-Week Range": "5.79 - 5.80",
+        "Beta": "0.01",
+        "Analysts": "n/a",
+        "Price Target": "n/a",
+        "Earnings Date": "n/a"
+      }
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/ngx/EKOCORP/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/ngx/EKOCORP/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/ngx/EKOCORP/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/ngx/EKOCORP/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/ngx/EKOCORP/financials/ratios/"
+    },
+    "statistics": {
+      "url": "https://stockanalysis.com/quote/ngx/EKOCORP/statistics/",
+      "section": "statistics",
+      "scraped_at": "2026-08-16T15:46:53.877831",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [],
+          "rows": [
+            [
+              "Market Cap",
+              "2.89B"
+            ],
+            [
+              "Enterprise Value",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [],
+          "rows": [
+            [
+              "Earnings Date",
+              "n/a"
+            ],
+            [
+              "Ex-Dividend Date",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [],
+          "rows": [
+            [
+              "Current Share Class",
+              "498.60M"
+            ],
+            [
+              "Shares Outstanding",
+              "498.60M"
+            ],
+            [
+              "Shares Change (YoY)",
+              "n/a"
+            ],
+            [
+              "Shares Change (QoQ)",
+              "n/a"
+            ],
+            [
+              "Owned by Insiders (%)",
+              "n/a"
+            ],
+            [
+              "Owned by Institutions (%)",
+              "n/a"
+            ],
+            [
+              "Float",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [],
+          "rows": [
+            [
+              "PE Ratio",
+              "n/a"
+            ],
+            [
+              "Forward PE",
+              "n/a"
+            ],
+            [
+              "PS Ratio",
+              "3.28"
+            ],
+            [
+              "PB Ratio",
+              "1.23"
+            ],
+            [
+              "P/TBV Ratio",
+              "1.25"
+            ],
+            [
+              "P/FCF Ratio",
+              "53.04"
+            ],
+            [
+              "P/OCF Ratio",
+              "13.15"
+            ],
+            [
+              "PEG Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [],
+          "rows": [
+            [
+              "EV / Earnings",
+              "n/a"
+            ],
+            [
+              "EV / Sales",
+              "n/a"
+            ],
+            [
+              "EV / EBITDA",
+              "n/a"
+            ],
+            [
+              "EV / EBIT",
+              "n/a"
+            ],
+            [
+              "EV / FCF",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [],
+          "rows": [
+            [
+              "Current Ratio",
+              "0.26"
+            ],
+            [
+              "Quick Ratio",
+              "0.24"
+            ],
+            [
+              "Debt / Equity",
+              "0.20"
+            ],
+            [
+              "Debt / EBITDA",
+              "n/a"
+            ],
+            [
+              "Debt / FCF",
+              "8.55"
+            ],
+            [
+              "Interest Coverage",
+              "-12.96"
+            ]
+          ]
+        },
+        {
+          "table_index": 6,
+          "headers": [],
+          "rows": [
+            [
+              "Return on Equity (ROE)",
+              "-18.07%"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "-3.74%"
+            ],
+            [
+              "Return on Invested Capital (ROIC)",
+              "-13.46%"
+            ],
+            [
+              "Return on Capital Employed (ROCE)",
+              "-7.67%"
+            ],
+            [
+              "Weighted Average Cost of Capital (WACC)",
+              "4.38%"
+            ],
+            [
+              "Revenue Per Employee",
+              "2.98M"
+            ],
+            [
+              "Profits Per Employee",
+              "-1.51M"
+            ],
+            [
+              "Employee Count",
+              "296"
+            ],
+            [
+              "Asset Turnover",
+              "0.14"
+            ],
+            [
+              "Inventory Turnover",
+              "52.99"
+            ]
+          ]
+        },
+        {
+          "table_index": 7,
+          "headers": [],
+          "rows": [
+            [
+              "Income Tax",
+              "2.45M"
+            ],
+            [
+              "Effective Tax Rate",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 8,
+          "headers": [],
+          "rows": [
+            [
+              "Beta (5Y)",
+              "0.01"
+            ],
+            [
+              "52-Week Price Change",
+              "n/a"
+            ],
+            [
+              "50-Day Moving Average",
+              "5.80"
+            ],
+            [
+              "200-Day Moving Average",
+              "5.80"
+            ],
+            [
+              "Relative Strength Index (RSI)",
+              "51.85"
+            ],
+            [
+              "Average Volume (20 Days)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 9,
+          "headers": [],
+          "rows": [
+            [
+              "Short Interest",
+              "n/a"
+            ],
+            [
+              "Short Previous Month",
+              "n/a"
+            ],
+            [
+              "Short % of Shares Out",
+              "n/a"
+            ],
+            [
+              "Short % of Float",
+              "n/a"
+            ],
+            [
+              "Short Ratio (days to cover)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 10,
+          "headers": [],
+          "rows": [
+            [
+              "Revenue",
+              "882.99M"
+            ],
+            [
+              "Gross Profit",
+              "3.85M"
+            ],
+            [
+              "Operating Income",
+              "-378.43M"
+            ],
+            [
+              "Pretax Income",
+              "-445.37M"
+            ],
+            [
+              "Net Income",
+              "-447.82M"
+            ],
+            [
+              "EBITDA",
+              "-333.08M"
+            ],
+            [
+              "EBIT",
+              "-378.43M"
+            ],
+            [
+              "Loss Per Share",
+              "-0.90"
+            ]
+          ]
+        },
+        {
+          "table_index": 11,
+          "headers": [],
+          "rows": [
+            [
+              "Cash & Cash Equivalents",
+              "4.56M"
+            ],
+            [
+              "Total Debt",
+              "466.22M"
+            ],
+            [
+              "Net Cash",
+              "-461.66M"
+            ],
+            [
+              "Net Cash Per Share",
+              "-0.93"
+            ],
+            [
+              "Equity (Book Value)",
+              "2.34B"
+            ],
+            [
+              "Book Value Per Share",
+              "4.70"
+            ],
+            [
+              "Working Capital",
+              "-1.09B"
+            ]
+          ]
+        },
+        {
+          "table_index": 12,
+          "headers": [],
+          "rows": [
+            [
+              "Operating Cash Flow",
+              "219.98M"
+            ],
+            [
+              "Capital Expenditures",
+              "-165.46M"
+            ],
+            [
+              "Depreciation & Amortization",
+              "45.35M"
+            ],
+            [
+              "Net Borrowing",
+              "-23.40M"
+            ],
+            [
+              "Free Cash Flow",
+              "54.52M"
+            ],
+            [
+              "FCF Per Share",
+              "0.11"
+            ]
+          ]
+        },
+        {
+          "table_index": 13,
+          "headers": [],
+          "rows": [
+            [
+              "Gross Margin",
+              "0.44%"
+            ],
+            [
+              "Operating Margin",
+              "-42.86%"
+            ],
+            [
+              "Pretax Margin",
+              "-50.44%"
+            ],
+            [
+              "Profit Margin",
+              "-50.72%"
+            ],
+            [
+              "EBITDA Margin",
+              "-37.72%"
+            ],
+            [
+              "EBIT Margin",
+              "-42.86%"
+            ],
+            [
+              "FCF Margin",
+              "6.17%"
+            ]
+          ]
+        },
+        {
+          "table_index": 14,
+          "headers": [],
+          "rows": [
+            [
+              "Dividend Per Share",
+              "n/a"
+            ],
+            [
+              "Dividend Yield",
+              "n/a"
+            ],
+            [
+              "Dividend Growth (YoY)",
+              "n/a"
+            ],
+            [
+              "Years of Dividend Growth",
+              "n/a"
+            ],
+            [
+              "Payout Ratio",
+              "n/a"
+            ],
+            [
+              "Buyback Yield",
+              "n/a"
+            ],
+            [
+              "Shareholder Yield",
+              "n/a"
+            ],
+            [
+              "Earnings Yield",
+              "-15.49%"
+            ],
+            [
+              "FCF Yield",
+              "1.89%"
+            ]
+          ]
+        },
+        {
+          "table_index": 15,
+          "headers": [],
+          "rows": [
+            [
+              "Lynch Fair Value",
+              "n/a"
+            ],
+            [
+              "Lynch Upside",
+              "n/a"
+            ],
+            [
+              "Graham Number",
+              "n/a"
+            ],
+            [
+              "Graham Upside",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 16,
+          "headers": [],
+          "rows": [
+            [
+              "Last Split Date",
+              "Oct 31, 2007"
+            ],
+            [
+              "Split Type",
+              "Forward"
+            ],
+            [
+              "Split Ratio",
+              "1.16667"
+            ]
+          ]
+        },
+        {
+          "table_index": 17,
+          "headers": [],
+          "rows": [
+            [
+              "Altman Z-Score",
+              "-0.26"
+            ],
+            [
+              "Piotroski F-Score",
+              "3"
+            ]
+          ]
+        }
+      ]
+    },
+    "market_cap": {
+      "url": "https://stockanalysis.com/quote/ngx/EKOCORP/market-cap/",
+      "section": "market_cap",
+      "scraped_at": "2026-08-16T15:46:57.478606",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Market Cap",
+            "% Change"
+          ],
+          "rows": [
+            [
+              "Aug 14, 2026",
+              "2.89B",
+              "-"
+            ],
+            [
+              "Dec 31, 2025",
+              "2.89B",
+              "-"
+            ],
+            [
+              "Dec 31, 2024",
+              "2.89B",
+              "0.17%"
+            ],
+            [
+              "Dec 29, 2023",
+              "2.89B",
+              "-"
+            ],
+            [
+              "Dec 30, 2022",
+              "2.89B",
+              "-"
+            ],
+            [
+              "Dec 30, 2021",
+              "2.89B",
+              "-3.50%"
+            ],
+            [
+              "Dec 31, 2020",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 29, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 30, 2016",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Company",
+            "Market Cap"
+          ],
+          "rows": [
+            [
+              "DEAP Capital Management & Trust",
+              "4.52B"
+            ],
+            [
+              "STACO Insurance",
+              "4.48B"
+            ],
+            [
+              "African Alliance Insurance",
+              "4.12B"
+            ],
+            [
+              "Premier Paints",
+              "3.74B"
+            ],
+            [
+              "John Holt",
+              "3.54B"
+            ],
+            [
+              "Nigerian Enamelware",
+              "3.09B"
+            ],
+            [
+              "Austin Laz & Company",
+              "3.04B"
+            ],
+            [
+              "Tripple Gee & Company",
+              "2.85B"
+            ]
+          ]
+        }
+      ]
+    },
+    "revenue": {
+      "url": "https://stockanalysis.com/quote/ngx/EKOCORP/revenue/",
+      "section": "revenue",
+      "scraped_at": "2026-08-16T15:47:00.647006",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year End",
+            "Revenue",
+            "Change",
+            "Growth"
+          ],
+          "rows": [
+            [
+              "Dec 31, 2020",
+              "981.02M",
+              "-270.23M",
+              "-21.60%"
+            ],
+            [
+              "Dec 31, 2019",
+              "1.25B",
+              "-221.47M",
+              "-15.04%"
+            ],
+            [
+              "Dec 31, 2018",
+              "1.47B",
+              "-12.74M",
+              "-0.86%"
+            ],
+            [
+              "Dec 31, 2017",
+              "1.49B",
+              "133.11M",
+              "9.84%"
+            ],
+            [
+              "Dec 31, 2016",
+              "1.35B",
+              "-18.80M",
+              "-1.37%"
+            ],
+            [
+              "Dec 31, 2015",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2014",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2013",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2012",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2011",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Company Name",
+            "Revenue"
+          ],
+          "rows": [
+            [
+              "African Alliance Insurance",
+              "8.25B"
+            ],
+            [
+              "University Press",
+              "3.98B"
+            ],
+            [
+              "John Holt",
+              "3.38B"
+            ],
+            [
+              "Tripple Gee & Company",
+              "2.24B"
+            ],
+            [
+              "Aluminium Extrusion Industries",
+              "1.70B"
+            ],
+            [
+              "Nigerian Enamelware",
+              "1.30B"
+            ],
+            [
+              "STACO Insurance",
+              "232.54M"
+            ],
+            [
+              "Premier Paints",
+              "151.09M"
+            ]
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "url": "https://stockanalysis.com/quote/ngx/EKOCORP/company/",
+      "scraped_at": "2026-08-16T15:47:04.583377",
+      "description": "EkoCorp Plc provides healthcare services in Nigeria.",
+      "company_details": {
+        "Country": "Nigeria",
+        "Founded": "1977",
+        "Industry": "Miscellaneous Health And Allied Services, Not Elsewhere Classified",
+        "Employees": "296",
+        "CEO": "A. Ogunmokun",
+        "Ticker Symbol": "EKOCORP",
+        "Exchange": "Nigerian Stock Exchange",
+        "Fiscal Year": "January - December",
+        "Reporting Currency": "NGN",
+        "SIC Code": "8090",
+        "Name": "Position",
+        "A. Ogunmokun": "Chief Executive Officer",
+        "Olusola Babalola": "Chief Financial Officer"
+      }
+    },
+    "history": {
+      "error": "Failed to load history",
+      "url": "https://stockanalysis.com/quote/ngx/EKOCORP/history/"
+    }
+  },
+  "exchange_name": "Nigerian Stock Exchange",
+  "country": "Nigeria"
+}

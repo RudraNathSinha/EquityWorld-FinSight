@@ -1,0 +1,823 @@
+Symbol,Company_Name,Stock_Exchange,Industry,Sector
+NVDA,NVIDIA Corporation,Toronto Stock Exchange,Semiconductors,Technology
+AAPL,Apple Inc.,Toronto Stock Exchange,Consumer Electronics,Technology
+GOOG,Alphabet Inc.,Toronto Stock Exchange,Internet Content & Information,Communication Services
+MSFT,Microsoft Corporation,Toronto Stock Exchange,Software - Infrastructure,Technology
+AMZN,"Amazon.com, Inc.",Toronto Stock Exchange,Internet Retail,Consumer Discretionary
+AVGO,Broadcom Inc.,Toronto Stock Exchange,Semiconductors,Technology
+SPCX,Space Exploration Technologies Corp.,Toronto Stock Exchange,Aerospace & Defense,Industrials
+META,"Meta Platforms, Inc.",Toronto Stock Exchange,Internet Content & Information,Communication Services
+TSLA,"Tesla, Inc.",Toronto Stock Exchange,Auto Manufacturers,Consumer Discretionary
+BRK,Berkshire Hathaway Inc.,Toronto Stock Exchange,Insurance - Diversified,Financials
+LLY,Eli Lilly and Company,Toronto Stock Exchange,Medical - Pharmaceuticals,Healthcare
+JPM,JPMorgan Chase & Co.,Toronto Stock Exchange,Commercial Banks,
+MU,"Micron Technology, Inc.",Toronto Stock Exchange,Semiconductors,Technology
+WMT,Walmart Inc.,Toronto Stock Exchange,Variety Stores,
+AMD,"Advanced Micro Devices, Inc.",Toronto Stock Exchange,Semiconductors,Technology
+VISA,Visa Inc.,Toronto Stock Exchange,"Functions Related to Depository Banking, Not Elsewhere Classified",
+XOM,ExxonMobil Holdings Corporation,Toronto Stock Exchange,Other,
+ASML,ASML Holding N.V.,Toronto Stock Exchange,"Special Industry Machinery, not elsewhere classified",
+JNJ,Johnson & Johnson,Toronto Stock Exchange,Pharmaceutical Preparations,
+MA,Mastercard Incorporated,Toronto Stock Exchange,Other,
+CSCO,"Cisco Systems, Inc.",Toronto Stock Exchange,Communication Equipment,Technology
+INTC,Intel Corporation,Toronto Stock Exchange,Semiconductors and Related Devices,
+ABBV,AbbVie Inc.,Toronto Stock Exchange,"Biological Products, Except Diagnostic Substances",
+BOFA,Bank of America Corporation,Toronto Stock Exchange,Commercial Banks,
+COST,Costco Wholesale Corporation,Toronto Stock Exchange,Discount Stores,Consumer Staples
+AMAT,"Applied Materials, Inc.",Toronto Stock Exchange,Semiconductor Equipment & Materials,Technology
+CHEV,Chevron Corporation,Toronto Stock Exchange,Oil & Gas Integrated,Energy
+COLA,The Coca-Cola Company,Toronto Stock Exchange,Bottled and Canned Soft Drinks and Carbonated Waters,
+UNH,UnitedHealth Group Incorporated,Toronto Stock Exchange,Hospital and Medical Service Plans,
+CATR,Caterpillar Inc.,Toronto Stock Exchange,Construction Machinery and Equipment,
+ORAC,Oracle Corporation,Toronto Stock Exchange,Prepackaged Software,
+GE,General Electric Company,Toronto Stock Exchange,Aerospace & Defense,Industrials
+LRCX,Lam Research Corporation,Toronto Stock Exchange,"Special Industry Machinery, not elsewhere classified",
+ROG,Roche Holding AG,Toronto Stock Exchange,Pharmaceutical Preparations,
+PG,The Procter & Gamble Company,Toronto Stock Exchange,Gold,Materials
+HD,"The Home Depot, Inc.",Toronto Stock Exchange,Lumber and Other Building Materials Dealers,
+MS,Morgan Stanley,Toronto Stock Exchange,Capital Markets,Financials
+MRK,"Merck & Co., Inc.",Toronto Stock Exchange,Drug Manufacturers - General,Healthcare
+GS,"The Goldman Sachs Group, Inc.",Toronto Stock Exchange,Other,
+NFLX,"Netflix, Inc.",Toronto Stock Exchange,Video Tape Rental,
+ZYNS,Philip Morris International Inc.,Toronto Stock Exchange,Cigarettes,
+NVS,Novartis AG,Toronto Stock Exchange,Pharmaceutical Preparations,
+PLTR,Palantir Technologies Inc.,Toronto Stock Exchange,"Computer Programming, Data Processing, And Other Computer Related Services",
+RY,Royal Bank of Canada,Toronto Stock Exchange,Banks - Diversified,Financials
+RTX,RTX Corporation,Toronto Stock Exchange,Aerospace & Defense,Industrials
+PANW,"Palo Alto Networks, Inc.",Toronto Stock Exchange,"Computer Programming, Data Processing, And Other Computer Related Services",
+LVMH,"LVMH MoÃ«t Hennessy - Louis Vuitton, SociÃ©tÃ© EuropÃ©enne",Toronto Stock Exchange,Luxury Goods,Consumer Discretionary
+GEV,GE Vernova Inc.,Toronto Stock Exchange,Electrical Equipment & Parts,Industrials
+WFCS,Wells Fargo & Company,Toronto Stock Exchange,Banks - Diversified,Financials
+NSTL,NestlÃ© S.A.,Toronto Stock Exchange,Food and Kindred Products,
+TXN,Texas Instruments Incorporated,Toronto Stock Exchange,Semiconductors,Technology
+SMNS,Siemens Aktiengesellschaft,Toronto Stock Exchange,Conglomerates,
+KLAC,KLA Corporation,Toronto Stock Exchange,Optical Instruments and Lenses,
+LORL,L'OrÃ©al S.A.,Toronto Stock Exchange,"Perfumes, Cosmetics, and Other Toilet Preparations",
+ANET,"Arista Networks, Inc.",Toronto Stock Exchange,Computer Communications Equipment,
+AXP,American Express Company,Toronto Stock Exchange,Credit Services,Financials
+CITI,Citigroup Inc.,Toronto Stock Exchange,Banks - Diversified,Financials
+TMO,Thermo Fisher Scientific Inc.,Toronto Stock Exchange,Laboratory Analytical Instruments,
+IBM,International Business Machines Corporation,Toronto Stock Exchange,"Computer Programming, Data Processing, And Other Computer Related Services",
+SAPS,SAP SE,Toronto Stock Exchange,Prepackaged Software,
+NOVO,Novo Nordisk A/S,Toronto Stock Exchange,Drug Manufacturers - General,Healthcare
+AMGN,Amgen Inc.,Toronto Stock Exchange,Drug Manufacturers - General,Healthcare
+APH,Amphenol Corporation,Toronto Stock Exchange,Electronic Connectors,
+TD,The Toronto-Dominion Bank,Toronto Stock Exchange,Banks - Diversified,Financials
+TTES,TotalEnergies SE,Toronto Stock Exchange,Oil & Gas Integrated,Energy
+VZ,Verizon Communications Inc.,Toronto Stock Exchange,Telecom Services,Communication Services
+CRWD,"CrowdStrike Holdings, Inc.",Toronto Stock Exchange,"Computer Programming, Data Processing, And Other Computer Related Services",
+MCDS,McDonald's Corporation,Toronto Stock Exchange,Eating Places,
+PEP,"PepsiCo, Inc.",Toronto Stock Exchange,Beverages - Non-Alcoholic,Consumer Staples
+WDC,Western Digital Corporation,Toronto Stock Exchange,Computer Storage Devices,
+SCHN,Schneider Electric S.E.,Toronto Stock Exchange,Specialty Industrial Machinery,Industrials
+ALZ,Allianz SE,Toronto Stock Exchange,"Fire, Marine, and Casualty Insurance",
+TMUS,"T-Mobile US, Inc.",Toronto Stock Exchange,Radiotelephone Communications,
+HRMS,HermÃ¨s International SociÃ©tÃ© en commandite par actions,Toronto Stock Exchange,Luxury Goods,Consumer Discretionary
+SCHW,The Charles Schwab Corporation,Toronto Stock Exchange,Capital Markets,Financials
+ABT,Abbott Laboratories,Toronto Stock Exchange,Software - Application,Technology
+NEE,"NextEra Energy, Inc.",Toronto Stock Exchange,Other,
+SNDK,Sandisk Corporation,Toronto Stock Exchange,Computer Hardware,Technology
+TJX,"The TJX Companies, Inc.",Toronto Stock Exchange,Apparel Retail,Consumer Discretionary
+UNP,Union Pacific Corporation,Toronto Stock Exchange,Railroads,Industrials
+BA,The Boeing Company,Toronto Stock Exchange,Other,
+BLK,"BlackRock, Inc.",Toronto Stock Exchange,Asset Management,Financials
+DIS,The Walt Disney Company,Toronto Stock Exchange,Diversified Multi-Media,
+MRV,"Marvell Technology, Inc.",Toronto Stock Exchange,Semiconductors,Technology
+GILD,"Gilead Sciences, Inc.",Toronto Stock Exchange,Drug Manufacturers - General,Healthcare
+UBSS,UBS Group AG,Toronto Stock Exchange,Investment Advice,
+DEER,Deere & Company,Toronto Stock Exchange,Farm & Heavy Construction Machinery,Industrials
+QCOM,QUALCOMM Incorporated,Toronto Stock Exchange,Semiconductors and Related Devices,
+SHOP,Shopify Inc.,Toronto Stock Exchange,Software - Application,Technology
+CRM,"Salesforce, Inc.",Toronto Stock Exchange,Software - Application,Technology
+BKNG,Booking Holdings Inc.,Toronto Stock Exchange,Travel Services,Consumer Discretionary
+UBER,"Uber Technologies, Inc.",Toronto Stock Exchange,Local and Suburban Transit and Interurban Highway Passenger Transportation,
+PFE,Pfizer Inc.,Toronto Stock Exchange,Pharmaceutical Preparations,
+LMT,Lockheed Martin Corporation,Toronto Stock Exchange,Guided Missiles And Space Vehicles And Parts,
+CVS,CVS Health Corporation,Toronto Stock Exchange,Healthcare Plans,Healthcare
+APPS,AppLovin Corporation,Toronto Stock Exchange,Prepackaged Software,
+BMO,Bank of Montreal,Toronto Stock Exchange,Banks - Diversified,Financials
+SYK,Stryker Corporation,Toronto Stock Exchange,Surgical and Medical Instruments and Apparatus,
+ISRG,"Intuitive Surgical, Inc.",Toronto Stock Exchange,Electromedical and Electrotherapeutic Apparatus,
+SPGI,S&P Global Inc.,Toronto Stock Exchange,Financial Data & Stock Exchanges,Financials
+SBUX,Starbucks Corporation,Toronto Stock Exchange,Restaurants,Consumer Discretionary
+ENB,Enbridge Inc.,Toronto Stock Exchange,Oil & Gas Midstream,Energy
+NOWS,"ServiceNow, Inc.",Toronto Stock Exchange,Software - Application,Technology
+CM,Canadian Imperial Bank of Commerce,Toronto Stock Exchange,Banks - Diversified,Financials
+BNS,The Bank of Nova Scotia,Toronto Stock Exchange,Banks - Diversified,Financials
+SNY,Sanofi,Toronto Stock Exchange,Drug Manufacturers - General,Healthcare
+BX,Blackstone Inc.,Toronto Stock Exchange,Investment Advice,
+PWRS,"Quanta Services, Inc.",Toronto Stock Exchange,Electrical Work,
+INGS,ING Groep N.V.,Toronto Stock Exchange,Commercial Banks,
+ADBE,Adobe Inc.,Toronto Stock Exchange,"Computer Programming, Data Processing, And Other Computer Related Services",
+CNQ,Canadian Natural Resources Limited,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+BN,Brookfield Corporation,Toronto Stock Exchange,Asset Management,Financials
+CEGS,Constellation Energy Corporation,Toronto Stock Exchange,Electric Services,
+VRT,Vertiv Holdings Co,Toronto Stock Exchange,"Electronic Components, not elsewhere classified",
+KKR,KKR & Co. Inc.,Toronto Stock Exchange,Life Insurance,
+MMMM,3M Company,Toronto Stock Exchange,Conglomerates,Industrials
+WAST,"Waste Management, Inc.",Toronto Stock Exchange,Waste Management,Industrials
+FCXS,Freeport-McMoRan Inc.,Toronto Stock Exchange,Metal Mining,
+ABNB,"Airbnb, Inc.",Toronto Stock Exchange,Travel Services,Consumer Discretionary
+UPS,"United Parcel Service, Inc.",Toronto Stock Exchange,Integrated Freight & Logistics,Industrials
+INTU,Intuit Inc.,Toronto Stock Exchange,Prepackaged Software,
+SU,Suncor Energy Inc.,Toronto Stock Exchange,Oil & Gas Integrated,Energy
+CP,Canadian Pacific Kansas City Limited,Toronto Stock Exchange,Railroads,Industrials
+HOOD,"Robinhood Markets, Inc.",Toronto Stock Exchange,Financial - Capital Markets,Financials
+BAM,Brookfield Asset Management Ltd.,Toronto Stock Exchange,Asset Management,Financials
+NOC,Northrop Grumman Corporation,Toronto Stock Exchange,"Search, Detection, Navigation, Guidance, Aeronautical, and Nautical Systems and Instruments",
+HON,Honeywell International Inc.,Toronto Stock Exchange,Other,
+CNR,Canadian National Railway Company,Toronto Stock Exchange,Railroads,Industrials
+MFC,Manulife Financial Corporation,Toronto Stock Exchange,Insurance - Life,Financials
+AEM,Agnico Eagle Mines Limited,Toronto Stock Exchange,Gold,Materials
+AEM.CV,Agnico Eagle Mines Limited,Toronto Stock Exchange,Gold And Silver Ores,
+TRP,TC Energy Corporation,Toronto Stock Exchange,Oil & Gas Midstream,Energy
+HONA,Honeywell Aerospace Inc.,Toronto Stock Exchange,"Search, Detection, Navigation, Guidance, Aeronautical, and Nautical Systems and Instruments",
+IMO,Imperial Oil Limited,Toronto Stock Exchange,Oil & Gas Integrated,Energy
+,National Bank of Canada,Toronto Stock Exchange,Banks - Diversified,Financials
+NKE,"NIKE, Inc.",Toronto Stock Exchange,Footwear & Accessories,Consumer Discretionary
+ABX,Barrick Mining Corporation,Toronto Stock Exchange,Gold,Materials
+ATD,Alimentation Couche-Tard Inc.,Toronto Stock Exchange,Specialty Retail,Consumer Discretionary
+GWO,Great-West Lifeco Inc.,Toronto Stock Exchange,Insurance - Life,Financials
+GWO.PFA,Great-West Lifeco Inc.,Toronto Stock Exchange,Life Insurance,
+F,Ford Motor Company,Toronto Stock Exchange,Auto Manufacturers,Consumer Discretionary
+OXY,Occidental Petroleum Corporation,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+CVE,Cenovus Energy Inc.,Toronto Stock Exchange,Oil & Gas Integrated,Energy
+L,Loblaw Companies Limited,Toronto Stock Exchange,Grocery Stores,Consumer Staples
+BENZ,Mercedes-Benz Group AG,Toronto Stock Exchange,Motor Vehicles and Passenger Car Bodies,
+WPM,Wheaton Precious Metals Corp.,Toronto Stock Exchange,Gold,Materials
+AZO,"AutoZone, Inc.",Toronto Stock Exchange,Auto Parts,Consumer Discretionary
+PYPL,"PayPal Holdings, Inc.",Toronto Stock Exchange,"Business Services, not elsewhere classified",
+CMGS,"Chipotle Mexican Grill, Inc.",Toronto Stock Exchange,Restaurants,Consumer Discretionary
+SLF,Sun Life Financial Inc.,Toronto Stock Exchange,Insurance - Diversified,Financials
+CSU,Constellation Software Inc.,Toronto Stock Exchange,Software - Application,Technology
+TRI,Thomson Reuters Corporation,Toronto Stock Exchange,Specialty Business Services,Industrials
+POW,Power Corporation of Canada,Toronto Stock Exchange,Insurance - Life,Financials
+WCN,"Waste Connections, Inc.",Toronto Stock Exchange,Waste Management,Industrials
+FNV,Franco-Nevada Corporation,Toronto Stock Exchange,Gold,Materials
+BMW,Bayerische Motoren Werke Aktiengesellschaft,Toronto Stock Exchange,Motor Vehicles and Passenger Car Bodies,
+DHI,"D.R. Horton, Inc.",Toronto Stock Exchange,Operative Builders,
+CRWV,"CoreWeave, Inc.",Toronto Stock Exchange,"Computer Programming, Data Processing, And Other Computer Related Services",
+COIN,"Coinbase Global, Inc.",Toronto Stock Exchange,"Security and Commodity Brokers, Dealers, Exchanges, and Services",
+CLS,Celestica Inc.,Toronto Stock Exchange,Electronic Components,Technology
+CCO,Cameco Corporation,Toronto Stock Exchange,Uranium,Energy
+DOL,Dollarama Inc.,Toronto Stock Exchange,Discount Stores,Consumer Staples
+MSTR,Strategy Inc,Toronto Stock Exchange,Prepackaged Software,
+IFC,Intact Financial Corporation,Toronto Stock Exchange,Insurance - Property & Casualty,Financials
+FFH,Fairfax Financial Holdings Limited,Toronto Stock Exchange,Insurance - Property & Casualty,Financials
+NTR,Nutrien Ltd.,Toronto Stock Exchange,Agricultural Inputs,Materials
+TECK.A,Teck Resources Limited,Toronto Stock Exchange,Copper,Materials
+TECK.B,Teck Resources Limited,Toronto Stock Exchange,Copper,Materials
+FTS,Fortis Inc.,Toronto Stock Exchange,Utilities - Regulated Electric,Utilities
+FISV,"Fiserv, Inc.",Toronto Stock Exchange,"Business Services, not elsewhere classified",
+PPL,Pembina Pipeline Corporation,Toronto Stock Exchange,Oil & Gas Midstream,Energy
+WN,George Weston Limited,Toronto Stock Exchange,Grocery Stores,Consumer Staples
+K,Kinross Gold Corporation,Toronto Stock Exchange,Gold,Materials
+RDDT,"Reddit, Inc.",Toronto Stock Exchange,"Computer Programming, Data Processing, And Other Computer Related Services",
+QSR,Restaurant Brands International Inc.,Toronto Stock Exchange,Restaurants,Consumer Discretionary
+H,Hydro One Limited,Toronto Stock Exchange,Utilities - Regulated Electric,Utilities
+QSP.UN,Restaurant Brands International Limited Partnership,Toronto Stock Exchange,Restaurants,Consumer Discretionary
+BBD.A,Bombardier Inc.,Toronto Stock Exchange,Aerospace & Defense,Industrials
+BBD.B,Bombardier Inc.,Toronto Stock Exchange,Aerospace & Defense,Industrials
+FM,First Quantum Minerals Ltd.,Toronto Stock Exchange,Copper,Materials
+BEP.UN,Brookfield Renewable Partners L.P.,Toronto Stock Exchange,Utilities - Renewable,Utilities
+STZ,"Constellation Brands, Inc.",Toronto Stock Exchange,Beverages - Brewers,Consumer Staples
+LUN,Lundin Mining Corporation,Toronto Stock Exchange,Copper,Materials
+RBA,"RB Global, Inc.",Toronto Stock Exchange,Specialty Business Services,Industrials
+BCE,BCE Inc.,Toronto Stock Exchange,Telecom Services,Communication Services
+BIP.UN,Brookfield Infrastructure Partners L.P.,Toronto Stock Exchange,Utilities - Diversified,Utilities
+RCI.A,Rogers Communications Inc.,Toronto Stock Exchange,Telecom Services,Communication Services
+RCI.B,Rogers Communications Inc.,Toronto Stock Exchange,Telecom Services,Communication Services
+SMCI,"Super Micro Computer, Inc.",Toronto Stock Exchange,Computer And Office Equipment,
+MG,Magna International Inc.,Toronto Stock Exchange,Auto Parts,Consumer Discretionary
+PAAS,Pan American Silver Corp.,Toronto Stock Exchange,Gold,Materials
+OVV,Ovintiv Inc.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+TOU,Tourmaline Oil Corp.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+WSP,WSP Global Inc.,Toronto Stock Exchange,Engineering & Construction,Industrials
+EMA,Emera Incorporated,Toronto Stock Exchange,Utilities - Regulated Electric,Utilities
+CDE,"Coeur Mining, Inc.",Toronto Stock Exchange,Gold,Materials
+T,TELUS Corporation,Toronto Stock Exchange,Telecom Services,Communication Services
+GIB.A,CGI Inc.,Toronto Stock Exchange,Information Technology Services,Technology
+GFL,GFL Environmental Inc.,Toronto Stock Exchange,Waste Management,Industrials
+BNT,Brookfield Wealth Solutions Ltd.,Toronto Stock Exchange,Insurance - Diversified,Financials
+IGM,IGM Financial Inc.,Toronto Stock Exchange,Asset Management,Financials
+WCP,Whitecap Resources Inc.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+MRU,Metro Inc.,Toronto Stock Exchange,Grocery Stores,Consumer Staples
+ARX,ARC Resources Ltd.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+LUG,Lundin Gold Inc.,Toronto Stock Exchange,Gold,Materials
+LULU,lululemon athletica inc.,Toronto Stock Exchange,Apparel and Other Finished Products Made From Fabrics and Similar Materials,
+IAG,iA Financial Corporation Inc.,Toronto Stock Exchange,Insurance - Diversified,Financials
+KEY,Keyera Corp.,Toronto Stock Exchange,Oil & Gas Midstream,Energy
+ALA,AltaGas Ltd.,Toronto Stock Exchange,Oil & Gas Midstream,Energy
+TIH,Toromont Industries Ltd.,Toronto Stock Exchange,Industrial Distribution,Industrials
+HUT,Hut 8 Corp.,Toronto Stock Exchange,Capital Markets,Financials
+AGI,Alamos Gold Inc.,Toronto Stock Exchange,Gold,Materials
+EDV,Endeavour Mining plc,Toronto Stock Exchange,Gold,Materials
+BEPC,Brookfield Renewable Corporation,Toronto Stock Exchange,Utilities - Renewable,Utilities
+ATZ,Aritzia Inc.,Toronto Stock Exchange,Apparel Retail,Consumer Discretionary
+CCL.A,CCL Industries Inc.,Toronto Stock Exchange,Packaging & Containers,Consumer Discretionary
+CCL.B,CCL Industries Inc.,Toronto Stock Exchange,Packaging & Containers,Consumer Discretionary
+SAP,Saputo Inc.,Toronto Stock Exchange,Packaged Foods,Consumer Staples
+TFII,TFI International Inc.,Toronto Stock Exchange,Trucking,Industrials
+CU,Canadian Utilities Limited,Toronto Stock Exchange,Utilities - Diversified,Utilities
+QBR.A,Quebecor Inc.,Toronto Stock Exchange,Telecom Services,Communication Services
+QBR.B,Quebecor Inc.,Toronto Stock Exchange,Telecom Services,Communication Services
+GIL,Gildan Activewear Inc.,Toronto Stock Exchange,Apparel Manufacturing,Consumer Discretionary
+IVN,Ivanhoe Mines Ltd.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+HBM,Hudbay Minerals Inc.,Toronto Stock Exchange,Copper,Materials
+X,TMX Group Limited,Toronto Stock Exchange,Financial Data & Stock Exchanges,Financials
+ATRL,AtkinsRÃ©alis Group Inc.,Toronto Stock Exchange,Engineering & Construction,Industrials
+EFN,Element Fleet Management Corp.,Toronto Stock Exchange,Rental & Leasing Services,Industrials
+CGG,China Gold International Resources Corp. Ltd.,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+FTT,Finning International Inc.,Toronto Stock Exchange,Industrial Distribution,Industrials
+CAE,CAE Inc.,Toronto Stock Exchange,Aerospace & Defense,Industrials
+EMP.A,Empire Company Limited,Toronto Stock Exchange,Grocery Stores,Consumer Staples
+IMG,IAMGOLD Corporation,Toronto Stock Exchange,Gold,Materials
+STN,Stantec Inc.,Toronto Stock Exchange,Engineering & Construction,Industrials
+ELD,Eldorado Gold Corporation,Toronto Stock Exchange,Gold,Materials
+SOBO,South Bow Corporation,Toronto Stock Exchange,Oil & Gas Midstream,Energy
+DPM,DPM Metals Inc.,Toronto Stock Exchange,Gold,Materials
+CTC,"Canadian Tire Corporation, Limited",Toronto Stock Exchange,Specialty Retail,Consumer Discretionary
+CTC.A,"Canadian Tire Corporation, Limited",Toronto Stock Exchange,Specialty Retail,Consumer Discretionary
+AG,First Majestic Silver Corp.,Toronto Stock Exchange,Silver,Materials
+CPX,Capital Power Corporation,Toronto Stock Exchange,Utilities - Independent Power Producers,Utilities
+CS,Capstone Copper Corp.,Toronto Stock Exchange,Copper,Materials
+GMIN,G Mining Ventures Corp.,Toronto Stock Exchange,Gold,Materials
+EQX,Equinox Gold Corp.,Toronto Stock Exchange,Gold,Materials
+DFY,Definity Financial Corporation,Toronto Stock Exchange,Insurance - Property & Casualty,Financials
+SCR,Strathcona Resources Ltd.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+DSG,The Descartes Systems Group Inc.,Toronto Stock Exchange,Software - Application,Technology
+ACO.X,ATCO Ltd.,Toronto Stock Exchange,Utilities - Diversified,Utilities
+FSV,FirstService Corporation,Toronto Stock Exchange,Real Estate Services,Real Estate
+OTEX,Open Text Corporation,Toronto Stock Exchange,Software - Application,Technology
+NXE,NexGen Energy Ltd.,Toronto Stock Exchange,Uranium,Energy
+BBUC,Brookfield Business Corporation,Toronto Stock Exchange,Conglomerates,Industrials
+BLCO,Bausch + Lomb Corporation,Toronto Stock Exchange,Medical Instruments & Supplies,Healthcare
+APTX,Apotex Health Corp.,Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+TFPM,Triple Flag Precious Metals Corp.,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+ONEX,Onex Corporation,Toronto Stock Exchange,Asset Management,Financials
+PSK,PrairieSky Royalty Ltd.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+OR,OR Royalties Inc.,Toronto Stock Exchange,Gold,Materials
+OGC,OceanaGold Corporation,Toronto Stock Exchange,Gold,Materials
+SSRM,SSR Mining Inc.,Toronto Stock Exchange,Gold,Materials
+CSH.UN,Chartwell Retirement Residences,Toronto Stock Exchange,REIT - Healthcare Facilities,Real Estate
+BIPC,Brookfield Infrastructure Corporation,Toronto Stock Exchange,Utilities - Regulated Gas,Utilities
+DSV,Discovery Mining Ltd.,Toronto Stock Exchange,Silver,Materials
+WFG,West Fraser Timber Co. Ltd.,Toronto Stock Exchange,Lumber & Wood Production,Materials
+AC,Air Canada,Toronto Stock Exchange,Airlines,Industrials
+EIF,Exchange Income Corporation,Toronto Stock Exchange,Airlines,Industrials
+CIGI,Colliers International Group Inc.,Toronto Stock Exchange,Real Estate Services,Real Estate
+BTO,B2Gold Corp.,Toronto Stock Exchange,Gold,Materials
+BB,BlackBerry Limited,Toronto Stock Exchange,Software - Infrastructure,Technology
+MDA,MDA Space Ltd.,Toronto Stock Exchange,Aerospace & Defense,Industrials
+REI.UN,RioCan Real Estate Investment Trust,Toronto Stock Exchange,REIT - Retail,Real Estate
+MAU,Montage Gold Corp.,Toronto Stock Exchange,Gold,Materials
+DOO,BRP Inc.,Toronto Stock Exchange,Recreational Vehicles,Consumer Discretionary
+TVE,Tamarack Valley Energy Ltd.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+PRU,Perseus Mining Limited,Toronto Stock Exchange,Gold,Materials
+AQN,Algonquin Power & Utilities Corp.,Toronto Stock Exchange,Utilities - Diversified,Utilities
+GRGD,Groupe Dynamite Inc.,Toronto Stock Exchange,Apparel Retail,Consumer Discretionary
+LNR,Linamar Corporation,Toronto Stock Exchange,Auto Parts,Consumer Discretionary
+EQB,EQB Inc.,Toronto Stock Exchange,Banks - Regional,Financials
+MX,Methanex Corporation,Toronto Stock Exchange,Chemicals,Materials
+GRT.UN,Granite Real Estate Investment Trust,Toronto Stock Exchange,REIT - Industrial,Real Estate
+ELF,E-L Financial Corporation Limited,Toronto Stock Exchange,Insurance - Life,Financials
+NPI,Northland Power Inc.,Toronto Stock Exchange,Utilities - Renewable,Utilities
+TA,TransAlta Corporation,Toronto Stock Exchange,Utilities - Independent Power Producers,Utilities
+GEI,Gibson Energy Inc.,Toronto Stock Exchange,Oil & Gas Midstream,Energy
+KNT,K92 Mining Inc.,Toronto Stock Exchange,Gold,Materials
+NGEX,NGEx Minerals Ltd.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+CAR.UN,Canadian Apartment Properties Real Estate Investment Trust,Toronto Stock Exchange,REIT - Residential,Real Estate
+PEY,Peyto Exploration & Development Corp.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+SES,SECURE Waste Infrastructure Corp.,Toronto Stock Exchange,Waste Management,Industrials
+CHP.UN,Choice Properties Real Estate Investment Trust,Toronto Stock Exchange,REIT - Retail,Real Estate
+ATH,Athabasca Oil Corporation,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+TXG,Torex Gold Resources Inc.,Toronto Stock Exchange,Gold,Materials
+TPZ,Topaz Energy Corp.,Toronto Stock Exchange,Oil & Gas Midstream,Energy
+FCR.UN,First Capital Real Estate Investment Trust,Toronto Stock Exchange,REIT - Retail,Real Estate
+PBH,Premium Brands Holdings Corporation,Toronto Stock Exchange,Packaged Foods,Consumer Staples
+CG,Centerra Gold Inc.,Toronto Stock Exchange,Gold,Materials
+OLA,Orla Mining Ltd.,Toronto Stock Exchange,Gold,Materials
+SKE,Skeena Resources Limited,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+KXS,Kinaxis Inc.,Toronto Stock Exchange,Software - Application,Technology
+XNDU,Xanadu Quantum Technologies Limited,Toronto Stock Exchange,Software - Infrastructure,Technology
+AII,Almonty Industries Inc.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+BTE,Baytex Energy Corp.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+CRT.UN,CT Real Estate Investment Trust,Toronto Stock Exchange,REIT - Retail,Real Estate
+WGX,Westgold Resources Limited,Toronto Stock Exchange,Gold,Materials
+POU,Paramount Resources Ltd.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+SRU.UN,SmartCentres Real Estate Investment Trust,Toronto Stock Exchange,REIT - Retail,Real Estate
+SJ,Stella-Jones Inc.,Toronto Stock Exchange,Lumber & Wood Production,Materials
+PDN,Paladin Energy Ltd,Toronto Stock Exchange,Uranium,Energy
+BYD,Boyd Group Services Inc.,Toronto Stock Exchange,Auto & Truck Dealerships,Consumer Discretionary
+EFR,Energy Fuels Inc.,Toronto Stock Exchange,Uranium,Energy
+AYA,Aya Gold & Silver Inc.,Toronto Stock Exchange,Silver,Materials
+ERO,Ero Copper Corp.,Toronto Stock Exchange,Copper,Materials
+SEA,Seabridge Gold Inc.,Toronto Stock Exchange,Gold,Materials
+ARIS,Aris Mining Corporation,Toronto Stock Exchange,Gold,Materials
+EFX,Enerflex Ltd.,Toronto Stock Exchange,Oil & Gas Equipment & Services,Energy
+BLX,Boralex Inc.,Toronto Stock Exchange,Utilities - Renewable,Utilities
+ATS,ATS Corporation,Toronto Stock Exchange,Specialty Industrial Machinery,Industrials
+WDO,Wesdome Gold Mines Ltd.,Toronto Stock Exchange,Gold,Materials
+SII,Sprott Inc.,Toronto Stock Exchange,Asset Management,Financials
+BDT,Bird Construction Inc.,Toronto Stock Exchange,Engineering & Construction,Industrials
+RUS,Russel Metals Inc.,Toronto Stock Exchange,Industrial Distribution,Industrials
+BHC,Bausch Health Companies Inc.,Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+NG,NovaGold Resources Inc.,Toronto Stock Exchange,Gold,Materials
+FVI,Fortuna Mining Corp.,Toronto Stock Exchange,Gold,Materials
+DML,Denison Mines Corp.,Toronto Stock Exchange,Uranium,Energy
+IPCO,International Petroleum Corporation,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+MFI,Maple Leaf Foods Inc.,Toronto Stock Exchange,Packaged Foods,Consumer Staples
+FIH.U,Fairfax India Holdings Corporation,Toronto Stock Exchange,Asset Management,Financials
+TKO,Trekor Metals Limited,Toronto Stock Exchange,Copper,Materials
+CEU,CES Energy Solutions Corp.,Toronto Stock Exchange,Oil & Gas Equipment & Services,Energy
+ALS,Altius Minerals Corporation,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+EXE,Extendicare Inc.,Toronto Stock Exchange,Medical Care Facilities,Healthcare
+KEEL,Keel Infrastructure Corp.,Toronto Stock Exchange,Information Technology Services,Technology
+CRR.UN,Crombie Real Estate Investment Trust,Toronto Stock Exchange,REIT - Diversified,Real Estate
+PDI,Predictive Discovery Limited,Toronto Stock Exchange,Gold,Materials
+PPTA,Perpetua Resources Corp.,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+AAUC,Allied Gold Corporation,Toronto Stock Exchange,Gold,Materials
+HWX,Headwater Exploration Inc.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+EDR,Endeavour Silver Corp.,Toronto Stock Exchange,Silver,Materials
+ARE,Aecon Group Inc.,Toronto Stock Exchange,Engineering & Construction,Industrials
+BEI.UN,Boardwalk Real Estate Investment Trust,Toronto Stock Exchange,REIT - Residential,Real Estate
+NFI,NFI Group Inc.,Toronto Stock Exchange,Auto Manufacturers,Consumer Discretionary
+BDGI,Badger Infrastructure Solutions Ltd.,Toronto Stock Exchange,Engineering & Construction,Industrials
+HPS.A,Hammond Power Solutions Inc.,Toronto Stock Exchange,Electrical Equipment & Parts,Industrials
+VNP,5N Plus Inc.,Toronto Stock Exchange,Specialty Chemicals,Materials
+HR.UN,H&R Real Estate Investment Trust,Toronto Stock Exchange,REIT - Diversified,Real Estate
+SVM,Silvercorp Metals Inc.,Toronto Stock Exchange,Silver,Materials
+FRU,Freehold Royalties Ltd.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+PMZ.UN,Primaris Real Estate Investment Trust,Toronto Stock Exchange,REIT - Retail,Real Estate
+MTL,Mullen Group Ltd.,Toronto Stock Exchange,Trucking,Industrials
+WPK,Winpak Ltd.,Toronto Stock Exchange,Packaging & Containers,Consumer Discretionary
+VET,Vermilion Energy Inc.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+GTWO,G2 Goldfields Inc.,Toronto Stock Exchange,Gold,Materials
+CCA,Cogeco Communications Inc.,Toronto Stock Exchange,Telecom Services,Communication Services
+WTE,Westshore Terminals Investment Corporation,Toronto Stock Exchange,Marine Shipping,Industrials
+SIA,Sienna Senior Living Inc.,Toronto Stock Exchange,Medical Care Facilities,Healthcare
+TVK,TerraVest Industries Inc.,Toronto Stock Exchange,Oil & Gas Equipment & Services,Energy
+SDE,Spartan Delta Corp.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+SXGC,Southern Cross Gold Consolidated Ltd.,Toronto Stock Exchange,Gold,Materials
+NWC,The North West Company Inc.,Toronto Stock Exchange,Grocery Stores,Consumer Staples
+SGD,Snowline Gold Corp.,Toronto Stock Exchange,Gold,Materials
+PXT,Parex Resources Inc.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+LUNR,LunR Royalties Corp.,Toronto Stock Exchange,Asset Management,Financials
+KMP.UN,Killam Apartment REIT,Toronto Stock Exchange,REIT - Residential,Real Estate
+ABRA,AbraSilver Resource Corp.,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+MSA,Mineros S.A.,Toronto Stock Exchange,Gold,Materials
+SIS,Savaria Corporation,Toronto Stock Exchange,Specialty Industrial Machinery,Industrials
+TOY,Spin Master Corp.,Toronto Stock Exchange,Leisure,Consumer Discretionary
+IE,Ivanhoe Electric Inc.,Toronto Stock Exchange,Copper,Materials
+KEL,Kelt Exploration Ltd.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+CJ,Cardinal Energy Ltd.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+CADY,Cadillac Mines Corporation,Toronto Stock Exchange,Gold And Silver Ores,
+MAL,Magellan Aerospace Corporation,Toronto Stock Exchange,Aerospace & Defense,Industrials
+TSU,Trisura Group Ltd.,Toronto Stock Exchange,Insurance - Specialty,Financials
+RCH,Richelieu Hardware Ltd.,Toronto Stock Exchange,Tools & Accessories,Industrials
+AP.UN,Allied Properties Real Estate Investment Trust,Toronto Stock Exchange,REIT - Office,Real Estate
+CIA,Champion Iron Limited,Toronto Stock Exchange,Steel,Materials
+TNZ,Tenaz Energy Corp.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+AAV,Advantage Energy Ltd.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+LSPD,Lightspeed Commerce Inc.,Toronto Stock Exchange,Software - Application,Technology
+CHE.UN,Chemtrade Logistics Income Fund,Toronto Stock Exchange,Chemicals,Materials
+URC,Uranium Royalty Corp.,Toronto Stock Exchange,Uranium,Energy
+LB,Laurentian Bank of Canada,Toronto Stock Exchange,Banks - Regional,Financials
+USA,Americas Gold and Silver Corporation,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+ALK,Alkane Resources Ltd,Toronto Stock Exchange,Gold,Materials
+CFP,Canfor Corporation,Toronto Stock Exchange,Lumber & Wood Production,Materials
+SLS,Solaris Resources Inc.,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+SVI,StorageVault Canada Inc.,Toronto Stock Exchange,Real Estate Services,Real Estate
+BIR,Birchcliff Energy Ltd.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+JWEL,Jamieson Wellness Inc.,Toronto Stock Exchange,Packaged Foods,Consumer Staples
+SPB,Superior Plus Corp.,Toronto Stock Exchange,Utilities - Regulated Gas,Utilities
+LIF,Labrador Iron Ore Royalty Corporation,Toronto Stock Exchange,Steel,Materials
+LNF,Leon's Furniture Limited,Toronto Stock Exchange,Specialty Retail,Consumer Discretionary
+AIF,Altus Group Limited,Toronto Stock Exchange,Real Estate Services,Real Estate
+MEQ,Mainstreet Equity Corp.,Toronto Stock Exchange,Real Estate Services,Real Estate
+FDY,Faraday Copper Corp.,Toronto Stock Exchange,Copper,Materials
+CNL,Collective Mining Ltd.,Toronto Stock Exchange,Gold,Materials
+IAU,i-80 Gold Corp.,Toronto Stock Exchange,Gold,Materials
+VZLA,Vizsla Silver Corp.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+NEO,Neo Performance Materials Inc.,Toronto Stock Exchange,Specialty Chemicals,Materials
+HMMC,Hemlo Mining Corp.,Toronto Stock Exchange,Gold,Materials
+LAS.A,Lassonde Industries Inc.,Toronto Stock Exchange,Beverages - Non-Alcoholic,Consumer Staples
+CRON,Cronos Group Inc.,Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+LAC,Lithium Americas Corp.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+MUX,McEwen Inc.,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+AGF.B,AGF Management Limited,Toronto Stock Exchange,Asset Management,Financials
+CF,Canaccord Genuity Group Inc.,Toronto Stock Exchange,Capital Markets,Financials
+ORE,Orezone Gold Corporation,Toronto Stock Exchange,Gold,Materials
+RIO,Rio2 Limited,Toronto Stock Exchange,Gold,Materials
+ELE,Elemental Royalty Corporation,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+RGSI,Rockpoint Gas Storage Inc.,Toronto Stock Exchange,Utilities - Regulated Gas,Utilities
+VITL.UN,Vital Infrastructure Property Trust,Toronto Stock Exchange,REIT - Healthcare Facilities,Real Estate
+PD,Precision Drilling Corporation,Toronto Stock Exchange,Oil & Gas Drilling,Energy
+LAR,Lithium Argentina AG,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+CAS,Cascades Inc.,Toronto Stock Exchange,Packaging & Containers,Consumer Discretionary
+MER,Meren Energy Inc.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+VMET,Versamet Royalties Corporation,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+PET,Pet Valu Holdings Ltd.,Toronto Stock Exchange,Specialty Retail,Consumer Discretionary
+VLE,Valeura Energy Inc.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+FFM,FireFly Metals Ltd,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+III,Imperial Metals Corporation,Toronto Stock Exchange,Copper,Materials
+CJT,Cargojet Inc.,Toronto Stock Exchange,Integrated Freight & Logistics,Industrials
+ASM,Avino Silver & Gold Mines Ltd.,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+GGD,GoGold Resources Inc.,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+TCW,Trican Well Service Ltd.,Toronto Stock Exchange,Oil & Gas Equipment & Services,Energy
+GOOS,Canada Goose Holdings Inc.,Toronto Stock Exchange,Apparel Manufacturing,Consumer Discretionary
+HSLV,Highlander Silver Corp.,Toronto Stock Exchange,Silver,Materials
+ET,Evertz Technologies Limited,Toronto Stock Exchange,Communication Equipment,Technology
+BDI,Black Diamond Group Limited,Toronto Stock Exchange,Rental & Leasing Services,Industrials
+NUAG,New Pacific Metals Corp.,Toronto Stock Exchange,Silver,Materials
+MRC,Morguard Corporation,Toronto Stock Exchange,Real Estate - Diversified,Real Estate
+SFC,Sagicor Financial Company Ltd.,Toronto Stock Exchange,Insurance - Life,Financials
+OM,Osisko Metals Incorporated,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+RFA,RFA Financial Inc.,Toronto Stock Exchange,REIT - Diversified,Real Estate
+AGTF,AGT Food and Ingredients Inc.,Toronto Stock Exchange,Agricultural Farm Products,Consumer Staples
+MDI,Major Drilling Group International Inc.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+BLDP,Ballard Power Systems Inc.,Toronto Stock Exchange,Electrical Equipment & Parts,Industrials
+AD.UN,Alaris Equity Partners Income Trust,Toronto Stock Exchange,Asset Management,Financials
+GFR,Greenfire Resources Ltd.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+NDM,Northern Dynasty Minerals Ltd.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+RAY,Stingray Group Inc.,Toronto Stock Exchange,Broadcasting,Communication Services
+ARG,Amerigo Resources Ltd.,Toronto Stock Exchange,Copper,Materials
+HIVE,HIVE Digital Technologies Ltd.,Toronto Stock Exchange,Capital Markets,Financials
+MATR,Mattr Corp.,Toronto Stock Exchange,Oil & Gas Equipment & Services,Energy
+CVG,Clairvest Group Inc.,Toronto Stock Exchange,Asset Management,Financials
+SGY,Surge Energy Inc.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+SGR.U,Slate Grocery REIT,Toronto Stock Exchange,REIT - Retail,Real Estate
+SGR.UN,Slate Grocery REIT,Toronto Stock Exchange,REIT - Retail,Real Estate
+WELL,WELL Health Technologies Corp.,Toronto Stock Exchange,Medical Care Facilities,Healthcare
+BK,Canadian Banc Corp.,Toronto Stock Exchange,Asset Management,Financials
+OBE,Obsidian Energy Ltd.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+DBM,Doman Building Materials Group Ltd.,Toronto Stock Exchange,Industrial Distribution,Industrials
+DXT,Dexterra Group Inc.,Toronto Stock Exchange,Specialty Business Services,Industrials
+PRL,Propel Holdings Inc.,Toronto Stock Exchange,Credit Services,Financials
+GUD,Knight Therapeutics Inc.,Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+MKP,MCAN Mortgage Corporation,Toronto Stock Exchange,Mortgage Finance,Financials
+PSI,Pason Systems Inc.,Toronto Stock Exchange,Oil & Gas Equipment & Services,Energy
+MARI,Marimaca Copper Corp.,Toronto Stock Exchange,Copper,Materials
+LMCU,Lumina Metals Corp.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+ABXX,Abaxx Technologies Inc.,Toronto Stock Exchange,Software - Application,Technology
+DHT.UN,DRI Healthcare Trust,Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+SOIL,Saturn Oil & Gas Inc.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+SEC,Senvest Capital Inc.,Toronto Stock Exchange,Asset Management,Financials
+ENGH,Enghouse Systems Limited,Toronto Stock Exchange,Software - Application,Technology
+ALC,Algoma Central Corporation,Toronto Stock Exchange,Marine Shipping,Industrials
+CGY,Calian Group Ltd.,Toronto Stock Exchange,Specialty Business Services,Industrials
+TLG,Troilus Mining Corp.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+ARA,Aclara Resources Inc.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+RSI,Rogers Sugar Inc.,Toronto Stock Exchange,Confectioners,Consumer Staples
+AW,A & W Food Services of Canada Inc.,Toronto Stock Exchange,Restaurants,Consumer Discretionary
+ATX,ATEX Resources Inc.,Toronto Stock Exchange,Gold,Materials
+VBNK,VersaBank,Toronto Stock Exchange,Banks - Regional,Financials
+TOT,Total Energy Services Inc.,Toronto Stock Exchange,Oil & Gas Equipment & Services,Energy
+TLRY,"Tilray Brands, Inc.",Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+CUP.U,"Caribbean Utilities Company, Ltd.",Toronto Stock Exchange,Utilities - Regulated Electric,Utilities
+DIV,Diversified Royalty Corp.,Toronto Stock Exchange,Specialty Business Services,Industrials
+ISO,IsoEnergy Ltd.,Toronto Stock Exchange,Uranium,Energy
+ADEN,ADENTRA Inc.,Toronto Stock Exchange,Industrial Distribution,Industrials
+APM,Andean Precious Metals Corp.,Toronto Stock Exchange,Silver,Materials
+DRM,Dream Unlimited Corp.,Toronto Stock Exchange,Real Estate - Development,Real Estate
+FF,First Mining Gold Corp.,Toronto Stock Exchange,Gold,Materials
+CGX,Cineplex Inc.,Toronto Stock Exchange,Entertainment,Communication Services
+TLO,Talon Metals Corp.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+IFP,Interfor Corporation,Toronto Stock Exchange,Lumber & Wood Production,Materials
+TSAT,Telesat Corporation,Toronto Stock Exchange,Communication Equipment,Technology
+MTY,MTY Food Group Inc.,Toronto Stock Exchange,Restaurants,Consumer Discretionary
+GSY,goeasy Ltd.,Toronto Stock Exchange,Credit Services,Financials
+PMET,PMET Resources Inc.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+TMQ,Trilogy Metals Inc.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+QRC,Queen's Road Capital Investment Ltd.,Toronto Stock Exchange,Asset Management,Financials
+MNO,Meridian Mining Plc,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+LGD,Liberty Gold Corp.,Toronto Stock Exchange,Gold,Materials
+DCBO,Docebo Inc.,Toronto Stock Exchange,Software - Application,Technology
+MRE,Martinrea International Inc.,Toronto Stock Exchange,Auto Parts,Consumer Discretionary
+WJX,Wajax Corporation,Toronto Stock Exchange,Industrial Distribution,Industrials
+CTGO,Contango Silver & Gold Inc.,Toronto Stock Exchange,Gold,Materials
+URE,Ur-Energy Inc.,Toronto Stock Exchange,Uranium,Energy
+ACT,Aduro Clean Technologies Inc.,Toronto Stock Exchange,Pollution & Treatment Controls,Industrials
+DLCG,Dominion Lending Centres Inc.,Toronto Stock Exchange,Mortgage Finance,Financials
+APR.UN,Automotive Properties Real Estate Investment Trust,Toronto Stock Exchange,REIT - Specialty,Real Estate
+MI.UN,Minto Apartment Real Estate Investment Trust,Toronto Stock Exchange,REIT - Residential,Real Estate
+ECOR,Ecora Royalties PLC,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+ITH,International Tower Hill Mines Ltd.,Toronto Stock Exchange,Gold,Materials
+TWC,TWC Enterprises Limited,Toronto Stock Exchange,Leisure,Consumer Discretionary
+ESI,Ensign Energy Services Inc.,Toronto Stock Exchange,Oil & Gas Drilling,Energy
+WRN,Western Copper and Gold Corporation,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+CFW,Calfrac Well Services Ltd.,Toronto Stock Exchange,Oil & Gas Equipment & Services,Energy
+GAU,Galiano Gold Inc.,Toronto Stock Exchange,Gold,Materials
+KSI,"kneat.com, inc.",Toronto Stock Exchange,Health Information Services,Healthcare
+FEC,Frontera Energy Corporation,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+KBL,K-Bro Linen Inc.,Toronto Stock Exchange,Specialty Business Services,Industrials
+LCFS,Tidewater Renewables Ltd.,Toronto Stock Exchange,Specialty Chemicals,Materials
+CHR,Chorus Aviation Inc.,Toronto Stock Exchange,Airports & Air Services,Industrials
+WFC,Wall Financial Corporation,Toronto Stock Exchange,Lodging,Consumer Discretionary
+TPX.A,Molson Coors Canada Inc.,Toronto Stock Exchange,Beverages - Brewers,Consumer Staples
+TPX.B,Molson Coors Canada Inc.,Toronto Stock Exchange,Beverages - Brewers,Consumer Staples
+NOU,Nouveau Monde Graphite Inc.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+NXR.UN,Nexus Industrial REIT,Toronto Stock Exchange,REIT - Industrial,Real Estate
+EPRX,Eupraxia Pharmaceuticals Inc.,Toronto Stock Exchange,Biotechnology,Healthcare
+MHC.U,Flagship Communities Real Estate Investment Trust,Toronto Stock Exchange,REIT - Residential,Real Estate
+MHC.UN,Flagship Communities Real Estate Investment Trust,Toronto Stock Exchange,REIT - Residential,Real Estate
+FTG,Firan Technology Group Corporation,Toronto Stock Exchange,Aerospace & Defense,Industrials
+PLZ.UN,Plaza Retail REIT,Toronto Stock Exchange,REIT - Retail,Real Estate
+ELVA,Electrovaya Inc.,Toronto Stock Exchange,Electrical Equipment & Parts,Industrials
+HOM.U,BSR Real Estate Investment Trust,Toronto Stock Exchange,REIT - Residential,Real Estate
+HOM.UN,BSR Real Estate Investment Trust,Toronto Stock Exchange,REIT - Residential,Real Estate
+ASTL,Algoma Steel Group Inc.,Toronto Stock Exchange,Steel,Materials
+PRV.UN,Pro Real Estate Investment Trust,Toronto Stock Exchange,REIT - Industrial,Real Estate
+MRG.UN,Morguard North American Residential Real Estate Investment Trust,Toronto Stock Exchange,REIT - Residential,Real Estate
+CPKR,Canada Packers Inc.,Toronto Stock Exchange,Farm Products,Consumer Staples
+MRD,Melcor Developments Ltd.,Toronto Stock Exchange,Real Estate - Development,Real Estate
+FVL,Freegold Limited,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+CVVY,Cavvy Energy Ltd.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+NICU,Magna Mining Inc.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+CGO,Cogeco Inc.,Toronto Stock Exchange,Telecom Services,Communication Services
+AI,Atrium Mortgage Investment Corporation,Toronto Stock Exchange,Mortgage Finance,Financials
+BSX,Belo Sun Mining Corp,Toronto Stock Exchange,Gold,Materials
+WEED,Canopy Growth Corporation,Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+ACQ,AutoCanada Inc.,Toronto Stock Exchange,Auto & Truck Dealerships,Consumer Discretionary
+FSZ,Fiera Capital Corporation,Toronto Stock Exchange,Asset Management,Financials
+NOA,North American Construction Group Ltd.,Toronto Stock Exchange,Oil & Gas Equipment & Services,Energy
+DTOL,D2L Inc.,Toronto Stock Exchange,Software - Application,Technology
+ETG,EntrÃ©e Resources Ltd.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+GO.U,GO Residential Real Estate Investment Trust,Toronto Stock Exchange,REIT - Residential,Real Estate
+TF,Timbercreek Financial Corp.,Toronto Stock Exchange,Mortgage Finance,Financials
+MAI,Mining Americas Inc.,Toronto Stock Exchange,Gold,Materials
+PHX,PHX Energy Services Corp.,Toronto Stock Exchange,Oil & Gas Drilling,Energy
+TCS,Tecsys Inc.,Toronto Stock Exchange,Software - Application,Technology
+BPF.UN,Boston Pizza Royalties Income Fund,Toronto Stock Exchange,Restaurants,Consumer Discretionary
+DGX,Digi Power X Inc.,Toronto Stock Exchange,"Computer Programming, Data Processing, And Other Computer Related Services",
+TCL.A,Transcontinental Inc.,Toronto Stock Exchange,Packaging & Containers,Consumer Discretionary
+TCL.B,Transcontinental Inc.,Toronto Stock Exchange,Packaging & Containers,Consumer Discretionary
+PBL,Pollard Banknote Limited,Toronto Stock Exchange,Gambling,Consumer Discretionary
+FRX,Fennec Pharmaceuticals Inc.,Toronto Stock Exchange,Biotechnology,Healthcare
+CSW.A,Corby Spirit and Wine Limited,Toronto Stock Exchange,Beverages - Wineries & Distilleries,Consumer Staples
+CSW.B,Corby Spirit and Wine Limited,Toronto Stock Exchange,Beverages - Wineries & Distilleries,Consumer Staples
+JAG,Jaguar Mining Inc.,Toronto Stock Exchange,Gold,Materials
+MRT.UN,Morguard Real Estate Investment Trust,Toronto Stock Exchange,REIT - Diversified,Real Estate
+TAL,PetroTal Corp.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+DRX,ADF Group Inc.,Toronto Stock Exchange,Metal Fabrication,Industrials
+KITS,Kits Eyecare Ltd.,Toronto Stock Exchange,Specialty Retail,Consumer Discretionary
+RBY,Rubellite Energy Corp.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+VHI,Vitalhub Corp.,Toronto Stock Exchange,Health Information Services,Healthcare
+TWM,Tidewater Midstream and Infrastructure Ltd.,Toronto Stock Exchange,Oil & Gas Midstream,Energy
+SLVR,Silver Tiger Metals Inc.,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+FC,Firm Capital Mortgage Investment Corporation,Toronto Stock Exchange,Mortgage Finance,Financials
+VOXR,Vox Royalty Corp.,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+CPH,Cipher Pharmaceuticals Inc.,Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+PZA,Pizza Pizza Royalty Corp.,Toronto Stock Exchange,Restaurants,Consumer Discretionary
+IPO,InPlay Oil Corp.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+CVO,Coveo Solutions Inc.,Toronto Stock Exchange,Software - Infrastructure,Technology
+HLF,High Liner Foods Incorporated,Toronto Stock Exchange,Packaged Foods,Consumer Staples
+EDT,Spectral Medical Inc.,Toronto Stock Exchange,Diagnostics & Research,Healthcare
+GBT,BMTC Group Inc.,Toronto Stock Exchange,Specialty Retail,Consumer Discretionary
+ANRG,Anaergia Inc.,Toronto Stock Exchange,Waste Management,Industrials
+VLN,Velan Inc.,Toronto Stock Exchange,Specialty Industrial Machinery,Industrials
+TBL,Taiga Building Products Ltd.,Toronto Stock Exchange,Industrial Distribution,Industrials
+ADW.A,Andrew Peller Limited,Toronto Stock Exchange,Beverages - Wineries & Distilleries,Consumer Staples
+ADW.B,Andrew Peller Limited,Toronto Stock Exchange,Beverages - Wineries & Distilleries,Consumer Staples
+PRN,Profound Medical Corp.,Toronto Stock Exchange,Medical Devices,Healthcare
+CLCH,Clinch Resources Ltd.,Toronto Stock Exchange,Steel,Materials
+GTE,Gran Tierra Energy Inc.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+AMAP,AmapÃ¡ Minerals Holdings Inc.,Toronto Stock Exchange,Gold Ores,
+CKI,Clarke Inc.,Toronto Stock Exchange,Lodging,Consumer Discretionary
+TRX,TRX Gold Corporation,Toronto Stock Exchange,Gold,Materials
+SBI,Serabi Gold plc,Toronto Stock Exchange,Gold,Materials
+REAL,Real Matters Inc.,Toronto Stock Exchange,Real Estate Services,Real Estate
+FLT,Volatus Aerospace Inc.,Toronto Stock Exchange,Aerospace & Defense,Industrials
+ERD,Erdene Resource Development Corporation,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+VGZ,Vista Gold Corp.,Toronto Stock Exchange,Gold,Materials
+GASX,NG Energy International Corp.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+QTRH,Quarterhill Inc.,Toronto Stock Exchange,Communication Equipment,Technology
+BTB.UN,BTB Real Estate Investment Trust,Toronto Stock Exchange,REIT - Office,Real Estate
+ADN,Acadian Timber Corp.,Toronto Stock Exchange,Lumber & Wood Production,Materials
+RIC,Richards Group Inc.,Toronto Stock Exchange,Packaging & Containers,Consumer Discretionary
+VCM,Vecima Networks Inc.,Toronto Stock Exchange,Communication Equipment,Technology
+PIF,Polaris Renewable Energy Inc.,Toronto Stock Exchange,Utilities - Renewable,Utilities
+XTC,Exco Technologies Limited,Toronto Stock Exchange,Auto Parts,Consumer Discretionary
+CDR,Condor Energies Inc.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+HFPC.U,Helios Fairfax Partners Corporation,Toronto Stock Exchange,Asset Management,Financials
+SAU,St. Augustine Gold and Copper Limited,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+DR,Medical Facilities Corporation,Toronto Stock Exchange,Medical Care Facilities,Healthcare
+STGO,Steppe Gold Ltd.,Toronto Stock Exchange,Gold,Materials
+CMG,Computer Modelling Group Ltd.,Toronto Stock Exchange,Software - Application,Technology
+JOY,Journey Energy Inc.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+D.UN,Dream Office Real Estate Investment Trust,Toronto Stock Exchange,REIT - Office,Real Estate
+DC.A,Dundee Corporation,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+MPC,Madison Pacific Properties Inc.,Toronto Stock Exchange,Real Estate Services,Real Estate
+MPC.C,Madison Pacific Properties Inc.,Toronto Stock Exchange,Real Estate Services,Real Estate
+MSCL,Satellos Bioscience Inc.,Toronto Stock Exchange,Biotechnology,Healthcare
+GRA,NanoXplore Inc.,Toronto Stock Exchange,Chemicals,Materials
+WILD,WildBrain Ltd.,Toronto Stock Exchange,Entertainment,Communication Services
+DBO,D-BOX Technologies Inc.,Toronto Stock Exchange,Consumer Electronics,Technology
+STCK,Stack Capital Group Inc.,Toronto Stock Exchange,Asset Management,Financials
+TI,Titan Mining Corporation,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+XLY,Auxly Cannabis Group Inc.,Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+MXG,Maxim Power Corp.,Toronto Stock Exchange,Utilities - Independent Power Producers,Utilities
+GRID,Tantalus Systems Holding Inc.,Toronto Stock Exchange,Electrical Equipment & Parts,Industrials
+GLO,Global Atomic Corporation,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+KEI,Kolibri Global Energy Inc.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+FCD.UN,Firm Capital Property Trust,Toronto Stock Exchange,REIT - Retail,Real Estate
+DNG,Dynacor Group Inc.,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+PRQ,Petrus Resources Ltd.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+ORV,Orvana Minerals Corp.,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+OLY,Olympia Financial Group Inc.,Toronto Stock Exchange,Asset Management,Financials
+AFN,Ag Growth International Inc.,Toronto Stock Exchange,Farm & Heavy Construction Machinery,Industrials
+HMM.A,Hammond Manufacturing Company Limited,Toronto Stock Exchange,Electrical Equipment & Parts,Industrials
+GOLD,GoldMining Inc.,Toronto Stock Exchange,Gold,Materials
+TC,Tucows Inc.,Toronto Stock Exchange,Software - Infrastructure,Technology
+ACB,Aurora Cannabis Inc.,Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+TSK,Talisker Resources Ltd.,Toronto Stock Exchange,Gold,Materials
+LUC,Lucara Diamond Corp.,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+ACX,ACT Energy Technologies Ltd.,Toronto Stock Exchange,Oil & Gas Drilling,Energy
+CRRX,CareRx Corporation,Toronto Stock Exchange,Medical Care Facilities,Healthcare
+PTM,Platinum Group Metals Ltd.,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+AIM,Aimia Inc.,Toronto Stock Exchange,Specialty Chemicals,Materials
+FAR,Foraco International SA,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+BGAU,Blossom Gold Inc.,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+TSND,TerrAscend Corp.,Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+BNE,Bonterra Energy Corp.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+BNKR,Bunker Hill Mining Corp.,Toronto Stock Exchange,Silver,Materials
+RM,Roxmore Resources Inc.,Toronto Stock Exchange,Shell Companies,Financials
+AKT,AKITA Drilling Ltd.,Toronto Stock Exchange,Oil & Gas Drilling,Energy
+AGMR,Silver Mountain Resources Inc.,Toronto Stock Exchange,Silver,Materials
+CRDL,Cardiol Therapeutics Inc.,Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+MGA,Mega Uranium Ltd.,Toronto Stock Exchange,Uranium,Energy
+GDC,Genesis Land Development Corp.,Toronto Stock Exchange,Real Estate - Development,Real Estate
+ELO,Eloro Resources Ltd.,Toronto Stock Exchange,Gold,Materials
+PNE,Pine Cliff Energy Ltd.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+AIDX,Healwell AI Inc.,Toronto Stock Exchange,Medical Care Facilities,Healthcare
+BOS,AirBoss of America Corp.,Toronto Stock Exchange,Specialty Chemicals,Materials
+STLR,STLLR Gold Inc.,Toronto Stock Exchange,Gold,Materials
+BOIL,Beyond Oil Ltd.,Toronto Stock Exchange,Packaged Foods,Consumer Staples
+GENM,Generation Mining Limited,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+WEF,Western Forest Products Inc.,Toronto Stock Exchange,Lumber & Wood Production,Materials
+NCF,Northcliff Resources Ltd.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+OGI,Organigram Global Inc.,Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+LOVE,Cannara Biotech Inc.,Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+VGC,Valor Gold Corp.,Toronto Stock Exchange,Gold,Materials
+STC,Sangoma Technologies Corporation,Toronto Stock Exchange,Software - Infrastructure,Technology
+XAU,Goldmoney Inc.,Toronto Stock Exchange,Capital Markets,Financials
+Y,Yellow Pages Limited,Toronto Stock Exchange,Publishing,Communication Services
+MAK.U,MAK Acquisition Corp.,Toronto Stock Exchange,Shell Companies,Financials
+IFA,iFabric Corp.,Toronto Stock Exchange,Apparel Manufacturing,Consumer Discretionary
+TINY,Tiny Ltd.,Toronto Stock Exchange,Asset Management,Financials
+GCU,Gunnison Copper Corp.,Toronto Stock Exchange,Copper,Materials
+CXI,"Currency Exchange International, Corp.",Toronto Stock Exchange,Capital Markets,Financials
+CHLT,Custom Health Holdings Inc.,Toronto Stock Exchange,Health Information Services,Healthcare
+MOLY,Greenland Resources Inc.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+DRT,DIRTT Environmental Solutions Ltd.,Toronto Stock Exchange,Engineering & Construction,Industrials
+PSD,Pulse Seismic Inc.,Toronto Stock Exchange,Oil & Gas Equipment & Services,Energy
+DCM,DATA Communications Management Corp.,Toronto Stock Exchange,Specialty Business Services,Industrials
+ECO,EcoSynthetix Inc.,Toronto Stock Exchange,Specialty Chemicals,Materials
+MDP,Medexus Pharmaceuticals Inc.,Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+FLNT,Flint Corp.,Toronto Stock Exchange,Oil & Gas Equipment & Services,Energy
+WM,Wallbridge Mining Company Limited,Toronto Stock Exchange,Gold,Materials
+SHLE,Source Energy Services Ltd.,Toronto Stock Exchange,Oil & Gas Equipment & Services,Energy
+YGR,Yangarra Resources Ltd.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+G,Augusta Gold Corp.,Toronto Stock Exchange,Gold,Materials
+MTEK,Metatek-Group Ltd.,Toronto Stock Exchange,Oil & Gas Equipment & Services,Energy
+BAMI,Blue Ant Media Corporation,Toronto Stock Exchange,Entertainment,Communication Services
+XTRA,Xtract One Technologies Inc.,Toronto Stock Exchange,Software - Application,Technology
+FURY,Fury Gold Mines Limited,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+LAM,Laramide Resources Ltd.,Toronto Stock Exchange,Uranium,Energy
+SRV.UN,SIR Royalty Income Fund,Toronto Stock Exchange,Restaurants,Consumer Discretionary
+TELY,TelyRx Holdings Inc.,Toronto Stock Exchange,Pharmaceutical Retailers,Healthcare
+OCG,Outcrop Silver & Gold Corporation,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+ROOT,Roots Corporation,Toronto Stock Exchange,Apparel Retail,Consumer Discretionary
+RUA,Rua Gold Inc.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+HLS,HLS Therapeutics Inc.,Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+KPT,KP Tissue Inc.,Toronto Stock Exchange,Household & Personal Products,Consumer Staples
+E,"Enterprise Group, Inc.",Toronto Stock Exchange,Oil & Gas Equipment & Services,Energy
+TNT.UN,True North Commercial Real Estate Investment Trust,Toronto Stock Exchange,REIT - Office,Real Estate
+FSY,Forsys Metals Corp.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+QEC,Questerre Energy Corporation,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+IVQ,Invesque Inc.,Toronto Stock Exchange,Real Estate Services,Real Estate
+IVQ.U,Invesque Inc.,Toronto Stock Exchange,Real Estate Services,Real Estate
+HAI,Haivision Systems Inc.,Toronto Stock Exchange,Software - Infrastructure,Technology
+WRG,Western Energy Services Corp.,Toronto Stock Exchange,Oil & Gas Drilling,Energy
+HBP,Helix BioPharma Corp.,Toronto Stock Exchange,Biotechnology,Healthcare
+GEO,Geodrill Limited,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+GURU,GURU Organic Energy Corp.,Toronto Stock Exchange,Beverages - Non-Alcoholic,Consumer Staples
+ALYA,Alithya Group Inc.,Toronto Stock Exchange,Information Technology Services,Technology
+CCM,Canagold Resources Ltd.,Toronto Stock Exchange,Gold,Materials
+GMX,Globex Mining Enterprises Inc.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+XTG,Xtra-Gold Resources Corp.,Toronto Stock Exchange,Gold,Materials
+PCA,Phoenix Metals Corp.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+TVA.B,TVA Group Inc.,Toronto Stock Exchange,Broadcasting,Communication Services
+S,Sherritt International Corporation,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+IS,Infrastructure Dividend Split Corp.,Toronto Stock Exchange,Asset Management,Financials
+SLR,Solitario Resources Corp.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+GDL,Goodfellow Inc.,Toronto Stock Exchange,Lumber & Wood Production,Materials
+TRZ,Transat A.T. Inc.,Toronto Stock Exchange,Travel Services,Consumer Discretionary
+SXP,Supremex Inc.,Toronto Stock Exchange,Packaging & Containers,Consumer Discretionary
+PNC.A,Postmedia Network Canada Corp.,Toronto Stock Exchange,Publishing,Communication Services
+PNC.B,Postmedia Network Canada Corp.,Toronto Stock Exchange,Publishing,Communication Services
+NANO,Nano One Materials Corp.,Toronto Stock Exchange,Specialty Chemicals,Materials
+CWEB,"Charlotte's Web Holdings, Inc.",Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+LGO,Largo Inc.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+PNP,Pinetree Capital Ltd.,Toronto Stock Exchange,Asset Management,Financials
+FT,Fortune Minerals Limited,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+THNC,Thinkific Labs Inc.,Toronto Stock Exchange,Software - Application,Technology
+SYZ,Sylogist Ltd.,Toronto Stock Exchange,Software - Application,Technology
+AIAI,NetraMark Holdings Inc.,Toronto Stock Exchange,Health Information Services,Healthcare
+IMP,Intermap Technologies Corporation,Toronto Stock Exchange,Software - Application,Technology
+CEMX,CEMATRIX Corporation,Toronto Stock Exchange,Building Materials,Materials
+ELR,Eastern Platinum Limited,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+NEXT,NextSource Materials Inc.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+RTG,RTG Mining Inc.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+ESM,Euro Sun Mining Inc.,Toronto Stock Exchange,Gold,Materials
+COPR,Coppernico Metals Inc.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+BRAG,Bragg Gaming Group Inc.,Toronto Stock Exchange,Gambling,Consumer Discretionary
+MCB,McCoy Global Inc.,Toronto Stock Exchange,Oil & Gas Equipment & Services,Energy
+DND,Dye & Durham Limited,Toronto Stock Exchange,Software - Application,Technology
+FORA,VerticalScope Holdings Inc.,Toronto Stock Exchange,Internet Content & Information,Communication Services
+ICE,Canlan Ice Sports Corp.,Toronto Stock Exchange,Leisure,Consumer Discretionary
+TSL,Tree Island Steel Ltd.,Toronto Stock Exchange,Steel,Materials
+MSV,Minco Silver Corporation,Toronto Stock Exchange,Silver,Materials
+TGO,TeraGo Inc.,Toronto Stock Exchange,Telecom Services,Communication Services
+SWP,Swiss Water Decaffeinated Coffee Inc.,Toronto Stock Exchange,Packaged Foods,Consumer Staples
+DYA,dynaCERT Inc.,Toronto Stock Exchange,Specialty Industrial Machinery,Industrials
+DII.A,Dorel Industries Inc.,Toronto Stock Exchange,Household & Personal Products,Consumer Staples
+DII.B,Dorel Industries Inc.,Toronto Stock Exchange,Household & Personal Products,Consumer Staples
+BCHT,Birchtech Corp.,Toronto Stock Exchange,Pollution & Treatment Controls,Industrials
+OGD,Orbit Garant Drilling Inc.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+TXP,Touchstone Exploration Inc.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+BRE,Bridgemarq Real Estate Services Inc.,Toronto Stock Exchange,Real Estate Services,Real Estate
+WPRT,Westport Fuel Systems Inc.,Toronto Stock Exchange,Auto Parts,Consumer Discretionary
+UNI,Unisync Corp.,Toronto Stock Exchange,Apparel Manufacturing,Consumer Discretionary
+SFD,NXT Energy Solutions Inc.,Toronto Stock Exchange,Oil & Gas Equipment & Services,Energy
+GVC,Glacier Media Inc.,Toronto Stock Exchange,Publishing,Communication Services
+GFP,GreenFirst Forest Products Inc.,Toronto Stock Exchange,Lumber & Wood Production,Materials
+BCT,BriaCell Therapeutics Corp.,Toronto Stock Exchange,Biotechnology,Healthcare
+SVA,Sernova Biotherapeutics Inc,Toronto Stock Exchange,Biotechnology,Healthcare
+MBX,Microbix Biosystems Inc.,Toronto Stock Exchange,Biotechnology,Healthcare
+BYL,Baylin Technologies Inc.,Toronto Stock Exchange,Communication Equipment,Technology
+NPK,Verde AgriTech Limited,Toronto Stock Exchange,Agricultural Inputs,Materials
+PYR,PyroGenesis Inc.,Toronto Stock Exchange,Specialty Industrial Machinery,Industrials
+SAM,Starcore International Mines Ltd.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+HOT.UN,American Hotel Income Properties REIT LP,Toronto Stock Exchange,REIT - Hotel & Motel,Real Estate
+BKI,Black Iron Inc.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+SLT,Saltire Capital Ltd.,Toronto Stock Exchange,Automotive Dealers and Gasoline Service Stations,
+SLT.U,Saltire Capital Ltd.,Toronto Stock Exchange,Computer Hardware,Technology
+GRN,Greenlane Renewables Inc.,Toronto Stock Exchange,Specialty Industrial Machinery,Industrials
+NPS,Canadian Large Cap Leaders Split Corp.,Toronto Stock Exchange,Asset Management,Financials
+WCM.A,Wilmington Capital Management Inc.,Toronto Stock Exchange,Asset Management,Financials
+WCM.B,Wilmington Capital Management Inc.,Toronto Stock Exchange,Asset Management,Financials
+MDNA,Medicenna Therapeutics Corp.,Toronto Stock Exchange,Biotechnology,Healthcare
+RVX,Resverlogix Corp.,Toronto Stock Exchange,Biotechnology,Healthcare
+LABS,MediPharm Labs Corp.,Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+ILLM,illumin Holdings Inc.,Toronto Stock Exchange,Advertising Agencies,Communication Services
+CWL,The Caldwell Partners International Inc.,Toronto Stock Exchange,Staffing & Employment Services,Industrials
+INO.UN,Inovalis Real Estate Investment Trust,Toronto Stock Exchange,REIT - Office,Real Estate
+NVO,Novo Resources Corp.,Toronto Stock Exchange,Gold,Materials
+BEK.B,The Becker Milk Company Limited,Toronto Stock Exchange,Real Estate Services,Real Estate
+YRB,Yorbeau Resources Inc.,Toronto Stock Exchange,Gold,Materials
+BU,Burcon NutraScience Corporation,Toronto Stock Exchange,Packaged Foods,Consumer Staples
+SFI,Solution Financial Inc.,Toronto Stock Exchange,Auto & Truck Dealerships,Consumer Discretionary
+AEG,Aegis Brands Inc.,Toronto Stock Exchange,Restaurants,Consumer Discretionary
+ORIO,Orion Digital Corp.,Toronto Stock Exchange,Software - Infrastructure,Technology
+PPR,Prairie Provident Resources Inc.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+GRC,Gold Springs Resource Corp.,Toronto Stock Exchange,Gold,Materials
+GEC,Global Education Communities Corp.,Toronto Stock Exchange,Education & Training Services,Consumer Staples
+AMC,Arizona Metals Corp.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+AVCN,Avicanna Inc.,Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+WRX,Western Resources Corp.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+DIAM,Star Diamond Corporation,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+BR,Big Rock Brewery Inc.,Toronto Stock Exchange,Beverages - Brewers,Consumer Staples
+KRN,Karnalyte Resources Inc.,Toronto Stock Exchange,Agricultural Inputs,Materials
+HWO,High Arctic Energy Services Inc,Toronto Stock Exchange,Oil & Gas Equipment & Services,Energy
+BNG,Bengal Energy Ltd.,Toronto Stock Exchange,Oil & Gas Exploration & Production,Energy
+EGLX,Enthusiast Gaming Holdings Inc.,Toronto Stock Exchange,Internet Content & Information,Communication Services
+BRY,Bri-Chem Corp.,Toronto Stock Exchange,Oil & Gas Equipment & Services,Energy
+EAGR,East Side Games Group Inc.,Toronto Stock Exchange,Electronic Gaming & Multimedia,Communication Services
+ADCO,Adcore Inc.,Toronto Stock Exchange,Software - Application,Technology
+AVNT,Avant Brands Inc.,Toronto Stock Exchange,Drug Manufacturers - Specialty & Generic,Healthcare
+CJR.B,Corus Entertainment Inc.,Toronto Stock Exchange,Entertainment,Communication Services
+SVB,"Silver Bull Resources, Inc.",Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+KLS,Kelso Technologies Inc.,Toronto Stock Exchange,Railroads,Industrials
+ELEF,Silver Elephant Mining Corp.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+CRWN,Crown Capital Partners Inc.,Toronto Stock Exchange,Credit Services,Financials
+ACD,Accord Financial Corp.,Toronto Stock Exchange,Credit Services,Financials
+AUMN,Golden Minerals Company,Toronto Stock Exchange,Other Precious Metals & Mining,Materials
+FMR,Future Mineral Resources Inc.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+CFF,Conifex Timber Inc.,Toronto Stock Exchange,Lumber & Wood Production,Materials
+CNT,Century Global Commodities Corporation,Toronto Stock Exchange,Food Distribution,Consumer Staples
+VRTS,Vertiqal Studios Corp.,Toronto Stock Exchange,Electronic Gaming & Multimedia,Communication Services
+FOOD,Goodfood Market Corp.,Toronto Stock Exchange,Personal Services,Consumer Discretionary
+MKZ.UN,Mackenzie Master Limited Partnership,Toronto Stock Exchange,Asset Management,Financials
+AAB,Aberdeen International Inc.,Toronto Stock Exchange,Asset Management,Financials
+APLI,Appili Therapeutics Inc.,Toronto Stock Exchange,Biotechnology,Healthcare
+AVL,Avalon Advanced Materials Inc.,Toronto Stock Exchange,Other Industrial Metals & Mining,Materials
+IOM,Assure Holdings Corp.,Toronto Stock Exchange,"Miscellaneous Health And Allied Services, Not Elsewhere Classified",
+,National Bank of Canada,Toronto Stock Exchange,Banks - Diversified,Financials
+,National Bank of Canada,Toronto Stock Exchange,Banks - Diversified,Financials
+CVX,Chevron Corporation,Toronto Stock Exchange,Petroleum Refining,
+,National Bank of Canada,Toronto Stock Exchange,Banks - Diversified,Financials
+MCD,McDonald's Corporation,Toronto Stock Exchange,Eating Places,
+,National Bank of Canada,Toronto Stock Exchange,Banks - Diversified,Financials
+EDCU,Edge Copper Corporation,Toronto Stock Exchange,Metal Mining,
+NA,National Bank of Canada,Toronto Stock Exchange,Banks - Diversified,Financials

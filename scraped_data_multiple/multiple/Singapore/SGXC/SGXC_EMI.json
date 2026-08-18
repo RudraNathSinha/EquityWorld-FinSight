@@ -1,0 +1,55 @@
+{
+  "symbol": "EMI",
+  "exchange_code": "SGXC",
+  "company_name": "Emperador Inc.",
+  "main_url": "https://stockanalysis.com/quote/sgxc/EMI/",
+  "scraped_at": "2026-08-14T05:46:25.465457",
+  "sections": {
+    "overview": {
+      "error": "Failed",
+      "url": "https://stockanalysis.com/quote/sgxc/EMI/"
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/sgxc/EMI/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/sgxc/EMI/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/sgxc/EMI/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/sgxc/EMI/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/sgxc/EMI/financials/ratios/"
+    },
+    "statistics": {
+      "error": "Failed to load statistics",
+      "url": "https://stockanalysis.com/quote/sgxc/EMI/statistics/"
+    },
+    "market_cap": {
+      "error": "Failed to load market_cap",
+      "url": "https://stockanalysis.com/quote/sgxc/EMI/market-cap/"
+    },
+    "revenue": {
+      "error": "Failed to load revenue",
+      "url": "https://stockanalysis.com/quote/sgxc/EMI/revenue/"
+    },
+    "profile": {
+      "error": "Failed",
+      "url": "https://stockanalysis.com/quote/sgxc/EMI/company/"
+    },
+    "history": {
+      "error": "Failed to load history",
+      "url": "https://stockanalysis.com/quote/sgxc/EMI/history/"
+    }
+  },
+  "exchange_name": "Singapore Exchange - Catalist",
+  "country": "Singapore"
+}

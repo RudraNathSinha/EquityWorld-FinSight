@@ -1,0 +1,812 @@
+[
+  {
+    "Symbol":"JPM",
+    "Company_Name":"JPMorgan Chase & Co.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Commercial Banks",
+    "Sector":null,
+    "Assigned_Sector":"Financials",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"WMT",
+    "Company_Name":"Walmart Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Variety Stores",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"VISA",
+    "Company_Name":"Visa Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Functions Related to Depository Banking, Not Elsewhere Classified",
+    "Sector":null,
+    "Assigned_Sector":"Financials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"XOM",
+    "Company_Name":"ExxonMobil Holdings Corporation",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Other",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"ASML",
+    "Company_Name":"ASML Holding N.V.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Special Industry Machinery, not elsewhere classified",
+    "Sector":null,
+    "Assigned_Sector":"Industrials",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"JNJ",
+    "Company_Name":"Johnson & Johnson",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Pharmaceutical Preparations",
+    "Sector":null,
+    "Assigned_Sector":"Health Care",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"MA",
+    "Company_Name":"Mastercard Incorporated",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Other",
+    "Sector":null,
+    "Assigned_Sector":"Consumer Discretionary",
+    "Classification_Method":"Weak Keyword",
+    "Confidence_Score":0.45
+  },
+  {
+    "Symbol":"INTC",
+    "Company_Name":"Intel Corporation",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Semiconductors and Related Devices",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"ABBV",
+    "Company_Name":"AbbVie Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Biological Products, Except Diagnostic Substances",
+    "Sector":null,
+    "Assigned_Sector":"Health Care",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"BOFA",
+    "Company_Name":"Bank of America Corporation",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Commercial Banks",
+    "Sector":null,
+    "Assigned_Sector":"Financials",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"COLA",
+    "Company_Name":"The Coca-Cola Company",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Bottled and Canned Soft Drinks and Carbonated Waters",
+    "Sector":null,
+    "Assigned_Sector":"Consumer Staples",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"UNH",
+    "Company_Name":"UnitedHealth Group Incorporated",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Hospital and Medical Service Plans",
+    "Sector":null,
+    "Assigned_Sector":"Health Care",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"CATR",
+    "Company_Name":"Caterpillar Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Construction Machinery and Equipment",
+    "Sector":null,
+    "Assigned_Sector":"Industrials",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"ORAC",
+    "Company_Name":"Oracle Corporation",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Prepackaged Software",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"LRCX",
+    "Company_Name":"Lam Research Corporation",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Special Industry Machinery, not elsewhere classified",
+    "Sector":null,
+    "Assigned_Sector":"Industrials",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"ROG",
+    "Company_Name":"Roche Holding AG",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Pharmaceutical Preparations",
+    "Sector":null,
+    "Assigned_Sector":"Health Care",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"HD",
+    "Company_Name":"The Home Depot, Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Lumber and Other Building Materials Dealers",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"GS",
+    "Company_Name":"The Goldman Sachs Group, Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Other",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Weak Keyword",
+    "Confidence_Score":0.45
+  },
+  {
+    "Symbol":"NFLX",
+    "Company_Name":"Netflix, Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Video Tape Rental",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"ZYNS",
+    "Company_Name":"Philip Morris International Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Cigarettes",
+    "Sector":null,
+    "Assigned_Sector":"Consumer Staples",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"NVS",
+    "Company_Name":"Novartis AG",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Pharmaceutical Preparations",
+    "Sector":null,
+    "Assigned_Sector":"Health Care",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"PLTR",
+    "Company_Name":"Palantir Technologies Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"PANW",
+    "Company_Name":"Palo Alto Networks, Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"NSTL",
+    "Company_Name":"Nestl\u00c3\u00a9 S.A.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Food and Kindred Products",
+    "Sector":null,
+    "Assigned_Sector":"Consumer Staples",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"SMNS",
+    "Company_Name":"Siemens Aktiengesellschaft",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Conglomerates",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"KLAC",
+    "Company_Name":"KLA Corporation",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Optical Instruments and Lenses",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"LORL",
+    "Company_Name":"L'Or\u00c3\u00a9al S.A.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Perfumes, Cosmetics, and Other Toilet Preparations",
+    "Sector":null,
+    "Assigned_Sector":"Energy",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"ANET",
+    "Company_Name":"Arista Networks, Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Computer Communications Equipment",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"TMO",
+    "Company_Name":"Thermo Fisher Scientific Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Laboratory Analytical Instruments",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"IBM",
+    "Company_Name":"International Business Machines Corporation",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"SAPS",
+    "Company_Name":"SAP SE",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Prepackaged Software",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"APH",
+    "Company_Name":"Amphenol Corporation",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Electronic Connectors",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"CRWD",
+    "Company_Name":"CrowdStrike Holdings, Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"MCDS",
+    "Company_Name":"McDonald's Corporation",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Eating Places",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"WDC",
+    "Company_Name":"Western Digital Corporation",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Computer Storage Devices",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"ALZ",
+    "Company_Name":"Allianz SE",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Fire, Marine, and Casualty Insurance",
+    "Sector":null,
+    "Assigned_Sector":"Financials",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"TMUS",
+    "Company_Name":"T-Mobile US, Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Radiotelephone Communications",
+    "Sector":null,
+    "Assigned_Sector":"Communication Services",
+    "Classification_Method":"Weak Keyword",
+    "Confidence_Score":0.45
+  },
+  {
+    "Symbol":"NEE",
+    "Company_Name":"NextEra Energy, Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Other",
+    "Sector":null,
+    "Assigned_Sector":"Energy",
+    "Classification_Method":"Weak Keyword",
+    "Confidence_Score":0.45
+  },
+  {
+    "Symbol":"BA",
+    "Company_Name":"The Boeing Company",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Other",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"DIS",
+    "Company_Name":"The Walt Disney Company",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Diversified Multi-Media",
+    "Sector":null,
+    "Assigned_Sector":"Communication Services",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"UBSS",
+    "Company_Name":"UBS Group AG",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Investment Advice",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"QCOM",
+    "Company_Name":"QUALCOMM Incorporated",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Semiconductors and Related Devices",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"UBER",
+    "Company_Name":"Uber Technologies, Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Local and Suburban Transit and Interurban Highway Passenger Transportation",
+    "Sector":null,
+    "Assigned_Sector":"Industrials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"PFE",
+    "Company_Name":"Pfizer Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Pharmaceutical Preparations",
+    "Sector":null,
+    "Assigned_Sector":"Health Care",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"LMT",
+    "Company_Name":"Lockheed Martin Corporation",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Guided Missiles And Space Vehicles And Parts",
+    "Sector":null,
+    "Assigned_Sector":"Consumer Discretionary",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"APPS",
+    "Company_Name":"AppLovin Corporation",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Prepackaged Software",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"SYK",
+    "Company_Name":"Stryker Corporation",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Surgical and Medical Instruments and Apparatus",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"ISRG",
+    "Company_Name":"Intuitive Surgical, Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Electromedical and Electrotherapeutic Apparatus",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"BX",
+    "Company_Name":"Blackstone Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Investment Advice",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"PWRS",
+    "Company_Name":"Quanta Services, Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Electrical Work",
+    "Sector":null,
+    "Assigned_Sector":"Utilities",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"INGS",
+    "Company_Name":"ING Groep N.V.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Commercial Banks",
+    "Sector":null,
+    "Assigned_Sector":"Financials",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"ADBE",
+    "Company_Name":"Adobe Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"CEGS",
+    "Company_Name":"Constellation Energy Corporation",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Electric Services",
+    "Sector":null,
+    "Assigned_Sector":"Utilities",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"VRT",
+    "Company_Name":"Vertiv Holdings Co",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Electronic Components, not elsewhere classified",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"KKR",
+    "Company_Name":"KKR & Co. Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Life Insurance",
+    "Sector":null,
+    "Assigned_Sector":"Financials",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"FCXS",
+    "Company_Name":"Freeport-McMoRan Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"INTU",
+    "Company_Name":"Intuit Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Prepackaged Software",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"NOC",
+    "Company_Name":"Northrop Grumman Corporation",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Search, Detection, Navigation, Guidance, Aeronautical, and Nautical Systems and Instruments",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"HON",
+    "Company_Name":"Honeywell International Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Other",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"AEM.CV",
+    "Company_Name":"Agnico Eagle Mines Limited",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Gold And Silver Ores",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"HONA",
+    "Company_Name":"Honeywell Aerospace Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Search, Detection, Navigation, Guidance, Aeronautical, and Nautical Systems and Instruments",
+    "Sector":null,
+    "Assigned_Sector":"Industrials",
+    "Classification_Method":"Weak Keyword",
+    "Confidence_Score":0.45
+  },
+  {
+    "Symbol":"GWO.PFA",
+    "Company_Name":"Great-West Lifeco Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Life Insurance",
+    "Sector":null,
+    "Assigned_Sector":"Financials",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"BENZ",
+    "Company_Name":"Mercedes-Benz Group AG",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Motor Vehicles and Passenger Car Bodies",
+    "Sector":null,
+    "Assigned_Sector":"Consumer Discretionary",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"PYPL",
+    "Company_Name":"PayPal Holdings, Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Business Services, not elsewhere classified",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"BMW",
+    "Company_Name":"Bayerische Motoren Werke Aktiengesellschaft",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Motor Vehicles and Passenger Car Bodies",
+    "Sector":null,
+    "Assigned_Sector":"Consumer Discretionary",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"DHI",
+    "Company_Name":"D.R. Horton, Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Operative Builders",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"CRWV",
+    "Company_Name":"CoreWeave, Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"COIN",
+    "Company_Name":"Coinbase Global, Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Security and Commodity Brokers, Dealers, Exchanges, and Services",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"MSTR",
+    "Company_Name":"Strategy Inc",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Prepackaged Software",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Hard Rule",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"FISV",
+    "Company_Name":"Fiserv, Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Business Services, not elsewhere classified",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"RDDT",
+    "Company_Name":"Reddit, Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"SMCI",
+    "Company_Name":"Super Micro Computer, Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Computer And Office Equipment",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"LULU",
+    "Company_Name":"lululemon athletica inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Apparel and Other Finished Products Made From Fabrics and Similar Materials",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"CADY",
+    "Company_Name":"Cadillac Mines Corporation",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Gold And Silver Ores",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"DGX",
+    "Company_Name":"Digi Power X Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+    "Sector":null,
+    "Assigned_Sector":"Information Technology",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"AMAP",
+    "Company_Name":"Amap\u00c3\u00a1 Minerals Holdings Inc.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Gold Ores",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"SLT",
+    "Company_Name":"Saltire Capital Ltd.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Automotive Dealers and Gasoline Service Stations",
+    "Sector":null,
+    "Assigned_Sector":"Energy",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"IOM",
+    "Company_Name":"Assure Holdings Corp.",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Miscellaneous Health And Allied Services, Not Elsewhere Classified",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"CVX",
+    "Company_Name":"Chevron Corporation",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Petroleum Refining",
+    "Sector":null,
+    "Assigned_Sector":"Energy",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  },
+  {
+    "Symbol":"MCD",
+    "Company_Name":"McDonald's Corporation",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Eating Places",
+    "Sector":null,
+    "Assigned_Sector":"Unclassified",
+    "Classification_Method":"Still Unclassified",
+    "Confidence_Score":0.0
+  },
+  {
+    "Symbol":"EDCU",
+    "Company_Name":"Edge Copper Corporation",
+    "Stock_Exchange":"Toronto Stock Exchange",
+    "Industry":"Metal Mining",
+    "Sector":null,
+    "Assigned_Sector":"Materials",
+    "Classification_Method":"Keyword",
+    "Confidence_Score":null
+  }
+]

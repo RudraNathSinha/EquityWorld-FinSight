@@ -1,0 +1,1878 @@
+{
+  "symbol": "DFCU",
+  "exchange_code": "UGSE",
+  "company_name": "dfcu Limited",
+  "main_url": "https://stockanalysis.com/quote/ugse/DFCU/",
+  "scraped_at": "2026-08-14T01:05:28.030388",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/ugse/DFCU/",
+      "scraped_at": "2026-08-14T01:05:29.227950",
+      "company_name": "dfcu Limited (UGSE:DFCU)",
+      "price": "0.00",
+      "key_stats": {
+        "Market Cap": "252.12B+31.6%",
+        "Revenue (ttm)": "411.88B+10.7%",
+        "Net Income": "74.99B+4.0%",
+        "EPS": "100.24+4.0%",
+        "Shares Out": "748.14M",
+        "PE Ratio": "3.36",
+        "Forward PE": "n/a",
+        "Dividend": "21.81 (6.47%)",
+        "Ex-Dividend Date": "Aug 5, 2026",
+        "Volume": "n/a",
+        "Open": "n/a",
+        "Previous Close": "n/a",
+        "Day's Range": "n/a",
+        "52-Week Range": "n/a",
+        "Beta": "0.19",
+        "Analysts": "n/a",
+        "Price Target": "n/a",
+        "Earnings Date": "Sep 4, 2026"
+      }
+    },
+    "financials": {
+      "url": "https://stockanalysis.com/quote/ugse/DFCU/financials/",
+      "section": "financials",
+      "scraped_at": "2026-08-14T01:05:34.316658",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Dec '25Dec 31, 2025",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "RevenueRevenue Growth",
+              "411,881",
+              "411,881",
+              "371,927",
+              "271,081",
+              "263,793",
+              "189,408"
+            ],
+            [
+              "Revenue Growth",
+              "7.11%",
+              "10.74%",
+              "37.20%",
+              "2.76%",
+              "39.27%",
+              "-15.11%"
+            ],
+            [
+              "Net IncomeNet Income Growth",
+              "74,994",
+              "74,994",
+              "72,087",
+              "28,720",
+              "29,476",
+              "9,312"
+            ],
+            [
+              "Earnings Per ShareEPS Growth",
+              "100.24",
+              "100.24",
+              "96.35",
+              "38.39",
+              "39.40",
+              "12.45"
+            ],
+            [
+              "EPS Growth",
+              "16.78%",
+              "4.04%",
+              "150.99%",
+              "-2.56%",
+              "216.54%",
+              "-61.32%"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Dec '25Dec 31, 2025",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Intra-Segment ItemsIntra-Segment Items Growth",
+              "-33,490",
+              "-33,490",
+              "-15,811",
+              "-18,112",
+              "-5,415",
+              "-20,024"
+            ],
+            [
+              "DFCU LimitedDFCU Limited Growth",
+              "38,174",
+              "38,174",
+              "20,499",
+              "18,113",
+              "4,875",
+              "19,268"
+            ],
+            [
+              "DFCU BankDFCU Bank Growth",
+              "404,113",
+              "404,113",
+              "367,239",
+              "271,080",
+              "357,453",
+              "369,383"
+            ],
+            [
+              "Dfcu FoundationDfcu Foundation Growth",
+              "3,084",
+              "3,084",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "TotalTotal Growth",
+              "411,881",
+              "411,881",
+              "371,927",
+              "271,081",
+              "356,913",
+              "368,627"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Dec '25Dec 31, 2025",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Cash & InvestmentsCash & Investments Growth",
+              "619,858",
+              "619,858",
+              "489,860",
+              "593,037",
+              "519,883",
+              "550,213"
+            ],
+            [
+              "Total DebtTotal Debt Growth",
+              "152,177",
+              "152,177",
+              "176,434",
+              "111,453",
+              "149,331",
+              "221,589"
+            ],
+            [
+              "Net Cash (Debt)Net Cash Growth",
+              "467,681",
+              "467,681",
+              "313,426",
+              "481,584",
+              "370,552",
+              "328,624"
+            ],
+            [
+              "Net Cash Growth",
+              "193.76%",
+              "49.22%",
+              "-34.92%",
+              "29.96%",
+              "12.76%",
+              "-18.20%"
+            ],
+            [
+              "Net Cash Per ShareNet Cash Per Share Growth",
+              "625.12",
+              "625.12",
+              "418.94",
+              "643.70",
+              "495.30",
+              "439.25"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Dec '25Dec 31, 2025",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Operating Cash FlowOperating Cash Flow Growth",
+              "-218,069",
+              "-218,069",
+              "-115,247",
+              "266,907",
+              "-97,079",
+              "331,405"
+            ],
+            [
+              "Capital ExpendituresCapEx Growth",
+              "-24,648",
+              "-24,648",
+              "-16,332",
+              "-25,041",
+              "-3,095",
+              "-7,069"
+            ],
+            [
+              "Free Cash FlowFree Cash Flow Growth",
+              "-242,717",
+              "-242,717",
+              "-131,579",
+              "241,866",
+              "-100,174",
+              "324,336"
+            ],
+            [
+              "Free Cash Flow Growth",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Dec '25Dec 31, 2025",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Profit Margin",
+              "18.21%",
+              "18.21%",
+              "19.38%",
+              "10.60%",
+              "11.17%",
+              "4.92%"
+            ],
+            [
+              "FCF Margin",
+              "-58.93%",
+              "-58.93%",
+              "-35.38%",
+              "89.22%",
+              "-37.97%",
+              "171.24%"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "Period Ending",
+            "Aug '26Aug 13, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022"
+          ],
+          "rows": [
+            [
+              "Dividend Per ShareDividend Per Share Growth",
+              "21.810",
+              "21.810",
+              "20.090",
+              "9.100",
+              "8.190"
+            ],
+            [
+              "Dividend Per Share Growth",
+              "0%",
+              "8.56%",
+              "120.77%",
+              "11.11%",
+              "-"
+            ],
+            [
+              "Dividend Yield",
+              "6.47%",
+              "7.75%",
+              "9.55%",
+              "4.51%",
+              "1.73%"
+            ]
+          ]
+        },
+        {
+          "table_index": 6,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Aug '26Aug 13, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "PE Ratio",
+              "3.36",
+              "3.00",
+              "2.34",
+              "5.86",
+              "13.78",
+              "46.60"
+            ],
+            [
+              "Forward PE",
+              "-",
+              "2.34",
+              "2.34",
+              "2.46",
+              "6.75",
+              "10.91"
+            ],
+            [
+              "P/FCF Ratio",
+              "-",
+              "-",
+              "-",
+              "0.70",
+              "-",
+              "1.34"
+            ],
+            [
+              "PS Ratio",
+              "0.61",
+              "0.55",
+              "0.45",
+              "0.62",
+              "1.54",
+              "2.29"
+            ]
+          ]
+        }
+      ]
+    },
+    "income_statement": {
+      "url": "https://stockanalysis.com/quote/ugse/DFCU/financials/",
+      "section": "income_statement",
+      "scraped_at": "2026-08-14T01:05:41.487711",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Dec '25Dec 31, 2025",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "RevenueRevenue Growth",
+              "411,881",
+              "411,881",
+              "371,927",
+              "271,081",
+              "263,793",
+              "189,408"
+            ],
+            [
+              "Revenue Growth",
+              "7.11%",
+              "10.74%",
+              "37.20%",
+              "2.76%",
+              "39.27%",
+              "-15.11%"
+            ],
+            [
+              "Net IncomeNet Income Growth",
+              "74,994",
+              "74,994",
+              "72,087",
+              "28,720",
+              "29,476",
+              "9,312"
+            ],
+            [
+              "Earnings Per ShareEPS Growth",
+              "100.24",
+              "100.24",
+              "96.35",
+              "38.39",
+              "39.40",
+              "12.45"
+            ],
+            [
+              "EPS Growth",
+              "16.78%",
+              "4.04%",
+              "150.99%",
+              "-2.56%",
+              "216.54%",
+              "-61.32%"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Dec '25Dec 31, 2025",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Intra-Segment ItemsIntra-Segment Items Growth",
+              "-33,490",
+              "-33,490",
+              "-15,811",
+              "-18,112",
+              "-5,415",
+              "-20,024"
+            ],
+            [
+              "DFCU LimitedDFCU Limited Growth",
+              "38,174",
+              "38,174",
+              "20,499",
+              "18,113",
+              "4,875",
+              "19,268"
+            ],
+            [
+              "DFCU BankDFCU Bank Growth",
+              "404,113",
+              "404,113",
+              "367,239",
+              "271,080",
+              "357,453",
+              "369,383"
+            ],
+            [
+              "Dfcu FoundationDfcu Foundation Growth",
+              "3,084",
+              "3,084",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "TotalTotal Growth",
+              "411,881",
+              "411,881",
+              "371,927",
+              "271,081",
+              "356,913",
+              "368,627"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Dec '25Dec 31, 2025",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Cash & InvestmentsCash & Investments Growth",
+              "619,858",
+              "619,858",
+              "489,860",
+              "593,037",
+              "519,883",
+              "550,213"
+            ],
+            [
+              "Total DebtTotal Debt Growth",
+              "152,177",
+              "152,177",
+              "176,434",
+              "111,453",
+              "149,331",
+              "221,589"
+            ],
+            [
+              "Net Cash (Debt)Net Cash Growth",
+              "467,681",
+              "467,681",
+              "313,426",
+              "481,584",
+              "370,552",
+              "328,624"
+            ],
+            [
+              "Net Cash Growth",
+              "193.76%",
+              "49.22%",
+              "-34.92%",
+              "29.96%",
+              "12.76%",
+              "-18.20%"
+            ],
+            [
+              "Net Cash Per ShareNet Cash Per Share Growth",
+              "625.12",
+              "625.12",
+              "418.94",
+              "643.70",
+              "495.30",
+              "439.25"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Dec '25Dec 31, 2025",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Operating Cash FlowOperating Cash Flow Growth",
+              "-218,069",
+              "-218,069",
+              "-115,247",
+              "266,907",
+              "-97,079",
+              "331,405"
+            ],
+            [
+              "Capital ExpendituresCapEx Growth",
+              "-24,648",
+              "-24,648",
+              "-16,332",
+              "-25,041",
+              "-3,095",
+              "-7,069"
+            ],
+            [
+              "Free Cash FlowFree Cash Flow Growth",
+              "-242,717",
+              "-242,717",
+              "-131,579",
+              "241,866",
+              "-100,174",
+              "324,336"
+            ],
+            [
+              "Free Cash Flow Growth",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Dec '25Dec 31, 2025",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Profit Margin",
+              "18.21%",
+              "18.21%",
+              "19.38%",
+              "10.60%",
+              "11.17%",
+              "4.92%"
+            ],
+            [
+              "FCF Margin",
+              "-58.93%",
+              "-58.93%",
+              "-35.38%",
+              "89.22%",
+              "-37.97%",
+              "171.24%"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "Period Ending",
+            "Aug '26Aug 13, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022"
+          ],
+          "rows": [
+            [
+              "Dividend Per ShareDividend Per Share Growth",
+              "21.810",
+              "21.810",
+              "20.090",
+              "9.100",
+              "8.190"
+            ],
+            [
+              "Dividend Per Share Growth",
+              "0%",
+              "8.56%",
+              "120.77%",
+              "11.11%",
+              "-"
+            ],
+            [
+              "Dividend Yield",
+              "6.47%",
+              "7.75%",
+              "9.55%",
+              "4.51%",
+              "1.73%"
+            ]
+          ]
+        },
+        {
+          "table_index": 6,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Aug '26Aug 13, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "PE Ratio",
+              "3.36",
+              "3.00",
+              "2.34",
+              "5.86",
+              "13.78",
+              "46.60"
+            ],
+            [
+              "Forward PE",
+              "-",
+              "2.34",
+              "2.34",
+              "2.46",
+              "6.75",
+              "10.91"
+            ],
+            [
+              "P/FCF Ratio",
+              "-",
+              "-",
+              "-",
+              "0.70",
+              "-",
+              "1.34"
+            ],
+            [
+              "PS Ratio",
+              "0.61",
+              "0.55",
+              "0.45",
+              "0.62",
+              "1.54",
+              "2.29"
+            ]
+          ]
+        }
+      ]
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/ugse/DFCU/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/ugse/DFCU/cash-flow-statement/"
+    },
+    "ratios": {
+      "url": "https://stockanalysis.com/quote/ugse/DFCU/financials/ratios/",
+      "section": "ratios",
+      "scraped_at": "2026-08-14T01:05:56.256482",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Aug '26Aug 11, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Market Capitalization",
+              "252,125",
+              "225,191",
+              "168,332",
+              "168,332",
+              "406,242",
+              "433,924"
+            ],
+            [
+              "Market Cap Growth",
+              "31.64%",
+              "33.78%",
+              "0%",
+              "-58.56%",
+              "-6.38%",
+              "-7.15%"
+            ],
+            [
+              "Last Close Price",
+              "337.00",
+              "281.52",
+              "210.44",
+              "201.93",
+              "472.20",
+              "504.38"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Aug '26Aug 11, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "PE Ratio",
+              "3.36",
+              "3.00",
+              "2.34",
+              "5.86",
+              "13.78",
+              "46.60"
+            ],
+            [
+              "PS Ratio",
+              "0.61",
+              "0.55",
+              "0.45",
+              "0.62",
+              "1.54",
+              "2.29"
+            ],
+            [
+              "PB Ratio",
+              "0.33",
+              "0.29",
+              "0.24",
+              "0.26",
+              "0.64",
+              "0.73"
+            ],
+            [
+              "P/FCF Ratio",
+              "-",
+              "-",
+              "-",
+              "0.70",
+              "-",
+              "1.34"
+            ],
+            [
+              "P/OCF Ratio",
+              "-",
+              "-",
+              "-",
+              "0.63",
+              "-",
+              "1.31"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Aug '26Aug 11, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Debt / Equity Ratio",
+              "0.20",
+              "0.20",
+              "0.25",
+              "0.17",
+              "0.24",
+              "0.37"
+            ],
+            [
+              "Debt / FCF Ratio",
+              "-",
+              "-",
+              "-",
+              "0.46",
+              "-",
+              "0.68"
+            ],
+            [
+              "Net Debt / Equity Ratio",
+              "-0.61",
+              "-0.61",
+              "-0.44",
+              "-0.75",
+              "-0.59",
+              "-0.55"
+            ],
+            [
+              "Net Debt / FCF Ratio",
+              "1.93",
+              "1.93",
+              "2.38",
+              "-1.99",
+              "3.70",
+              "-1.01"
+            ],
+            [
+              "Return on Equity (ROE)",
+              "10.19%",
+              "10.19%",
+              "10.69%",
+              "4.50%",
+              "4.81%",
+              "1.57%"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "2.10%",
+              "2.10%",
+              "2.19%",
+              "0.90%",
+              "0.92%",
+              "0.28%"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Aug '26Aug 11, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Earnings Yield",
+              "29.74%",
+              "33.30%",
+              "42.82%",
+              "17.06%",
+              "7.26%",
+              "2.15%"
+            ],
+            [
+              "FCF Yield",
+              "-96.27%",
+              "-107.78%",
+              "-78.17%",
+              "143.68%",
+              "-24.66%",
+              "74.74%"
+            ],
+            [
+              "Dividend Yield",
+              "6.47%",
+              "7.75%",
+              "9.55%",
+              "4.51%",
+              "1.73%",
+              "-"
+            ],
+            [
+              "Payout Ratio",
+              "20.04%",
+              "20.04%",
+              "9.44%",
+              "21.34%",
+              "-",
+              "139.60%"
+            ],
+            [
+              "Total Shareholder Return",
+              "6.47%",
+              "7.75%",
+              "9.55%",
+              "4.51%",
+              "1.73%",
+              "-"
+            ]
+          ]
+        }
+      ]
+    },
+    "statistics": {
+      "url": "https://stockanalysis.com/quote/ugse/DFCU/statistics/",
+      "section": "statistics",
+      "scraped_at": "2026-08-14T01:06:02.067227",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [],
+          "rows": [
+            [
+              "Market Cap",
+              "252.12B"
+            ],
+            [
+              "Enterprise Value",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [],
+          "rows": [
+            [
+              "Earnings Date",
+              "Sep 4, 2026"
+            ],
+            [
+              "Ex-Dividend Date",
+              "Aug 5, 2026"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [],
+          "rows": [
+            [
+              "Current Share Class",
+              "748.14M"
+            ],
+            [
+              "Shares Outstanding",
+              "748.14M"
+            ],
+            [
+              "Shares Change (YoY)",
+              "n/a"
+            ],
+            [
+              "Shares Change (QoQ)",
+              "+0.00%"
+            ],
+            [
+              "Owned by Insiders (%)",
+              "0.75%"
+            ],
+            [
+              "Owned by Institutions (%)",
+              "22.70%"
+            ],
+            [
+              "Float",
+              "228.76M"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [],
+          "rows": [
+            [
+              "PE Ratio",
+              "3.36"
+            ],
+            [
+              "Forward PE",
+              "n/a"
+            ],
+            [
+              "PS Ratio",
+              "0.61"
+            ],
+            [
+              "PB Ratio",
+              "0.33"
+            ],
+            [
+              "P/TBV Ratio",
+              "0.35"
+            ],
+            [
+              "P/FCF Ratio",
+              "n/a"
+            ],
+            [
+              "P/OCF Ratio",
+              "n/a"
+            ],
+            [
+              "PEG Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [],
+          "rows": [
+            [
+              "EV / Earnings",
+              "n/a"
+            ],
+            [
+              "EV / Sales",
+              "n/a"
+            ],
+            [
+              "EV / EBITDA",
+              "n/a"
+            ],
+            [
+              "EV / EBIT",
+              "n/a"
+            ],
+            [
+              "EV / FCF",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [],
+          "rows": [
+            [
+              "Current Ratio",
+              "n/a"
+            ],
+            [
+              "Quick Ratio",
+              "n/a"
+            ],
+            [
+              "Debt / Equity",
+              "n/a"
+            ],
+            [
+              "Debt / EBITDA",
+              "n/a"
+            ],
+            [
+              "Debt / FCF",
+              "-0.63"
+            ],
+            [
+              "Interest Coverage",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 6,
+          "headers": [],
+          "rows": [
+            [
+              "Return on Equity (ROE)",
+              "10.19%"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "2.10%"
+            ],
+            [
+              "Return on Invested Capital (ROIC)",
+              "n/a"
+            ],
+            [
+              "Return on Capital Employed (ROCE)",
+              "n/a"
+            ],
+            [
+              "Weighted Average Cost of Capital (WACC)",
+              "3.30%"
+            ],
+            [
+              "Revenue Per Employee",
+              "321.03M"
+            ],
+            [
+              "Profits Per Employee",
+              "58.45M"
+            ],
+            [
+              "Employee Count",
+              "1,283"
+            ],
+            [
+              "Asset Turnover",
+              "n/a"
+            ],
+            [
+              "Inventory Turnover",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 7,
+          "headers": [],
+          "rows": [
+            [
+              "Income Tax",
+              "4.88B"
+            ],
+            [
+              "Effective Tax Rate",
+              "6.11%"
+            ]
+          ]
+        },
+        {
+          "table_index": 8,
+          "headers": [],
+          "rows": [
+            [
+              "Beta (5Y)",
+              "0.19"
+            ],
+            [
+              "52-Week Price Change",
+              "+31.64%"
+            ],
+            [
+              "50-Day Moving Average",
+              "335.14"
+            ],
+            [
+              "200-Day Moving Average",
+              "313.42"
+            ],
+            [
+              "Relative Strength Index (RSI)",
+              "99.96"
+            ],
+            [
+              "Average Volume (20 Days)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 9,
+          "headers": [],
+          "rows": [
+            [
+              "Short Interest",
+              "n/a"
+            ],
+            [
+              "Short Previous Month",
+              "n/a"
+            ],
+            [
+              "Short % of Shares Out",
+              "n/a"
+            ],
+            [
+              "Short % of Float",
+              "n/a"
+            ],
+            [
+              "Short Ratio (days to cover)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 10,
+          "headers": [],
+          "rows": [
+            [
+              "Revenue",
+              "411.88B"
+            ],
+            [
+              "Gross Profit",
+              "411.88B"
+            ],
+            [
+              "Operating Income",
+              "79.88B"
+            ],
+            [
+              "Pretax Income",
+              "79.88B"
+            ],
+            [
+              "Net Income",
+              "74.99B"
+            ],
+            [
+              "EBITDA",
+              "n/a"
+            ],
+            [
+              "EBIT",
+              "n/a"
+            ],
+            [
+              "Earnings Per Share (EPS)",
+              "100.24"
+            ]
+          ]
+        },
+        {
+          "table_index": 11,
+          "headers": [],
+          "rows": [
+            [
+              "Cash & Cash Equivalents",
+              "619.86B"
+            ],
+            [
+              "Total Debt",
+              "152.18B"
+            ],
+            [
+              "Net Cash",
+              "467.68B"
+            ],
+            [
+              "Net Cash Per Share",
+              "625.12"
+            ],
+            [
+              "Equity (Book Value)",
+              "767.84B"
+            ],
+            [
+              "Book Value Per Share",
+              "1,026.32"
+            ],
+            [
+              "Working Capital",
+              "-1,939.93B"
+            ]
+          ]
+        },
+        {
+          "table_index": 12,
+          "headers": [],
+          "rows": [
+            [
+              "Operating Cash Flow",
+              "-218.07B"
+            ],
+            [
+              "Capital Expenditures",
+              "-24.65B"
+            ],
+            [
+              "Depreciation & Amortization",
+              "n/a"
+            ],
+            [
+              "Net Borrowing",
+              "-31.14B"
+            ],
+            [
+              "Free Cash Flow",
+              "-242.72B"
+            ],
+            [
+              "FCF Per Share",
+              "-324.43"
+            ]
+          ]
+        },
+        {
+          "table_index": 13,
+          "headers": [],
+          "rows": [
+            [
+              "Gross Margin",
+              "n/a"
+            ],
+            [
+              "Operating Margin",
+              "19.39%"
+            ],
+            [
+              "Pretax Margin",
+              "19.39%"
+            ],
+            [
+              "Profit Margin",
+              "18.21%"
+            ],
+            [
+              "EBITDA Margin",
+              "n/a"
+            ],
+            [
+              "EBIT Margin",
+              "n/a"
+            ],
+            [
+              "FCF Margin",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 14,
+          "headers": [],
+          "rows": [
+            [
+              "Dividend Per Share",
+              "21.81"
+            ],
+            [
+              "Dividend Yield",
+              "6.47%"
+            ],
+            [
+              "Dividend Growth (YoY)",
+              "n/a"
+            ],
+            [
+              "Years of Dividend Growth",
+              "1"
+            ],
+            [
+              "Payout Ratio",
+              "20.04%"
+            ],
+            [
+              "Buyback Yield",
+              "n/a"
+            ],
+            [
+              "Shareholder Yield",
+              "6.47%"
+            ],
+            [
+              "Earnings Yield",
+              "29.74%"
+            ],
+            [
+              "FCF Yield",
+              "-96.27%"
+            ]
+          ]
+        },
+        {
+          "table_index": 15,
+          "headers": [],
+          "rows": [
+            [
+              "Lynch Fair Value",
+              "Upgrade"
+            ],
+            [
+              "Lynch Upside",
+              "Upgrade"
+            ],
+            [
+              "Graham Number",
+              "Upgrade"
+            ],
+            [
+              "Graham Upside",
+              "Upgrade"
+            ]
+          ]
+        },
+        {
+          "table_index": 16,
+          "headers": [],
+          "rows": [
+            [
+              "Last Split Date",
+              "Jun 2, 2014"
+            ],
+            [
+              "Split Type",
+              "Forward"
+            ],
+            [
+              "Split Ratio",
+              "2"
+            ]
+          ]
+        },
+        {
+          "table_index": 17,
+          "headers": [],
+          "rows": [
+            [
+              "Altman Z-Score",
+              "n/a"
+            ],
+            [
+              "Piotroski F-Score",
+              "2"
+            ]
+          ]
+        }
+      ]
+    },
+    "market_cap": {
+      "url": "https://stockanalysis.com/quote/ugse/DFCU/market-cap/",
+      "section": "market_cap",
+      "scraped_at": "2026-08-14T01:06:07.174851",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Market Cap",
+            "% Change"
+          ],
+          "rows": [
+            [
+              "Aug 13, 2026",
+              "252.12B",
+              "11.96%"
+            ],
+            [
+              "Dec 31, 2025",
+              "225.19B",
+              "33.78%"
+            ],
+            [
+              "Dec 31, 2024",
+              "168.33B",
+              "-"
+            ],
+            [
+              "Dec 29, 2023",
+              "168.33B",
+              "-58.56%"
+            ],
+            [
+              "Dec 30, 2022",
+              "406.24B",
+              "-6.38%"
+            ],
+            [
+              "Dec 30, 2021",
+              "433.92B",
+              "-7.15%"
+            ],
+            [
+              "Dec 31, 2020",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 21, 2017",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 30, 2016",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Company",
+            "Market Cap"
+          ],
+          "rows": [
+            [
+              "MTN Uganda",
+              "9.74T"
+            ],
+            [
+              "Stanbic Uganda Holdings",
+              "4.81T"
+            ],
+            [
+              "Bank of Baroda (Uganda)",
+              "900.00B"
+            ],
+            [
+              "Quality Chemical Industries",
+              "584.31B"
+            ],
+            [
+              "British American Tobacco Uganda",
+              "559.51B"
+            ],
+            [
+              "Umeme",
+              "102.30B"
+            ],
+            [
+              "NIC Holdings",
+              "18.69B"
+            ],
+            [
+              "New Vision Printing and Publishing Company",
+              "11.40B"
+            ]
+          ]
+        }
+      ]
+    },
+    "revenue": {
+      "url": "https://stockanalysis.com/quote/ugse/DFCU/revenue/",
+      "section": "revenue",
+      "scraped_at": "2026-08-14T01:06:14.050171",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year End",
+            "Revenue",
+            "Change",
+            "Growth"
+          ],
+          "rows": [
+            [
+              "Dec 31, 2025",
+              "411.88B",
+              "39.95B",
+              "10.74%"
+            ],
+            [
+              "Dec 31, 2024",
+              "371.93B",
+              "100.85B",
+              "37.20%"
+            ],
+            [
+              "Dec 31, 2023",
+              "271.08B",
+              "7.29B",
+              "2.76%"
+            ],
+            [
+              "Dec 31, 2022",
+              "263.79B",
+              "74.39B",
+              "39.27%"
+            ],
+            [
+              "Dec 31, 2021",
+              "189.41B",
+              "-33.72B",
+              "-15.11%"
+            ],
+            [
+              "Dec 31, 2020",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2019",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2018",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2017",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2016",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Company Name",
+            "Revenue"
+          ],
+          "rows": [
+            [
+              "MTN Uganda",
+              "3.67T"
+            ],
+            [
+              "Stanbic Uganda Holdings",
+              "1.42T"
+            ],
+            [
+              "Umeme",
+              "532.07B"
+            ],
+            [
+              "Quality Chemical Industries",
+              "290.49B"
+            ],
+            [
+              "Bank of Baroda (Uganda)",
+              "255.70B"
+            ],
+            [
+              "New Vision Printing and Publishing Company",
+              "78.68B"
+            ],
+            [
+              "NIC Holdings",
+              "38.55B"
+            ],
+            [
+              "British American Tobacco Uganda",
+              "36.26B"
+            ]
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "url": "https://stockanalysis.com/quote/ugse/DFCU/company/",
+      "scraped_at": "2026-08-14T01:06:18.840879",
+      "description": "dfcu Limited, through its subsidiary dfcu Bank Limited, provides commercial banking products and services in Uganda.",
+      "company_details": {
+        "Country": "Uganda",
+        "Founded": "1964",
+        "Industry": "Commercial Banks",
+        "Employees": "1,283",
+        "CEO": "Sophie Achak",
+        "Phone": "256 312 300 200",
+        "Website": "dfculimited.com",
+        "Ticker Symbol": "DFCU",
+        "Exchange": "Uganda Securities Exchange",
+        "Fiscal Year": "January - December",
+        "Reporting Currency": "UGX",
+        "SIC Code": "6020",
+        "Name": "Position",
+        "Sophie Achak": "Chief Executive Officer",
+        "Arafat Lwanga": "Chief Financial Officer"
+      }
+    },
+    "history": {
+      "error": "Failed to load history",
+      "url": "https://stockanalysis.com/quote/ugse/DFCU/history/"
+    }
+  },
+  "exchange_name": "Uganda Securities Exchange",
+  "country": "Uganda"
+}

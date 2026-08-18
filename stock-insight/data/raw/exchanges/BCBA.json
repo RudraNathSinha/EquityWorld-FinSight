@@ -1,0 +1,3789 @@
+[
+    {
+        "Symbol":"AAPL",
+        "Company_Name":"Apple Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Consumer Electronics",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"AAPLD",
+        "Company_Name":"Apple Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Radio and Television Broadcasting and Communications Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"NVDA",
+        "Company_Name":"NVIDIA Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"GOGLD",
+        "Company_Name":"Alphabet Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"GOOGL",
+        "Company_Name":"Alphabet Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Internet Content & Information",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"MSFT",
+        "Company_Name":"Microsoft Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Software - Infrastructure",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"AMZN",
+        "Company_Name":"Amazon.com, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Internet Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"AMZND",
+        "Company_Name":"Amazon.com, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Catalog and Mail-Order Houses",
+        "Sector":null
+    },
+    {
+        "Symbol":"TSM",
+        "Company_Name":"Taiwan Semiconductor Manufacturing Company Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"AVGO",
+        "Company_Name":"Broadcom Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"AVGOD",
+        "Company_Name":"Broadcom Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"SPCX",
+        "Company_Name":"Unknown",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":null,
+        "Sector":null
+    },
+    {
+        "Symbol":"SPCXD",
+        "Company_Name":"Space Exploration Technologies Corp.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Communications Services, Not Elsewhere Classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"META",
+        "Company_Name":"Meta Platforms, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Internet Content & Information",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"TSLA",
+        "Company_Name":"Tesla, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Auto Manufacturers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"TSLAD",
+        "Company_Name":"Tesla, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Motor Vehicles and Passenger Car Bodies",
+        "Sector":null
+    },
+    {
+        "Symbol":"BRKB",
+        "Company_Name":"Berkshire Hathaway Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Insurance - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"LLY",
+        "Company_Name":"Eli Lilly and Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Drug Manufacturers - General",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"LLYD",
+        "Company_Name":"Eli Lilly and Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Pharmaceutical Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"MU",
+        "Company_Name":"Micron Technology, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"MUD",
+        "Company_Name":"Micron Technology, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"JPM",
+        "Company_Name":"JPMorgan Chase & Co.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"JPMD",
+        "Company_Name":"JPMorgan Chase & Co.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"WMT",
+        "Company_Name":"Walmart Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Discount Stores",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"AMD",
+        "Company_Name":"Advanced Micro Devices, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"AMDD",
+        "Company_Name":"Advanced Micro Devices, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"V",
+        "Company_Name":"Visa Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Financial - Credit Services",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"VD",
+        "Company_Name":"Visa Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Functions Related to Depository Banking, Not Elsewhere Classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"XOM",
+        "Company_Name":"ExxonMobil Holdings Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Oil & Gas Integrated",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"XOMD",
+        "Company_Name":"ExxonMobil Holdings Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Petroleum Refining",
+        "Sector":null
+    },
+    {
+        "Symbol":"ASML",
+        "Company_Name":"ASML Holding N.V.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Special Industry Machinery, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"ASMLD",
+        "Company_Name":"ASML Holding N.V.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Special Industry Machinery, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"JNJ",
+        "Company_Name":"Johnson & Johnson",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Drug Manufacturers - General",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"MA",
+        "Company_Name":"Mastercard Incorporated",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Financial - Credit Services",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"INTC",
+        "Company_Name":"Intel Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"ABBV",
+        "Company_Name":"AbbVie Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Drug Manufacturers - General",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"ABBVD",
+        "Company_Name":"AbbVie Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Biological Products, Except Diagnostic Substances",
+        "Sector":null
+    },
+    {
+        "Symbol":"CSCO",
+        "Company_Name":"Cisco Systems, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Communication Equipment",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"BA.C",
+        "Company_Name":"Bank of America Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"BA.CD",
+        "Company_Name":"Bank of America Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"COST",
+        "Company_Name":"Costco Wholesale Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Discount Stores",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"AMATD",
+        "Company_Name":"Applied Materials, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Special Industry Machinery, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"UNH",
+        "Company_Name":"UnitedHealth Group Incorporated",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Medical - Healthcare Plans",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"UNHD",
+        "Company_Name":"UnitedHealth Group Incorporated",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Hospital and Medical Service Plans",
+        "Sector":null
+    },
+    {
+        "Symbol":"KO",
+        "Company_Name":"The Coca-Cola Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Beverages - Non-Alcoholic",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"CVX",
+        "Company_Name":"Chevron Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Oil & Gas Integrated",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"CAT",
+        "Company_Name":"Caterpillar Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Farm & Heavy Construction Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"CATD",
+        "Company_Name":"Caterpillar Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Construction Machinery and Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"LRCX",
+        "Company_Name":"Lam Research Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"GE",
+        "Company_Name":"General Electric Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Aerospace & Defense",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"ORCL",
+        "Company_Name":"Oracle Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"HSBC",
+        "Company_Name":"HSBC Holdings plc",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"AMAT",
+        "Company_Name":"Applied Materials, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Special Industry Machinery, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"PG",
+        "Company_Name":"The Procter & Gamble Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Household & Personal Products",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"HD",
+        "Company_Name":"The Home Depot, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Home Improvement Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"MRK",
+        "Company_Name":"Merck & Co., Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Drug Manufacturers - General",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"MRKD",
+        "Company_Name":"Merck & Co., Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Pharmaceutical Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"GS",
+        "Company_Name":"The Goldman Sachs Group, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Security Brokers, Dealers, and Flotation Companies",
+        "Sector":null
+    },
+    {
+        "Symbol":"GSD",
+        "Company_Name":"The Goldman Sachs Group, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Security Brokers, Dealers, and Flotation Companies",
+        "Sector":null
+    },
+    {
+        "Symbol":"NFLX",
+        "Company_Name":"Netflix, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Video Tape Rental",
+        "Sector":null
+    },
+    {
+        "Symbol":"PM",
+        "Company_Name":"Philip Morris International Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Cigarettes",
+        "Sector":null
+    },
+    {
+        "Symbol":"NVS",
+        "Company_Name":"Novartis AG",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Pharmaceutical Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"PLTR",
+        "Company_Name":"Palantir Technologies Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Software - Infrastructure",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"RTX",
+        "Company_Name":"RTX Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Aerospace & Defense",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"PANW",
+        "Company_Name":"Palo Alto Networks, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"PANWD",
+        "Company_Name":"Palo Alto Networks, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"BABA",
+        "Company_Name":"Alibaba Group Holding Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Internet Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"BABAD",
+        "Company_Name":"Alibaba Group Holding Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"AZN",
+        "Company_Name":"AstraZeneca PLC",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Pharmaceutical Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"AZND",
+        "Company_Name":"AstraZeneca PLC",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Pharmaceutical Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"WFC",
+        "Company_Name":"Wells Fargo & Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"WFCD",
+        "Company_Name":"Wells Fargo & Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"ARM",
+        "Company_Name":"Arm Holdings plc",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"TXN",
+        "Company_Name":"Texas Instruments Incorporated",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"MUFG",
+        "Company_Name":"Mitsubishi UFJ Financial Group, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"SHEL",
+        "Company_Name":"Shell plc",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Petroleum Refining",
+        "Sector":null
+    },
+    {
+        "Symbol":"TM",
+        "Company_Name":"Toyota Motor Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Auto Manufacturers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"AXP",
+        "Company_Name":"American Express Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Credit Services",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"AXPD",
+        "Company_Name":"American Express Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Personal Credit Institutions",
+        "Sector":null
+    },
+    {
+        "Symbol":"NVO",
+        "Company_Name":"Novo Nordisk A\/S",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Pharmaceutical Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"NVOD",
+        "Company_Name":"Novo Nordisk A\/S",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Pharmaceutical Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"C",
+        "Company_Name":"Citigroup Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Finance services",
+        "Sector":null
+    },
+    {
+        "Symbol":"ANET",
+        "Company_Name":"Arista Networks, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Communications Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"ANETD",
+        "Company_Name":"Arista Networks, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Communications Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"TMO",
+        "Company_Name":"Thermo Fisher Scientific Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Laboratory Analytical Instruments",
+        "Sector":null
+    },
+    {
+        "Symbol":"BHP",
+        "Company_Name":"BHP Group Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"AMGN",
+        "Company_Name":"Amgen Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Drug Manufacturers - General",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"AMGND",
+        "Company_Name":"Amgen Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Biological Products, Except Diagnostic Substances",
+        "Sector":null
+    },
+    {
+        "Symbol":"IBM",
+        "Company_Name":"International Business Machines Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Information Technology Services",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"IBMD",
+        "Company_Name":"International Business Machines Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"SAP",
+        "Company_Name":"SAP SE",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"SAPD",
+        "Company_Name":"SAP SE",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"SAN",
+        "Company_Name":"Banco Santander, S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"TTE",
+        "Company_Name":"TotalEnergies SE",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Petroleum Refining",
+        "Sector":null
+    },
+    {
+        "Symbol":"VZ",
+        "Company_Name":"Verizon Communications Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Telecom Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"PEP",
+        "Company_Name":"PepsiCo, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Beverages - Non-Alcoholic",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"MCD",
+        "Company_Name":"McDonald's Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Restaurants",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"SNDK",
+        "Company_Name":"Sandisk Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Storage Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"CRWD",
+        "Company_Name":"CrowdStrike Holdings, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"TMUS",
+        "Company_Name":"T-Mobile US, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Radiotelephone Communications",
+        "Sector":null
+    },
+    {
+        "Symbol":"NEE",
+        "Company_Name":"NextEra Energy, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Electric Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"NEED",
+        "Company_Name":"NextEra Energy, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Electric Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"ABT",
+        "Company_Name":"Abbott Laboratories",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Electromedical and Electrotherapeutic Apparatus",
+        "Sector":null
+    },
+    {
+        "Symbol":"ABTD",
+        "Company_Name":"Abbott Laboratories",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Electromedical and Electrotherapeutic Apparatus",
+        "Sector":null
+    },
+    {
+        "Symbol":"ADI",
+        "Company_Name":"Analog Devices, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"ADID",
+        "Company_Name":"Analog Devices, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"TJX",
+        "Company_Name":"The TJX Companies, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Family Clothing Stores",
+        "Sector":null
+    },
+    {
+        "Symbol":"BA",
+        "Company_Name":"The Boeing Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Aerospace & Defense",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"UNP",
+        "Company_Name":"Union Pacific Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Railroads, Line-Haul Operating",
+        "Sector":null
+    },
+    {
+        "Symbol":"BAD",
+        "Company_Name":"The Boeing Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Aircraft",
+        "Sector":null
+    },
+    {
+        "Symbol":"DISN",
+        "Company_Name":"The Walt Disney Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Entertainment",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"DISND",
+        "Company_Name":"The Walt Disney Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Diversified Multi-Media",
+        "Sector":null
+    },
+    {
+        "Symbol":"RIO",
+        "Company_Name":"Rio Tinto Group",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"GILD",
+        "Company_Name":"Gilead Sciences, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Biological Products, Except Diagnostic Substances",
+        "Sector":null
+    },
+    {
+        "Symbol":"GILDD",
+        "Company_Name":"Gilead Sciences, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Biological Products, Except Diagnostic Substances",
+        "Sector":null
+    },
+    {
+        "Symbol":"QCOM",
+        "Company_Name":"QUALCOMM Incorporated",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"DE",
+        "Company_Name":"Deere & Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Farm Machinery and Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"MRVL",
+        "Company_Name":"Marvell Technology, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"SHOP",
+        "Company_Name":"Shopify Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"T",
+        "Company_Name":"AT&T Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Telecom Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"TD",
+        "Company_Name":"AT&T Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Radiotelephone Communications",
+        "Sector":null
+    },
+    {
+        "Symbol":"SCCO",
+        "Company_Name":"Southern Copper Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Metal Mining",
+        "Sector":null
+    },
+    {
+        "Symbol":"BBV",
+        "Company_Name":"Banco Bilbao Vizcaya Argentaria, S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"BBVD",
+        "Company_Name":"Banco Bilbao Vizcaya Argentaria, S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"BKNG",
+        "Company_Name":"Booking Holdings Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Transportation Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"CRM",
+        "Company_Name":"Salesforce, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"COP",
+        "Company_Name":"ConocoPhillips",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Crude Petroleum and Natural Gas",
+        "Sector":null
+    },
+    {
+        "Symbol":"UBER",
+        "Company_Name":"Uber Technologies, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Local and Suburban Transit and Interurban Highway Passenger Transportation",
+        "Sector":null
+    },
+    {
+        "Symbol":"UBERD",
+        "Company_Name":"Uber Technologies, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Local and Suburban Transit and Interurban Highway Passenger Transportation",
+        "Sector":null
+    },
+    {
+        "Symbol":"PFE",
+        "Company_Name":"Pfizer Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Drug Manufacturers - General",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"UL",
+        "Company_Name":"Unilever PLC",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Soap, Detergents, And Cleaning Preparations; Perfumes, Cosmetics, and Other Toilet Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"SONY",
+        "Company_Name":"Sony Group Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Consumer Electronics",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"DHR",
+        "Company_Name":"Danaher Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Laboratory Analytical Instruments",
+        "Sector":null
+    },
+    {
+        "Symbol":"CVSD",
+        "Company_Name":"CVS Health Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Health Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"CVS",
+        "Company_Name":"CVS Health Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Health Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"LMT",
+        "Company_Name":"Lockheed Martin Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Aerospace & Defense",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"LMTD",
+        "Company_Name":"Lockheed Martin Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Guided Missiles And Space Vehicles And Parts",
+        "Sector":null
+    },
+    {
+        "Symbol":"BMY",
+        "Company_Name":"Bristol-Myers Squibb Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Pharmaceutical Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"PDDD",
+        "Company_Name":"PDD Holdings Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Nonstore Retailers",
+        "Sector":null
+    },
+    {
+        "Symbol":"ISRG",
+        "Company_Name":"Intuitive Surgical, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Electromedical and Electrotherapeutic Apparatus",
+        "Sector":null
+    },
+    {
+        "Symbol":"PDD",
+        "Company_Name":"PDD Holdings Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Nonstore Retailers",
+        "Sector":null
+    },
+    {
+        "Symbol":"SPGI",
+        "Company_Name":"S&P Global Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Financial Data & Stock Exchanges",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"VRTX",
+        "Company_Name":"Vertex Pharmaceuticals Incorporated",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Biological Products, Except Diagnostic Substances",
+        "Sector":null
+    },
+    {
+        "Symbol":"VRTXD",
+        "Company_Name":"Vertex Pharmaceuticals Incorporated",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Biological Products, Except Diagnostic Substances",
+        "Sector":null
+    },
+    {
+        "Symbol":"HDB",
+        "Company_Name":"HDFC Bank Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"SBUX",
+        "Company_Name":"Starbucks Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Eating Places",
+        "Sector":null
+    },
+    {
+        "Symbol":"MFG",
+        "Company_Name":"Mizuho Financial Group, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"PBR",
+        "Company_Name":"PetrÃ³leo Brasileiro S.A. - Petrobras",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Oil & Gas Integrated",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"PBRD",
+        "Company_Name":"PetrÃ³leo Brasileiro S.A. - Petrobras",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Petroleum Refining",
+        "Sector":null
+    },
+    {
+        "Symbol":"PETR3",
+        "Company_Name":"PetrÃ³leo Brasileiro S.A. - Petrobras",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Oil & Gas Integrated",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"GLW",
+        "Company_Name":"Corning Incorporated",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Drawing and Insulating of Nonferrous Wire",
+        "Sector":null
+    },
+    {
+        "Symbol":"NOW",
+        "Company_Name":"ServiceNow, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"NOWD",
+        "Company_Name":"ServiceNow, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"MO",
+        "Company_Name":"Altria Group, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Tobacco",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"BP",
+        "Company_Name":"BP p.l.c.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Petroleum Refining",
+        "Sector":null
+    },
+    {
+        "Symbol":"HWM",
+        "Company_Name":"Howmet Aerospace Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Aircraft Parts and Auxiliary Equipment, Not Elsewhere Classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"MDT",
+        "Company_Name":"Medtronic plc",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Electromedical and Electrotherapeutic Apparatus",
+        "Sector":null
+    },
+    {
+        "Symbol":"IBN",
+        "Company_Name":"ICICI Bank Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"SPOT",
+        "Company_Name":"Spotify Technology S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"SPOTD",
+        "Company_Name":"Spotify Technology S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"BNY",
+        "Company_Name":"The Bank of New York Mellon Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"ADP",
+        "Company_Name":"Automatic Data Processing, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Processing and Data Preparation and Processing Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"ADPD",
+        "Company_Name":"Automatic Data Processing, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Processing and Data Preparation and Processing Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"GSK",
+        "Company_Name":"GSK plc",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Pharmaceutical Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"SNOW",
+        "Company_Name":"Snowflake Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"BX",
+        "Company_Name":"Blackstone Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Investment Advice",
+        "Sector":null
+    },
+    {
+        "Symbol":"BXD",
+        "Company_Name":"Blackstone Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Investment Advice",
+        "Sector":null
+    },
+    {
+        "Symbol":"NEM",
+        "Company_Name":"Newmont Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"ACN",
+        "Company_Name":"Accenture plc",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Information Technology Services",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"ING",
+        "Company_Name":"ING Groep N.V.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"ADBE",
+        "Company_Name":"Adobe Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"ADBED",
+        "Company_Name":"Adobe Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"USB",
+        "Company_Name":"U.S. Bancorp",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"NEMD",
+        "Company_Name":"Newmont Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Gold And Silver Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"ITUB",
+        "Company_Name":"ItaÃº Unibanco Holding S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"ITUB3",
+        "Company_Name":"ItaÃº Unibanco Holding S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"ITUBD",
+        "Company_Name":"ItaÃº Unibanco Holding S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"MELI",
+        "Company_Name":"MercadoLibre, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Internet Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"EQNR",
+        "Company_Name":"Equinor ASA",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Petroleum Refining",
+        "Sector":null
+    },
+    {
+        "Symbol":"CEG",
+        "Company_Name":"Constellation Energy Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Electric Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"CEGD",
+        "Company_Name":"Constellation Energy Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Electric Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"BCS",
+        "Company_Name":"Barclays PLC",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"MRSH",
+        "Company_Name":"Marsh & McLennan Companies, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Insurance Agents, Brokers, and Service",
+        "Sector":null
+    },
+    {
+        "Symbol":"FCX",
+        "Company_Name":"Freeport-McMoRan Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Metal Mining",
+        "Sector":null
+    },
+    {
+        "Symbol":"MMM",
+        "Company_Name":"3M Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Conglomerates",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"MMMD",
+        "Company_Name":"3M Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Conglomerates",
+        "Sector":null
+    },
+    {
+        "Symbol":"ABNB",
+        "Company_Name":"Airbnb, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Hotels, Rooming Houses, Camps, and Other Lodging Places",
+        "Sector":null
+    },
+    {
+        "Symbol":"ABNBD",
+        "Company_Name":"Airbnb, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Hotels, Rooming Houses, Camps, and Other Lodging Places",
+        "Sector":null
+    },
+    {
+        "Symbol":"LYG",
+        "Company_Name":"Lloyds Banking Group plc",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"JCI",
+        "Company_Name":"Johnson Controls International plc",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Air-Conditioning and Warm Air Heating Equipment and Commercial and Industrial Refrigeration Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"PSX",
+        "Company_Name":"Phillips 66",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Petroleum Refining",
+        "Sector":null
+    },
+    {
+        "Symbol":"NTES",
+        "Company_Name":"NetEase, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"ROST",
+        "Company_Name":"Ross Stores, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Family Clothing Stores",
+        "Sector":null
+    },
+    {
+        "Symbol":"E",
+        "Company_Name":"Eni S.p.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Petroleum Refining",
+        "Sector":null
+    },
+    {
+        "Symbol":"MDLZ",
+        "Company_Name":"Mondelez International, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Confectioners",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"MDLZD",
+        "Company_Name":"Mondelez International, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Cookies and Crackers",
+        "Sector":null
+    },
+    {
+        "Symbol":"ECLD",
+        "Company_Name":"Ecolab Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Specialty Cleaning, Polishing, and Sanitation Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"NGG",
+        "Company_Name":"National Grid plc",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Utilities - Regulated Electric",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"ECL",
+        "Company_Name":"Ecolab Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Specialty Cleaning, Polishing, and Sanitation Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"TRVV",
+        "Company_Name":"The Travelers Companies, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Insurance - Property & Casualty",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"HOOD",
+        "Company_Name":"Robinhood Markets, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Security Brokers, Dealers, and Flotation Companies",
+        "Sector":null
+    },
+    {
+        "Symbol":"HOODD",
+        "Company_Name":"Robinhood Markets, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Security Brokers, Dealers, and Flotation Companies",
+        "Sector":null
+    },
+    {
+        "Symbol":"GM",
+        "Company_Name":"General Motors Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Motor Vehicles and Passenger Car Bodies",
+        "Sector":null
+    },
+    {
+        "Symbol":"HON",
+        "Company_Name":"Honeywell International Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Conglomerates",
+        "Sector":null
+    },
+    {
+        "Symbol":"HOND",
+        "Company_Name":"Honeywell International Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Conglomerates",
+        "Sector":null
+    },
+    {
+        "Symbol":"AEM",
+        "Company_Name":"Agnico Eagle Mines Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Gold And Silver Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"AEMD",
+        "Company_Name":"Agnico Eagle Mines Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Gold And Silver Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"RACE",
+        "Company_Name":"Ferrari N.V.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Motor Vehicles and Passenger Car Bodies",
+        "Sector":null
+    },
+    {
+        "Symbol":"AMX",
+        "Company_Name":"AmÃ©rica MÃ³vil, S.A.B. de C.V.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Telecommunications Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"AMXD",
+        "Company_Name":"AmÃ©rica MÃ³vil, S.A.B. de C.V.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Radiotelephone Communications",
+        "Sector":null
+    },
+    {
+        "Symbol":"CL",
+        "Company_Name":"Colgate-Palmolive Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Perfumes, Cosmetics, and Other Toilet Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"FDX",
+        "Company_Name":"FedEx Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Air Courier Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"FDXD",
+        "Company_Name":"FedEx Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Air Courier Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"SLB",
+        "Company_Name":"SLB N.V.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Oil and Gas Field Services, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"MSI",
+        "Company_Name":"Motorola Solutions, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Radio and Television Broadcasting and Communications Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"ORLY",
+        "Company_Name":"O'Reilly Automotive, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Auto and Home Supply Stores",
+        "Sector":null
+    },
+    {
+        "Symbol":"PCAR",
+        "Company_Name":"PACCAR Inc",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Farm & Heavy Construction Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"NU",
+        "Company_Name":"Nu Holdings Ltd.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"TGT",
+        "Company_Name":"Target Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Discount Stores",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"SE",
+        "Company_Name":"Sea Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Catalog and Mail-Order Houses",
+        "Sector":null
+    },
+    {
+        "Symbol":"VALE",
+        "Company_Name":"Vale S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"VALE3",
+        "Company_Name":"Vale S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Metal Mining",
+        "Sector":null
+    },
+    {
+        "Symbol":"B",
+        "Company_Name":"Barrick Mining Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Gold And Silver Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"NKE",
+        "Company_Name":"NIKE, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Footwear & Accessories",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"VALED",
+        "Company_Name":"Vale S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Metal Mining",
+        "Sector":null
+    },
+    {
+        "Symbol":"FD",
+        "Company_Name":"Ford Motor Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Motor Vehicles and Passenger Car Bodies",
+        "Sector":null
+    },
+    {
+        "Symbol":"O",
+        "Company_Name":"Realty Income Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Real Estate Investment Trusts",
+        "Sector":null
+    },
+    {
+        "Symbol":"OD",
+        "Company_Name":"Realty Income Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Real Estate Investment Trusts",
+        "Sector":null
+    },
+    {
+        "Symbol":"BKR",
+        "Company_Name":"Baker Hughes Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Oil and Gas Field Services, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"F",
+        "Company_Name":"Ford Motor Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Motor Vehicles and Passenger Car Bodies",
+        "Sector":null
+    },
+    {
+        "Symbol":"NUE",
+        "Company_Name":"Nucor Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Steel",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"DAL",
+        "Company_Name":"Delta Air Lines, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Air Transportation, Scheduled",
+        "Sector":null
+    },
+    {
+        "Symbol":"DALD",
+        "Company_Name":"Delta Air Lines, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Air Transportation, Scheduled",
+        "Sector":null
+    },
+    {
+        "Symbol":"GRMN",
+        "Company_Name":"Garmin Ltd.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Search, Detection, Navigation, Guidance, Aeronautical, and Nautical Systems and Instruments",
+        "Sector":null
+    },
+    {
+        "Symbol":"OXY",
+        "Company_Name":"Occidental Petroleum Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Crude Petroleum and Natural Gas",
+        "Sector":null
+    },
+    {
+        "Symbol":"OXYD",
+        "Company_Name":"Occidental Petroleum Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Crude Petroleum and Natural Gas",
+        "Sector":null
+    },
+    {
+        "Symbol":"CAH",
+        "Company_Name":"Cardinal Health, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Drugs, Drug Proprietaries, and Druggists' Sundries",
+        "Sector":null
+    },
+    {
+        "Symbol":"EA",
+        "Company_Name":"Electronic Arts Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"BPA11",
+        "Company_Name":"Banco BTG Pactual S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Security and Commodity Brokers, Dealers, Exchanges, and Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"ALAB",
+        "Company_Name":"Astera Labs, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"NOKA",
+        "Company_Name":"Nokia Oyj",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Radio and Television Broadcasting and Communications Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"EBAY",
+        "Company_Name":"eBay Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Catalog and Mail-Order Houses",
+        "Sector":null
+    },
+    {
+        "Symbol":"EBAYD",
+        "Company_Name":"eBay Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Catalog and Mail-Order Houses",
+        "Sector":null
+    },
+    {
+        "Symbol":"VST",
+        "Company_Name":"Vistra Corp.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Electric Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"XYZ",
+        "Company_Name":"Block, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Processing and Data Preparation and Processing Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"PYPL",
+        "Company_Name":"PayPal Holdings, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Business Services, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"DEO",
+        "Company_Name":"Diageo plc",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Beverages - Wineries & Distilleries",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"INFY",
+        "Company_Name":"Infosys Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"ABEV",
+        "Company_Name":"Ambev S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Beverages - Brewers",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"ABEVD",
+        "Company_Name":"Ambev S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Malt Beverages",
+        "Sector":null
+    },
+    {
+        "Symbol":"ABEV3",
+        "Company_Name":"Ambev S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Malt Beverages",
+        "Sector":null
+    },
+    {
+        "Symbol":"VSTD",
+        "Company_Name":"Vistra Corp.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Electric Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"NBIS",
+        "Company_Name":"Nebius Group N.V.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"NBISD",
+        "Company_Name":"Nebius Group N.V.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"JD",
+        "Company_Name":"JD.com, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Catalog and Mail-Order Houses",
+        "Sector":null
+    },
+    {
+        "Symbol":"COIN",
+        "Company_Name":"Coinbase Global, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Financial Data & Stock Exchanges",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"AIGD",
+        "Company_Name":"American International Group, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Fire, Marine, and Casualty Insurance",
+        "Sector":null
+    },
+    {
+        "Symbol":"KB",
+        "Company_Name":"KB Financial Group Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"AIG",
+        "Company_Name":"American International Group, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Fire, Marine, and Casualty Insurance",
+        "Sector":null
+    },
+    {
+        "Symbol":"SYY",
+        "Company_Name":"Sysco Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Groceries And Related Products",
+        "Sector":null
+    },
+    {
+        "Symbol":"CLS",
+        "Company_Name":"Celestica Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"CLSD",
+        "Company_Name":"Celestica Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"CRWV",
+        "Company_Name":"CoreWeave, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"CRWVD",
+        "Company_Name":"CoreWeave, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"UALD",
+        "Company_Name":"United Airlines Holdings, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Air Transportation, Scheduled",
+        "Sector":null
+    },
+    {
+        "Symbol":"UAL",
+        "Company_Name":"United Airlines Holdings, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Air Transportation, Scheduled",
+        "Sector":null
+    },
+    {
+        "Symbol":"HMC",
+        "Company_Name":"Honda Motor Co., Ltd.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Motor Vehicles and Passenger Car Bodies",
+        "Sector":null
+    },
+    {
+        "Symbol":"FMX",
+        "Company_Name":"Fomento EconÃ³mico Mexicano, S.A.B. de C.V.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Bottled and Canned Soft Drinks and Carbonated Waters",
+        "Sector":null
+    },
+    {
+        "Symbol":"WEGE3",
+        "Company_Name":"WEG S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Electrical Equipment & Parts",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"RKLB",
+        "Company_Name":"Rocket Lab Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Guided Missiles And Space Vehicles And Parts",
+        "Sector":null
+    },
+    {
+        "Symbol":"RKLBD",
+        "Company_Name":"Rocket Lab Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Guided Missiles And Space Vehicles And Parts",
+        "Sector":null
+    },
+    {
+        "Symbol":"CCJ",
+        "Company_Name":"Cameco Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Miscellaneous Metal Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"CCJD",
+        "Company_Name":"Cameco Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Miscellaneous Metal Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"CCLD",
+        "Company_Name":"Carnival Corporation Ltd.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Water Transportation",
+        "Sector":null
+    },
+    {
+        "Symbol":"CCL",
+        "Company_Name":"Carnival Corporation Ltd.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Water Transportation",
+        "Sector":null
+    },
+    {
+        "Symbol":"MSTR",
+        "Company_Name":"Strategy Inc",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"MSTRD",
+        "Company_Name":"Strategy Inc",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"VOD",
+        "Company_Name":"Vodafone Group Public Limited Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Telecom Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"KMB",
+        "Company_Name":"Kimberly-Clark Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Paper Mills",
+        "Sector":null
+    },
+    {
+        "Symbol":"BIDU",
+        "Company_Name":"Baidu, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Internet Content & Information",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"BIDUD",
+        "Company_Name":"Baidu, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"BBDC3",
+        "Company_Name":"Banco Bradesco S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"HSY",
+        "Company_Name":"The Hershey Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Food Confectioners",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"RBLXD",
+        "Company_Name":"Roblox Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"RBLX",
+        "Company_Name":"Roblox Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"FNMA",
+        "Company_Name":"Federal National Mortgage Association",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Federal and Federally-Sponsored Credit Agencies",
+        "Sector":null
+    },
+    {
+        "Symbol":"LVS",
+        "Company_Name":"Las Vegas Sands Corp.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Miscellaneous Amusement And Recreation",
+        "Sector":null
+    },
+    {
+        "Symbol":"ERIC",
+        "Company_Name":"Telefonaktiebolaget LM Ericsson (publ)",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Radio and Television Broadcasting and Communications Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"BIIB",
+        "Company_Name":"Biogen Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Biological Products, Except Diagnostic Substances",
+        "Sector":null
+    },
+    {
+        "Symbol":"TCOM",
+        "Company_Name":"Trip.com Group Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Transportation Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"GFI",
+        "Company_Name":"Gold Fields Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"TWLO",
+        "Company_Name":"Twilio Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"FISV",
+        "Company_Name":"Fiserv, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Business Services, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"TEN",
+        "Company_Name":"Tenaris S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Steel Pipe and Tubes",
+        "Sector":null
+    },
+    {
+        "Symbol":"TEND",
+        "Company_Name":"Tenaris S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Steel Pipe and Tubes",
+        "Sector":null
+    },
+    {
+        "Symbol":"KGC",
+        "Company_Name":"Kinross Gold Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Gold And Silver Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"NMR",
+        "Company_Name":"Nomura Holdings, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Security Brokers, Dealers, and Flotation Companies",
+        "Sector":null
+    },
+    {
+        "Symbol":"ZM",
+        "Company_Name":"Zoom Communications, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"TEAMD",
+        "Company_Name":"Atlassian Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"HAL",
+        "Company_Name":"Halliburton Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"HALD",
+        "Company_Name":"Halliburton Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Oil and Gas Field Services, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"VRSN",
+        "Company_Name":"VeriSign, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"PHG",
+        "Company_Name":"Koninklijke Philips N.V.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Electromedical and Electrotherapeutic Apparatus",
+        "Sector":null
+    },
+    {
+        "Symbol":"TEAM",
+        "Company_Name":"Atlassian Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"HPQ",
+        "Company_Name":"HP Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer And Office Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"BBAS3",
+        "Company_Name":"Banco do Brasil S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"MRNA",
+        "Company_Name":"Moderna, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Biological Products, Except Diagnostic Substances",
+        "Sector":null
+    },
+    {
+        "Symbol":"KOFM",
+        "Company_Name":"Coca-Cola FEMSA, S.A.B. de C.V.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Bottled and Canned Soft Drinks and Carbonated Waters",
+        "Sector":null
+    },
+    {
+        "Symbol":"IP",
+        "Company_Name":"International Paper Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Paperboard Mills",
+        "Sector":null
+    },
+    {
+        "Symbol":"FSLR",
+        "Company_Name":"First Solar, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"DOW",
+        "Company_Name":"Dow Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Plastics Materials, Synthetic Resins, and Nonvulcanizable Elastomers",
+        "Sector":null
+    },
+    {
+        "Symbol":"ROKU",
+        "Company_Name":"Roku, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Cable and Other Pay Television Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"YPFD",
+        "Company_Name":"YPF Sociedad AnÃ³nima",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Oil & Gas Integrated",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"YPFDD",
+        "Company_Name":"YPF Sociedad AnÃ³nima",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Petroleum Refining",
+        "Sector":null
+    },
+    {
+        "Symbol":"SNA",
+        "Company_Name":"Snap-on Incorporated",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Cutlery, Handtools, And General Hardware",
+        "Sector":null
+    },
+    {
+        "Symbol":"EFX",
+        "Company_Name":"Equifax Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Credit Reporting Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"VIV",
+        "Company_Name":"TelefÃ´nica Brasil S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Telephone Communications, Except Radiotelephone",
+        "Sector":null
+    },
+    {
+        "Symbol":"VIVT3",
+        "Company_Name":"TelefÃ´nica Brasil S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Telephone Communications, Except Radiotelephone",
+        "Sector":null
+    },
+    {
+        "Symbol":"IFF",
+        "Company_Name":"International Flavors & Fragrances Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Industrial Organic Chemicals",
+        "Sector":null
+    },
+    {
+        "Symbol":"BNG",
+        "Company_Name":"Bunge Global SA",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Grain Mill Products",
+        "Sector":null
+    },
+    {
+        "Symbol":"BNGD",
+        "Company_Name":"Bunge Global SA",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Grain Mill Products",
+        "Sector":null
+    },
+    {
+        "Symbol":"SBS",
+        "Company_Name":"Companhia de Saneamento BÃ¡sico do Estado de SÃ£o Paulo - SABESP",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Water Supply",
+        "Sector":null
+    },
+    {
+        "Symbol":"SBSP3",
+        "Company_Name":"Companhia de Saneamento BÃ¡sico do Estado de SÃ£o Paulo - SABESP",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Water Supply",
+        "Sector":null
+    },
+    {
+        "Symbol":"DD",
+        "Company_Name":"DuPont de Nemours, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Agricultural Inputs",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"DDD",
+        "Company_Name":"DuPont de Nemours, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Plastics Materials And Synthetic Resins, Synthetic Rubber, Cellulosic And Other Manmade Fibers, Except Glass",
+        "Sector":null
+    },
+    {
+        "Symbol":"BSBR",
+        "Company_Name":"Banco Santander (Brasil) S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"PAAS",
+        "Company_Name":"Pan American Silver Corp.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Other Precious Metals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"FMCC",
+        "Company_Name":"Federal Home Loan Mortgage Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Federal and Federally-Sponsored Credit Agencies",
+        "Sector":null
+    },
+    {
+        "Symbol":"ASTS",
+        "Company_Name":"AST SpaceMobile, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Communications Services, Not Elsewhere Classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"ASTSD",
+        "Company_Name":"AST SpaceMobile, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Communications Services, Not Elsewhere Classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"CX",
+        "Company_Name":"CEMEX, S.A.B. de C.V.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Cement, Hydraulic",
+        "Sector":null
+    },
+    {
+        "Symbol":"STLA",
+        "Company_Name":"Stellantis N.V.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Motor Vehicles and Passenger Car Bodies",
+        "Sector":null
+    },
+    {
+        "Symbol":"CDE",
+        "Company_Name":"Coeur Mining, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Gold And Silver Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"PKS",
+        "Company_Name":"POSCO Holdings Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Steel Works, Blast Furnaces (Including Coke Ovens), and Rolling Mills",
+        "Sector":null
+    },
+    {
+        "Symbol":"KEP",
+        "Company_Name":"Korea Electric Power Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Electric Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"AEG",
+        "Company_Name":"Aegon Ltd.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Life Insurance",
+        "Sector":null
+    },
+    {
+        "Symbol":"PINS",
+        "Company_Name":"Pinterest, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"IREN",
+        "Company_Name":"IREN Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Processing and Data Preparation and Processing Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"IREND",
+        "Company_Name":"IREN Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Processing and Data Preparation and Processing Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"DECK",
+        "Company_Name":"Deckers Outdoor Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Footwear, Except Rubber",
+        "Sector":null
+    },
+    {
+        "Symbol":"DECKD",
+        "Company_Name":"Deckers Outdoor Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Footwear, Except Rubber",
+        "Sector":null
+    },
+    {
+        "Symbol":"AVY",
+        "Company_Name":"Avery Dennison Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Converted Paper And Paperboard Products, Except Containers And Boxes",
+        "Sector":null
+    },
+    {
+        "Symbol":"AVYD",
+        "Company_Name":"Avery Dennison Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Converted Paper And Paperboard Products, Except Containers And Boxes",
+        "Sector":null
+    },
+    {
+        "Symbol":"PAC",
+        "Company_Name":"Grupo Aeroportuario del PacÃ­fico, S.A.B. de C.V.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Airports, Flying Fields, and Airport Terminal Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"XPEV",
+        "Company_Name":"XPeng Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Motor Vehicles and Passenger Car Bodies",
+        "Sector":null
+    },
+    {
+        "Symbol":"XPEVD",
+        "Company_Name":"XPeng Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Motor Vehicles and Passenger Car Bodies",
+        "Sector":null
+    },
+    {
+        "Symbol":"HUT",
+        "Company_Name":"Hut 8 Corp.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Processing and Data Preparation and Processing Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"HUTD",
+        "Company_Name":"Hut 8 Corp.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Processing and Data Preparation and Processing Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"NIO",
+        "Company_Name":"NIO Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Auto Manufacturers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"EMBJ",
+        "Company_Name":"Embraer S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Aircraft",
+        "Sector":null
+    },
+    {
+        "Symbol":"BMNR",
+        "Company_Name":"Bitmine Immersion Technologies, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"SUZ",
+        "Company_Name":"Suzano S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Paper and Allied Products",
+        "Sector":null
+    },
+    {
+        "Symbol":"DOCU",
+        "Company_Name":"DocuSign, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"DOCUD",
+        "Company_Name":"DocuSign, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"SUZB3",
+        "Company_Name":"Suzano S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Paper and Allied Products",
+        "Sector":null
+    },
+    {
+        "Symbol":"AAL",
+        "Company_Name":"American Airlines Group Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Air Transportation, Scheduled",
+        "Sector":null
+    },
+    {
+        "Symbol":"BMNRD",
+        "Company_Name":"Bitmine Immersion Technologies, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"HLD",
+        "Company_Name":"Hecla Mining Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Gold And Silver Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"HMY",
+        "Company_Name":"Harmony Gold Mining Company Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"HMYD",
+        "Company_Name":"Harmony Gold Mining Company Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Gold And Silver Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"AALD",
+        "Company_Name":"American Airlines Group Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Air Transportation, Scheduled",
+        "Sector":null
+    },
+    {
+        "Symbol":"TXR",
+        "Company_Name":"Ternium S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Steel",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"PRIO3",
+        "Company_Name":"Prio S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Crude Petroleum and Natural Gas",
+        "Sector":null
+    },
+    {
+        "Symbol":"HL",
+        "Company_Name":"Hecla Mining Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Gold And Silver Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"SWKS",
+        "Company_Name":"Skyworks Solutions, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"SWKSD",
+        "Company_Name":"Skyworks Solutions, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"TIMB",
+        "Company_Name":"TIM S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Radiotelephone Communications",
+        "Sector":null
+    },
+    {
+        "Symbol":"TIMS3",
+        "Company_Name":"TIM S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Radiotelephone Communications",
+        "Sector":null
+    },
+    {
+        "Symbol":"XP",
+        "Company_Name":"XP Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Security Brokers, Dealers, and Flotation Companies",
+        "Sector":null
+    },
+    {
+        "Symbol":"GGAL",
+        "Company_Name":"Grupo Financiero Galicia S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"RIOT",
+        "Company_Name":"Riot Platforms, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"ASR",
+        "Company_Name":"Grupo Aeroportuario del Sureste, S. A. B. de C. V.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Airports, Flying Fields, and Airport Terminal Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"RENT3",
+        "Company_Name":"Localiza Rent a Car S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Automotive Rental And Leasing, Without Drivers",
+        "Sector":null
+    },
+    {
+        "Symbol":"TEMD",
+        "Company_Name":"Tempus AI, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Medical Laboratories",
+        "Sector":null
+    },
+    {
+        "Symbol":"TEM",
+        "Company_Name":"Tempus AI, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Medical Laboratories",
+        "Sector":null
+    },
+    {
+        "Symbol":"ETSY",
+        "Company_Name":"Etsy, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"ETSYD",
+        "Company_Name":"Etsy, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"SNAP",
+        "Company_Name":"Snap Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"VIST",
+        "Company_Name":"Vista Energy, S.A.B. de C.V.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"MP",
+        "Company_Name":"MP Materials Corp.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Miscellaneous Metal Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"VISTD",
+        "Company_Name":"Vista Energy, S.A.B. de C.V.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Crude Petroleum and Natural Gas",
+        "Sector":null
+    },
+    {
+        "Symbol":"MOS",
+        "Company_Name":"The Mosaic Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Agricultural Chemicals",
+        "Sector":null
+    },
+    {
+        "Symbol":"MOSD",
+        "Company_Name":"The Mosaic Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Agricultural Chemicals",
+        "Sector":null
+    },
+    {
+        "Symbol":"OKLO",
+        "Company_Name":"Oklo Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Electric Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"OKLOD",
+        "Company_Name":"Oklo Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Electric Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"UGP",
+        "Company_Name":"Ultrapar ParticipaÃ§Ãµes S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Petroleum and Petroleum Products Wholesalers, Except Bulk Stations and Terminals",
+        "Sector":null
+    },
+    {
+        "Symbol":"URBN",
+        "Company_Name":"Urban Outfitters, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Family Clothing Stores",
+        "Sector":null
+    },
+    {
+        "Symbol":"PATH",
+        "Company_Name":"UiPath, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"PATHD",
+        "Company_Name":"UiPath, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"HIMS",
+        "Company_Name":"Hims & Hers Health, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Pharmaceutical Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"BMA",
+        "Company_Name":"Banco Macro S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"BMA.5",
+        "Company_Name":"Banco Macro S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"BMA.D",
+        "Company_Name":"Banco Macro S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"NXE",
+        "Company_Name":"NexGen Energy Ltd.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Miscellaneous Metal Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"TECO2",
+        "Company_Name":"Telecom Argentina S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Telecom Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"TECOD",
+        "Company_Name":"Telecom Argentina S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Radiotelephone Communications",
+        "Sector":null
+    },
+    {
+        "Symbol":"CAR",
+        "Company_Name":"Avis Budget Group, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Automotive Rental And Leasing, Without Drivers",
+        "Sector":null
+    },
+    {
+        "Symbol":"PAMP",
+        "Company_Name":"Pampa EnergÃ­a S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Conglomerates",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"PAMPD",
+        "Company_Name":"Pampa EnergÃ­a S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Electric Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"BB",
+        "Company_Name":"BlackBerry Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"TGSU2",
+        "Company_Name":"Transportadora de Gas del Sur S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Oil & Gas Integrated",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"TGSUD",
+        "Company_Name":"Transportadora de Gas del Sur S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Natural Gas Transmission",
+        "Sector":null
+    },
+    {
+        "Symbol":"RGTI",
+        "Company_Name":"Rigetti Computing, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"RGTID",
+        "Company_Name":"Rigetti Computing, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"GLNG",
+        "Company_Name":"Golar LNG Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Deep Sea Foreign Transportation of Freight",
+        "Sector":null
+    },
+    {
+        "Symbol":"GLNGD",
+        "Company_Name":"Golar LNG Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Deep Sea Foreign Transportation of Freight",
+        "Sector":null
+    },
+    {
+        "Symbol":"ANF",
+        "Company_Name":"Abercrombie & Fitch Co.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Family Clothing Stores",
+        "Sector":null
+    },
+    {
+        "Symbol":"ANFD",
+        "Company_Name":"Abercrombie & Fitch Co.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Family Clothing Stores",
+        "Sector":null
+    },
+    {
+        "Symbol":"ONDS",
+        "Company_Name":"Ondas Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Aircraft And Parts",
+        "Sector":null
+    },
+    {
+        "Symbol":"ONDSD",
+        "Company_Name":"Ondas Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Aircraft And Parts",
+        "Sector":null
+    },
+    {
+        "Symbol":"CAAP",
+        "Company_Name":"CorporaciÃ³n AmÃ©rica Airports S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Airports, Flying Fields, and Airport Terminal Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"AKO.B",
+        "Company_Name":"Embotelladora Andina S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Bottled and Canned Soft Drinks and Carbonated Waters",
+        "Sector":null
+    },
+    {
+        "Symbol":"BBAR",
+        "Company_Name":"Banco BBVA Argentina S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"BBARD",
+        "Company_Name":"Banco BBVA Argentina S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"JOYY",
+        "Company_Name":"JOYY Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"AAP",
+        "Company_Name":"Advance Auto Parts, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Auto and Home Supply Stores",
+        "Sector":null
+    },
+    {
+        "Symbol":"STNE",
+        "Company_Name":"StoneCo Ltd.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Functions Related to Depository Banking, Not Elsewhere Classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"PAGS",
+        "Company_Name":"PagSeguro Digital Ltd.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Processing and Data Preparation and Processing Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"LREN3",
+        "Company_Name":"Lojas Renner S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Apparel and Accessory Stores",
+        "Sector":null
+    },
+    {
+        "Symbol":"HOG",
+        "Company_Name":"Harley-Davidson, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Motorcycles, Bicycles, and Parts",
+        "Sector":null
+    },
+    {
+        "Symbol":"UPSTD",
+        "Company_Name":"Upstart Holdings, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Personal Credit Institutions",
+        "Sector":null
+    },
+    {
+        "Symbol":"UPST",
+        "Company_Name":"Upstart Holdings, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Personal Credit Institutions",
+        "Sector":null
+    },
+    {
+        "Symbol":"NG",
+        "Company_Name":"NovaGold Resources Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Gold And Silver Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"PBI",
+        "Company_Name":"Pitney Bowes Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Office Machines, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"KEEL",
+        "Company_Name":"Keel Infrastructure Corp.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Processing and Data Preparation and Processing Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"KEELD",
+        "Company_Name":"Keel Infrastructure Corp.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Processing and Data Preparation and Processing Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"CEPU",
+        "Company_Name":"Central Puerto S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Utilities - Regulated Electric",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"CEPUD",
+        "Company_Name":"Central Puerto S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Electric and Other Services Combined",
+        "Sector":null
+    },
+    {
+        "Symbol":"GT",
+        "Company_Name":"The Goodyear Tire & Rubber Company",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Tires and Inner Tubes",
+        "Sector":null
+    },
+    {
+        "Symbol":"WBO",
+        "Company_Name":"Weibo Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"TXARD",
+        "Company_Name":"Ternium Argentina S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Steel Works, Blast Furnaces, And Rolling And Finishing Mills",
+        "Sector":null
+    },
+    {
+        "Symbol":"TXAR",
+        "Company_Name":"Ternium Argentina S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Steel",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"ALUA",
+        "Company_Name":"Aluar Aluminio Argentino S.A.I.C.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Aluminum",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"ALUAD",
+        "Company_Name":"Aluar Aluminio Argentino S.A.I.C.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Primary Production of Aluminum",
+        "Sector":null
+    },
+    {
+        "Symbol":"ARCO",
+        "Company_Name":"Arcos Dorados Holdings Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Eating Places",
+        "Sector":null
+    },
+    {
+        "Symbol":"ARCOD",
+        "Company_Name":"Arcos Dorados Holdings Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Eating Places",
+        "Sector":null
+    },
+    {
+        "Symbol":"TRIP",
+        "Company_Name":"Tripadvisor, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"GLOB",
+        "Company_Name":"Globant S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Information Technology Services",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"BYMA",
+        "Company_Name":"Bolsas y Mercados Argentinos S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Capital Markets",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"BYMAD",
+        "Company_Name":"Bolsas y Mercados Argentinos S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Security and Commodity Brokers, Dealers, Exchanges, and Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"TV",
+        "Company_Name":"Grupo Televisa, S.A.B.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Telecom Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"YELP",
+        "Company_Name":"Yelp Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"AI",
+        "Company_Name":"C3.ai, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"AID",
+        "Company_Name":"C3.ai, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"ADGO",
+        "Company_Name":"Adecoagro S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Farm Products",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"ADGOD",
+        "Company_Name":"Adecoagro S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Sugar And Confectionery Products",
+        "Sector":null
+    },
+    {
+        "Symbol":"LOMA",
+        "Company_Name":"Loma Negra CompaÃ±Ã­a Industrial Argentina Sociedad AnÃ³nima",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Building Materials",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"IRSA",
+        "Company_Name":"IRSA Inversiones y Representaciones Sociedad AnÃ³nima",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"CSNA3",
+        "Company_Name":"Companhia SiderÃºrgica Nacional",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Steel Works, Blast Furnaces (Including Coke Ovens), and Rolling Mills",
+        "Sector":null
+    },
+    {
+        "Symbol":"SID",
+        "Company_Name":"Companhia SiderÃºrgica Nacional",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Steel",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"EDN",
+        "Company_Name":"Empresa Distribuidora y Comercializadora Norte Sociedad AnÃ³nima",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Utilities - Regulated Electric",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"EDND",
+        "Company_Name":"Empresa Distribuidora y Comercializadora Norte Sociedad AnÃ³nima",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Electric Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"TGN4D",
+        "Company_Name":"Transportadora de Gas del Norte S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Natural Gas Transmission and Distribution",
+        "Sector":null
+    },
+    {
+        "Symbol":"TGNO4",
+        "Company_Name":"Transportadora de Gas del Norte S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Oil & Gas Midstream",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"CVH",
+        "Company_Name":"CablevisiÃ³n Holding S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Telecom Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"CVHD",
+        "Company_Name":"CablevisiÃ³n Holding S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Cable and Other Pay Television Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"TRAND",
+        "Company_Name":"CompaÃ±Ã­a de Transporte de EnergÃ­a ElÃ©ctrica en Alta TensiÃ³n Transener S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Electric Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"TRAN",
+        "Company_Name":"CompaÃ±Ã­a de Transporte de EnergÃ­a ElÃ©ctrica en Alta TensiÃ³n Transener S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Utilities - Regulated Electric",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"LAC",
+        "Company_Name":"Lithium Americas Corp.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Mining and Quarrying Of Nonmetallic Minerals, except Fuels",
+        "Sector":null
+    },
+    {
+        "Symbol":"LACD",
+        "Company_Name":"Lithium Americas Corp.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Mining and Quarrying Of Nonmetallic Minerals, except Fuels",
+        "Sector":null
+    },
+    {
+        "Symbol":"MUX",
+        "Company_Name":"McEwen Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Gold And Silver Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"HAPV3",
+        "Company_Name":"Hapvida ParticipaÃ§Ãµes e Investimentos S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Hospital and Medical Service Plans",
+        "Sector":null
+    },
+    {
+        "Symbol":"LAR",
+        "Company_Name":"Lithium Argentina AG",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Mining and Quarrying Of Nonmetallic Minerals, except Fuels",
+        "Sector":null
+    },
+    {
+        "Symbol":"BPAT",
+        "Company_Name":"Banco Patagonia S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"SUPV",
+        "Company_Name":"Grupo Supervielle S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"CRES",
+        "Company_Name":"Cresud Sociedad AnÃ³nima, Comercial, Inmobiliaria, Financiera y Agropecuaria",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Conglomerates",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"CRESD",
+        "Company_Name":"Cresud Sociedad AnÃ³nima, Comercial, Inmobiliaria, Financiera y Agropecuaria",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Agricultural Production Crops",
+        "Sector":null
+    },
+    {
+        "Symbol":"BAK",
+        "Company_Name":"Braskem S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Industrial Organic Chemicals",
+        "Sector":null
+    },
+    {
+        "Symbol":"BAKD",
+        "Company_Name":"Braskem S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Industrial Organic Chemicals",
+        "Sector":null
+    },
+    {
+        "Symbol":"METR",
+        "Company_Name":"MetroGAS S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Utilities - Regulated Gas",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"METRD",
+        "Company_Name":"MetroGAS S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Natural Gas Distribution",
+        "Sector":null
+    },
+    {
+        "Symbol":"MGLU3",
+        "Company_Name":"Magazine Luiza S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Department Stores",
+        "Sector":null
+    },
+    {
+        "Symbol":"JMIA",
+        "Company_Name":"Jumia Technologies AG",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Catalog and Mail-Order Houses",
+        "Sector":null
+    },
+    {
+        "Symbol":"JMIAD",
+        "Company_Name":"Jumia Technologies AG",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Catalog and Mail-Order Houses",
+        "Sector":null
+    },
+    {
+        "Symbol":"MOLA",
+        "Company_Name":"Molinos Agro S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Farm Products",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"MOLA5",
+        "Company_Name":"Molinos Agro S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Agricultural Production Crops",
+        "Sector":null
+    },
+    {
+        "Symbol":"GPRK",
+        "Company_Name":"GeoPark Limited",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Crude Petroleum and Natural Gas",
+        "Sector":null
+    },
+    {
+        "Symbol":"A3",
+        "Company_Name":"A3 Mercados S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Financial Data & Stock Exchanges",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"A3D",
+        "Company_Name":"A3 Mercados S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Security and Commodity Brokers, Dealers, Exchanges, and Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"SATL",
+        "Company_Name":"Satellogic Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Radio and Television Broadcasting and Communications Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"SATLD",
+        "Company_Name":"Satellogic Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Radio and Television Broadcasting and Communications Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"ECOG",
+        "Company_Name":"Ecogas Inversiones S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Utilities - Regulated Gas",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"ECOGD",
+        "Company_Name":"Ecogas Inversiones S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Natural Gas Distribution",
+        "Sector":null
+    },
+    {
+        "Symbol":"CTIO",
+        "Company_Name":"Consultatio S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Real Estate - Development",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"RAGH",
+        "Company_Name":"RAGHSA Sociedad Anonima",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Land Subdividers and Developers, Except Cemeteries",
+        "Sector":null
+    },
+    {
+        "Symbol":"VALO",
+        "Company_Name":"Banco de Valores S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"VALOD",
+        "Company_Name":"Banco de Valores S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Investors, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"CAPX",
+        "Company_Name":"Capex S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"XROX",
+        "Company_Name":"Xerox Holdings Corporation",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Computer Peripheral Equipment, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"GBAN",
+        "Company_Name":"Naturgy BAN, S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Utilities - Regulated Gas",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"CGPA2",
+        "Company_Name":"Camuzzi Gas Pampeana S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Utilities - Regulated Gas",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"PATA",
+        "Company_Name":"Sociedad AnÃ³nima Importadora y Exportadora de la Patagonia",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Department Stores",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"HARG",
+        "Company_Name":"Holcim (Argentina) S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Building Materials",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"LND",
+        "Company_Name":"BrasilAgro - Companhia Brasileira de Propriedades AgrÃ­colas",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Agricultural Production Crops",
+        "Sector":null
+    },
+    {
+        "Symbol":"SPCE",
+        "Company_Name":"Virgin Galactic Holdings, Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Transportation Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"BHIP",
+        "Company_Name":"Banco Hipotecario S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"BHIPD",
+        "Company_Name":"Banco Hipotecario S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Mortgage Bankers and Loan Correspondents",
+        "Sector":null
+    },
+    {
+        "Symbol":"MOLI",
+        "Company_Name":"Molinos Rio de la Plata S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Packaged Foods",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"MOLI5",
+        "Company_Name":"Molinos Rio de la Plata S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Packaged Foods",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"GCLA",
+        "Company_Name":"Grupo ClarÃ­n S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Entertainment",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"CECO2",
+        "Company_Name":"Central Costanera S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Utilities - Regulated Electric",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"DGCU2",
+        "Company_Name":"Distribuidora de Gas Cuyana S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Utilities - Regulated Gas",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"LEDE",
+        "Company_Name":"Ledesma Sociedad AnÃ³nima AgrÃ­cola Industrial",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Conglomerates",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"COME",
+        "Company_Name":"Sociedad Comercial del Plata S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Conglomerates",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"AUSO",
+        "Company_Name":"Autopistas Del Sol SA",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Infrastructure Operations",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"INVJ",
+        "Company_Name":"Inversora Juramento S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Farm Products",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"MIRG",
+        "Company_Name":"Mirgor Sociedad AnÃ³nima, Comercial, Industrial, Financiera, Inmobiliaria y Agropecuaria",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Consumer Electronics",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"MIRGD",
+        "Company_Name":"Mirgor Sociedad AnÃ³nima, Comercial, Industrial, Financiera, Inmobiliaria y Agropecuaria",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Air-Conditioning and Warm Air Heating Equipment and Commercial and Industrial Refrigeration Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"HAVA",
+        "Company_Name":"Havanna Holding S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Restaurants",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"GAMI",
+        "Company_Name":"B-Gaming S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Information Technology Services",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"OEST",
+        "Company_Name":"Grupo Concesionario del Oeste S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Infrastructure Operations",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"RICH",
+        "Company_Name":"Laboratorios Richmond S.A.C.I.F.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"SDA",
+        "Company_Name":"SunCar Technology Group Inc.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Automotive Repair, Services, and Parking",
+        "Sector":null
+    },
+    {
+        "Symbol":"BOLT",
+        "Company_Name":"Boldt S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Information Technology Services",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"GRIM",
+        "Company_Name":"Grimoldi S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Footwear & Accessories",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"SAMI",
+        "Company_Name":"S.A. San Miguel A.G.I.C.I. y F.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Farm Products",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"SAMID",
+        "Company_Name":"S.A. San Miguel A.G.I.C.I. y F.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Agricultural Production Crops",
+        "Sector":null
+    },
+    {
+        "Symbol":"FERR",
+        "Company_Name":"Ferrum S.A. de CerÃ¡mica y Metalurgia",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Building Products & Equipment",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"IEB",
+        "Company_Name":"IEB Construcciones S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Heavy Construction Other Than Building Construction Contractors",
+        "Sector":null
+    },
+    {
+        "Symbol":"CADO",
+        "Company_Name":"Carlos Casado S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Conglomerates",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"RIGO",
+        "Company_Name":"Rigolleau S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Household & Personal Products",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"SEMI",
+        "Company_Name":"Molinos Juan Semino S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Farm Products",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"MORID",
+        "Company_Name":"Morixe Hermanos S.A.C.I.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Grain Mill Products",
+        "Sector":null
+    },
+    {
+        "Symbol":"MORI",
+        "Company_Name":"Morixe Hermanos S.A.C.I.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Farm Products",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"AGRO",
+        "Company_Name":"Agrometal S.A.I.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Farm & Heavy Construction Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"INTR",
+        "Company_Name":"CompaÃ±Ã­a Introductora de Buenos Aires S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Packaged Foods",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"BIOX",
+        "Company_Name":"Bioceres Crop Solutions Corp.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Agricultural Chemicals",
+        "Sector":null
+    },
+    {
+        "Symbol":"BIOXD",
+        "Company_Name":"Bioceres Crop Solutions Corp.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Agricultural Chemicals",
+        "Sector":null
+    },
+    {
+        "Symbol":"FIPL",
+        "Company_Name":"Fiplasto S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Furnishings, Fixtures & Appliances",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"CELU",
+        "Company_Name":"Celulosa Argentina S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Paper & Paper Products",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"EDSH",
+        "Company_Name":"EDESA Holding S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Utilities - Regulated Electric",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"CARC",
+        "Company_Name":"Carboclor S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"GARO",
+        "Company_Name":"Garovaglio y ZorraquÃ­n S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Conglomerates",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"INAG",
+        "Company_Name":"Insumos AgroquÃ­micos S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Agricultural Inputs",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"REGE",
+        "Company_Name":"GarcÃ­a Reguera Sociedad AnÃ³nima Comercial, Industrial, Financiera e Inmobiliaria",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Department Stores",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"GCDI",
+        "Company_Name":"GCDI S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Land Subdividers and Developers, Except Cemeteries",
+        "Sector":null
+    },
+    {
+        "Symbol":"LONG",
+        "Company_Name":"Longvie S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Furnishings, Fixtures & Appliances",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"ROSE",
+        "Company_Name":"Instituto Rosenbusch S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"DOME",
+        "Company_Name":"DOMEC CompaÃ±Ã­a de Artefactos DomÃ©sticos S.A.I.C.y F.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Furnishings, Fixtures & Appliances",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"POLL",
+        "Company_Name":"Polledo Sociedad Anonima, Industrial, Constructora y Financiera",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Engineering & Construction",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"HSAT",
+        "Company_Name":"Holdsat S.A.",
+        "Stock_Exchange":"Buenos Aires Stock Exchange",
+        "Industry":"Radiotelephone Communications",
+        "Sector":null
+    }
+]

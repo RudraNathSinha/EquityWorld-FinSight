@@ -1,0 +1,155 @@
+{
+  "symbol": "HEIA",
+  "exchange_code": "PRA",
+  "company_name": "Heineken N.V.",
+  "main_url": "https://stockanalysis.com/quote/pra/HEIA/",
+  "scraped_at": "2026-08-15T05:34:48.142168",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/pra/HEIA/",
+      "scraped_at": "2026-08-15T05:34:48.956490",
+      "company_name": "Heineken N.V. (PRA:HEIA)",
+      "price": "1,800.00",
+      "key_stats": {
+        "Market Cap": "976.25B+4.8%",
+        "Revenue (ttm)": "713.86B+0.8%",
+        "Net Income": "54.99B+24.7%",
+        "EPS": "99.58+26.6%",
+        "Shares Out": "n/a",
+        "PE Ratio": "17.75",
+        "Forward PE": "13.45",
+        "Dividend": "46.69 (2.59%)",
+        "Ex-Dividend Date": "Aug 7, 2026",
+        "Volume": "n/a",
+        "Open": "1,800.00",
+        "Previous Close": "1,800.00",
+        "Day's Range": "1,800.00 - 1,800.00",
+        "52-Week Range": "1,300.00 - 1,975.00",
+        "Beta": "n/a",
+        "Analysts": "n/a",
+        "Price Target": "n/a",
+        "Earnings Date": "Aug 5, 2026"
+      }
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/pra/HEIA/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/pra/HEIA/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/pra/HEIA/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/pra/HEIA/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/pra/HEIA/financials/ratios/"
+    },
+    "statistics": {
+      "error": "Failed to load statistics",
+      "url": "https://stockanalysis.com/quote/pra/HEIA/statistics/"
+    },
+    "market_cap": {
+      "error": "Failed to load market_cap",
+      "url": "https://stockanalysis.com/quote/pra/HEIA/market-cap/"
+    },
+    "revenue": {
+      "error": "Failed to load revenue",
+      "url": "https://stockanalysis.com/quote/pra/HEIA/revenue/"
+    },
+    "profile": {
+      "error": "Failed",
+      "url": "https://stockanalysis.com/quote/pra/HEIA/company/"
+    },
+    "history": {
+      "url": "https://stockanalysis.com/quote/pra/HEIA/history/",
+      "section": "history",
+      "scraped_at": "2026-08-15T05:37:05.777887",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Open",
+            "High",
+            "Low",
+            "Close",
+            "Adj. Close",
+            "Change",
+            "Volume"
+          ],
+          "rows": [
+            [
+              "Jun 10, 2026",
+              "1,800.00",
+              "1,800.00",
+              "1,800.00",
+              "1,800.00",
+              "1,781.59",
+              "41.54%",
+              "1"
+            ],
+            [
+              "Feb 18, 2026",
+              "1,300.00",
+              "1,300.00",
+              "1,300.00",
+              "1,300.00",
+              "1,258.71",
+              "-",
+              "4"
+            ],
+            [
+              "Feb 11, 2026",
+              "1,300.00",
+              "1,300.00",
+              "1,300.00",
+              "1,300.00",
+              "1,258.71",
+              "-7.14%",
+              "1"
+            ],
+            [
+              "Jan 29, 2026",
+              "1,400.00",
+              "1,400.00",
+              "1,400.00",
+              "1,400.00",
+              "1,355.54",
+              "7.69%",
+              "10"
+            ],
+            [
+              "Jan 27, 2026",
+              "1,300.00",
+              "1,300.00",
+              "1,300.00",
+              "1,300.00",
+              "1,258.71",
+              "-34.18%",
+              "10"
+            ],
+            [
+              "Jan 15, 2026",
+              "1,975.00",
+              "1,975.00",
+              "1,975.00",
+              "1,975.00",
+              "1,912.28",
+              "-",
+              "1"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "exchange_name": "Prague Stock Exchange",
+  "country": "Czech Republic"
+}

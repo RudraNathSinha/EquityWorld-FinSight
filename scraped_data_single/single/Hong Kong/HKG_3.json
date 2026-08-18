@@ -1,0 +1,55 @@
+{
+  "symbol": "3",
+  "exchange_code": "HKG",
+  "company_name": "The Hong Kong and China Gas Company Limited",
+  "main_url": "https://stockanalysis.com/quote/hkg/3/",
+  "scraped_at": "2026-08-16T16:36:40.212220",
+  "sections": {
+    "overview": {
+      "error": "Failed",
+      "url": "https://stockanalysis.com/quote/hkg/3/"
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/hkg/3/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/hkg/3/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/hkg/3/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/hkg/3/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/hkg/3/financials/ratios/"
+    },
+    "statistics": {
+      "error": "Failed to load statistics",
+      "url": "https://stockanalysis.com/quote/hkg/3/statistics/"
+    },
+    "market_cap": {
+      "error": "Failed to load market_cap",
+      "url": "https://stockanalysis.com/quote/hkg/3/market-cap/"
+    },
+    "revenue": {
+      "error": "Failed to load revenue",
+      "url": "https://stockanalysis.com/quote/hkg/3/revenue/"
+    },
+    "profile": {
+      "error": "Failed",
+      "url": "https://stockanalysis.com/quote/hkg/3/company/"
+    },
+    "history": {
+      "error": "Failed to load history",
+      "url": "https://stockanalysis.com/quote/hkg/3/history/"
+    }
+  },
+  "exchange_name": "Hong Kong Stock Exchange",
+  "country": "Hong Kong"
+}

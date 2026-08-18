@@ -1,0 +1,205 @@
+{
+  "symbol": "VOE",
+  "exchange_code": "PRA",
+  "company_name": "Voestalpine AG",
+  "main_url": "https://stockanalysis.com/quote/pra/VOE/",
+  "scraped_at": "2026-08-15T06:02:54.948617",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/pra/VOE/",
+      "scraped_at": "2026-08-15T06:02:55.617906",
+      "company_name": "Voestalpine AG (PRA:VOE)",
+      "price": "1,081.50",
+      "key_stats": {
+        "Market Cap": "194.50B+74.3%",
+        "Revenue (ttm)": "367.83B-2.2%",
+        "Net Income": "12.59B+335.9%",
+        "EPS": "71.68+325.5%",
+        "Shares Out": "n/a",
+        "PE Ratio": "15.45",
+        "Forward PE": "n/a",
+        "Dividend": "18.21 (1.68%)",
+        "Ex-Dividend Date": "Jul 9, 2026",
+        "Volume": "1",
+        "Open": "1,081.50",
+        "Previous Close": "1,063.50",
+        "Day's Range": "1,081.50 - 1,081.50",
+        "52-Week Range": "648.80 - 1,133.50",
+        "Beta": "n/a",
+        "Analysts": "n/a",
+        "Price Target": "n/a",
+        "Earnings Date": "Aug 5, 2026"
+      }
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/pra/VOE/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/pra/VOE/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/pra/VOE/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/pra/VOE/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/pra/VOE/financials/ratios/"
+    },
+    "statistics": {
+      "error": "Failed to load statistics",
+      "url": "https://stockanalysis.com/quote/pra/VOE/statistics/"
+    },
+    "market_cap": {
+      "error": "Failed to load market_cap",
+      "url": "https://stockanalysis.com/quote/pra/VOE/market-cap/"
+    },
+    "revenue": {
+      "error": "Failed to load revenue",
+      "url": "https://stockanalysis.com/quote/pra/VOE/revenue/"
+    },
+    "profile": {
+      "error": "Failed",
+      "url": "https://stockanalysis.com/quote/pra/VOE/company/"
+    },
+    "history": {
+      "url": "https://stockanalysis.com/quote/pra/VOE/history/",
+      "section": "history",
+      "scraped_at": "2026-08-15T06:03:53.979044",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Open",
+            "High",
+            "Low",
+            "Close",
+            "Adj. Close",
+            "Change",
+            "Volume"
+          ],
+          "rows": [
+            [
+              "Jul 24, 2026",
+              "1,081.50",
+              "1,081.50",
+              "1,081.50",
+              "1,081.50",
+              "1,081.50",
+              "3.46%",
+              "1"
+            ],
+            [
+              "Jun 22, 2026",
+              "1,063.50",
+              "1,063.50",
+              "1,063.50",
+              "1,063.50",
+              "1,045.29",
+              "-4.28%",
+              "1"
+            ],
+            [
+              "Jun 18, 2026",
+              "1,111.00",
+              "1,111.00",
+              "1,111.00",
+              "1,111.00",
+              "1,091.97",
+              "-1.99%",
+              "2"
+            ],
+            [
+              "May 25, 2026",
+              "1,133.50",
+              "1,133.50",
+              "1,133.50",
+              "1,133.50",
+              "1,114.09",
+              "1.25%",
+              "9"
+            ],
+            [
+              "May 11, 2026",
+              "1,119.50",
+              "1,119.50",
+              "1,119.50",
+              "1,119.50",
+              "1,100.33",
+              "-",
+              "62"
+            ],
+            [
+              "May 7, 2026",
+              "1,119.50",
+              "1,119.50",
+              "1,119.50",
+              "1,119.50",
+              "1,100.33",
+              "9.33%",
+              "40"
+            ],
+            [
+              "Apr 27, 2026",
+              "1,024.00",
+              "1,024.00",
+              "1,024.00",
+              "1,024.00",
+              "1,006.46",
+              "-8.98%",
+              "1"
+            ],
+            [
+              "Apr 20, 2026",
+              "1,125.00",
+              "1,125.00",
+              "1,125.00",
+              "1,125.00",
+              "1,105.74",
+              "-",
+              "5"
+            ],
+            [
+              "Feb 18, 2026",
+              "1,125.00",
+              "1,125.00",
+              "1,125.00",
+              "1,125.00",
+              "1,105.74",
+              "12.39%",
+              "35"
+            ],
+            [
+              "Feb 4, 2026",
+              "1,001.00",
+              "1,001.00",
+              "1,001.00",
+              "1,001.00",
+              "983.86",
+              "4.64%",
+              "54"
+            ],
+            [
+              "Feb 2, 2026",
+              "970.00",
+              "970.00",
+              "956.60",
+              "956.60",
+              "940.22",
+              "-0.99%",
+              "2"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "exchange_name": "Prague Stock Exchange",
+  "country": "Czech Republic"
+}

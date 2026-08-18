@@ -1,0 +1,745 @@
+{
+  "symbol": "MSRS",
+  "exchange_code": "MOEX",
+  "company_name": "Rosseti Moscow Region",
+  "main_url": "https://stockanalysis.com/quote/moex/MSRS/",
+  "scraped_at": "2026-08-17T04:52:53.749606",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/moex/MSRS/",
+      "scraped_at": "2026-08-17T04:52:58.320833",
+      "company_name": "Rosseti Moscow Region (MOEX:MSRS)",
+      "price": "0.8800",
+      "key_stats": {
+        "Market Cap": "42.86B",
+        "Revenue (ttm)": "220.64B+14.1%",
+        "Net Income": "23.73B+183.5%",
+        "EPS": "0.49+183.5%",
+        "Shares Out": "48.71B",
+        "PE Ratio": "1.81",
+        "Forward PE": "n/a",
+        "Dividend": "0.10 (10.80%)",
+        "Ex-Dividend Date": "n/a",
+        "Volume": "3,009,000",
+        "Open": "0.8795",
+        "Previous Close": "0.8770",
+        "Day's Range": "0.8585 - 0.8850",
+        "52-Week Range": "0.6270 - 1.5670",
+        "Beta": "0.07",
+        "Analysts": "n/a",
+        "Price Target": "n/a",
+        "Earnings Date": "Aug 20, 2026"
+      }
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/moex/MSRS/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/moex/MSRS/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/moex/MSRS/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/moex/MSRS/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/moex/MSRS/financials/ratios/"
+    },
+    "statistics": {
+      "url": "https://stockanalysis.com/quote/moex/MSRS/statistics/",
+      "section": "statistics",
+      "scraped_at": "2026-08-17T04:54:02.912563",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [],
+          "rows": [
+            [
+              "Market Cap",
+              "42.86B"
+            ],
+            [
+              "Enterprise Value",
+              "113.78B"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [],
+          "rows": [
+            [
+              "Earnings Date",
+              "Aug 20, 2026"
+            ],
+            [
+              "Ex-Dividend Date",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [],
+          "rows": [
+            [
+              "Current Share Class",
+              "48.71B"
+            ],
+            [
+              "Shares Outstanding",
+              "48.71B"
+            ],
+            [
+              "Shares Change (YoY)",
+              "n/a"
+            ],
+            [
+              "Shares Change (QoQ)",
+              "n/a"
+            ],
+            [
+              "Owned by Insiders (%)",
+              "n/a"
+            ],
+            [
+              "Owned by Institutions (%)",
+              "38.78%"
+            ],
+            [
+              "Float",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [],
+          "rows": [
+            [
+              "PE Ratio",
+              "1.81"
+            ],
+            [
+              "Forward PE",
+              "n/a"
+            ],
+            [
+              "PS Ratio",
+              "0.19"
+            ],
+            [
+              "PB Ratio",
+              "0.20"
+            ],
+            [
+              "P/TBV Ratio",
+              "0.21"
+            ],
+            [
+              "P/FCF Ratio",
+              "2.20"
+            ],
+            [
+              "P/OCF Ratio",
+              "0.62"
+            ],
+            [
+              "PEG Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [],
+          "rows": [
+            [
+              "EV / Earnings",
+              "4.79"
+            ],
+            [
+              "EV / Sales",
+              "0.52"
+            ],
+            [
+              "EV / EBITDA",
+              "2.09"
+            ],
+            [
+              "EV / EBIT",
+              "3.62"
+            ],
+            [
+              "EV / FCF",
+              "5.83"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [],
+          "rows": [
+            [
+              "Current Ratio",
+              "0.31"
+            ],
+            [
+              "Quick Ratio",
+              "0.18"
+            ],
+            [
+              "Debt / Equity",
+              "0.25"
+            ],
+            [
+              "Debt / EBITDA",
+              "0.97"
+            ],
+            [
+              "Debt / FCF",
+              "2.71"
+            ],
+            [
+              "Interest Coverage",
+              "20.06"
+            ]
+          ]
+        },
+        {
+          "table_index": 6,
+          "headers": [],
+          "rows": [
+            [
+              "Return on Equity (ROE)",
+              "n/a"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "n/a"
+            ],
+            [
+              "Return on Invested Capital (ROIC)",
+              "n/a"
+            ],
+            [
+              "Return on Capital Employed (ROCE)",
+              "10.79%"
+            ],
+            [
+              "Weighted Average Cost of Capital (WACC)",
+              "3.34%"
+            ],
+            [
+              "Revenue Per Employee",
+              "13.97M"
+            ],
+            [
+              "Profits Per Employee",
+              "1.50M"
+            ],
+            [
+              "Employee Count",
+              "15,799"
+            ],
+            [
+              "Asset Turnover",
+              "n/a"
+            ],
+            [
+              "Inventory Turnover",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 7,
+          "headers": [],
+          "rows": [
+            [
+              "Income Tax",
+              "7.12B"
+            ],
+            [
+              "Effective Tax Rate",
+              "23.09%"
+            ]
+          ]
+        },
+        {
+          "table_index": 8,
+          "headers": [],
+          "rows": [
+            [
+              "Beta (5Y)",
+              "0.07"
+            ],
+            [
+              "52-Week Price Change",
+              "-26.05%"
+            ],
+            [
+              "50-Day Moving Average",
+              "0.93"
+            ],
+            [
+              "200-Day Moving Average",
+              "1.14"
+            ],
+            [
+              "Relative Strength Index (RSI)",
+              "38.49"
+            ],
+            [
+              "Average Volume (20 Days)",
+              "10,829,300"
+            ]
+          ]
+        },
+        {
+          "table_index": 9,
+          "headers": [],
+          "rows": [
+            [
+              "Short Interest",
+              "n/a"
+            ],
+            [
+              "Short Previous Month",
+              "n/a"
+            ],
+            [
+              "Short % of Shares Out",
+              "n/a"
+            ],
+            [
+              "Short % of Float",
+              "n/a"
+            ],
+            [
+              "Short Ratio (days to cover)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 10,
+          "headers": [],
+          "rows": [
+            [
+              "Revenue",
+              "220.64B"
+            ],
+            [
+              "Gross Profit",
+              "89.83B"
+            ],
+            [
+              "Operating Income",
+              "31.42B"
+            ],
+            [
+              "Pretax Income",
+              "30.86B"
+            ],
+            [
+              "Net Income",
+              "23.73B"
+            ],
+            [
+              "EBITDA",
+              "53.97B"
+            ],
+            [
+              "EBIT",
+              "31.42B"
+            ],
+            [
+              "Earnings Per Share (EPS)",
+              "0.49"
+            ]
+          ]
+        },
+        {
+          "table_index": 11,
+          "headers": [],
+          "rows": [
+            [
+              "Cash & Cash Equivalents",
+              "5.57B"
+            ],
+            [
+              "Total Debt",
+              "52.81B"
+            ],
+            [
+              "Net Cash",
+              "-47.24B"
+            ],
+            [
+              "Net Cash Per Share",
+              "-0.97"
+            ],
+            [
+              "Equity (Book Value)",
+              "213.07B"
+            ],
+            [
+              "Book Value Per Share",
+              "4.37"
+            ],
+            [
+              "Working Capital",
+              "-74.68B"
+            ]
+          ]
+        },
+        {
+          "table_index": 12,
+          "headers": [],
+          "rows": [
+            [
+              "Operating Cash Flow",
+              "69.20B"
+            ],
+            [
+              "Capital Expenditures",
+              "-49.70B"
+            ],
+            [
+              "Depreciation & Amortization",
+              "23.85B"
+            ],
+            [
+              "Net Borrowing",
+              "-22.98B"
+            ],
+            [
+              "Free Cash Flow",
+              "19.50B"
+            ],
+            [
+              "FCF Per Share",
+              "0.40"
+            ]
+          ]
+        },
+        {
+          "table_index": 13,
+          "headers": [],
+          "rows": [
+            [
+              "Gross Margin",
+              "40.71%"
+            ],
+            [
+              "Operating Margin",
+              "14.24%"
+            ],
+            [
+              "Pretax Margin",
+              "13.98%"
+            ],
+            [
+              "Profit Margin",
+              "10.76%"
+            ],
+            [
+              "EBITDA Margin",
+              "24.46%"
+            ],
+            [
+              "EBIT Margin",
+              "14.24%"
+            ],
+            [
+              "FCF Margin",
+              "8.84%"
+            ]
+          ]
+        },
+        {
+          "table_index": 14,
+          "headers": [],
+          "rows": [
+            [
+              "Dividend Per Share",
+              "0.10"
+            ],
+            [
+              "Dividend Yield",
+              "10.80%"
+            ],
+            [
+              "Dividend Growth (YoY)",
+              "n/a"
+            ],
+            [
+              "Years of Dividend Growth",
+              "n/a"
+            ],
+            [
+              "Payout Ratio",
+              "19.91%"
+            ],
+            [
+              "Buyback Yield",
+              "n/a"
+            ],
+            [
+              "Shareholder Yield",
+              "10.80%"
+            ],
+            [
+              "Earnings Yield",
+              "55.37%"
+            ],
+            [
+              "FCF Yield",
+              "45.50%"
+            ]
+          ]
+        },
+        {
+          "table_index": 15,
+          "headers": [],
+          "rows": [
+            [
+              "Lynch Fair Value",
+              "Upgrade"
+            ],
+            [
+              "Lynch Upside",
+              "Upgrade"
+            ],
+            [
+              "Graham Number",
+              "Upgrade"
+            ],
+            [
+              "Graham Upside",
+              "Upgrade"
+            ]
+          ]
+        },
+        {
+          "table_index": 16,
+          "headers": [],
+          "rows": [
+            [
+              "Last Split Date",
+              "n/a"
+            ],
+            [
+              "Split Type",
+              "n/a"
+            ],
+            [
+              "Split Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 17,
+          "headers": [],
+          "rows": [
+            [
+              "Altman Z-Score",
+              "n/a"
+            ],
+            [
+              "Piotroski F-Score",
+              "3"
+            ]
+          ]
+        }
+      ]
+    },
+    "market_cap": {
+      "url": "https://stockanalysis.com/quote/moex/MSRS/market-cap/",
+      "section": "market_cap",
+      "scraped_at": "2026-08-17T04:54:06.452208",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Market Cap",
+            "% Change"
+          ],
+          "rows": [
+            [
+              "Jul 8, 2022",
+              "42.86B",
+              "-29.00%"
+            ],
+            [
+              "Dec 30, 2021",
+              "60.37B",
+              "-10.83%"
+            ],
+            [
+              "Dec 30, 2020",
+              "67.70B",
+              "16.66%"
+            ],
+            [
+              "Dec 30, 2019",
+              "58.03B",
+              "80.53%"
+            ],
+            [
+              "Dec 29, 2018",
+              "32.15B",
+              "-26.59%"
+            ],
+            [
+              "Dec 29, 2017",
+              "43.79B",
+              "0.11%"
+            ],
+            [
+              "Dec 30, 2016",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 30, 2015",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 30, 2014",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 30, 2013",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 28, 2012",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        }
+      ]
+    },
+    "revenue": {
+      "url": "https://stockanalysis.com/quote/moex/MSRS/revenue/",
+      "section": "revenue",
+      "scraped_at": "2026-08-17T04:54:10.316603",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year End",
+            "Revenue",
+            "Change",
+            "Growth"
+          ],
+          "rows": [
+            [
+              "Dec 31, 2022",
+              "199.66B",
+              "14.96B",
+              "8.10%"
+            ],
+            [
+              "Dec 31, 2021",
+              "184.71B",
+              "20.62B",
+              "12.56%"
+            ],
+            [
+              "Dec 31, 2020",
+              "164.09B",
+              "2.63B",
+              "1.63%"
+            ],
+            [
+              "Dec 31, 2019",
+              "161.46B",
+              "1.98B",
+              "1.24%"
+            ],
+            [
+              "Dec 31, 2018",
+              "159.48B",
+              "8.99B",
+              "5.97%"
+            ],
+            [
+              "Dec 31, 2017",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2016",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2015",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2014",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2013",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "url": "https://stockanalysis.com/quote/moex/MSRS/company/",
+      "scraped_at": "2026-08-17T04:54:14.758076",
+      "description": "Public Joint-Stock Company \"Rosseti Moscow Region\", together with its subsidiaries, engages in the transmission of electricity through electrical networks primarily in Russia.",
+      "company_details": {
+        "Country": "Russia",
+        "Founded": "2005",
+        "Industry": "Electric Services",
+        "Employees": "15,799",
+        "CEO": "Peter Sinyutin",
+        "Phone": "7 4956 62 40 70",
+        "Website": "rossetimr.ru",
+        "Ticker Symbol": "MSRS",
+        "Exchange": "Moscow Stock Exchange",
+        "Stock Type": "Common Stock",
+        "Fiscal Year": "January - December",
+        "Reporting Currency": "RUB",
+        "SIC Code": "4911",
+        "Name": "Position",
+        "Peter Sinyutin": "Chief Executive Officer",
+        "Myasnikov Yuryevich": "Chief Financial Officer"
+      }
+    },
+    "history": {
+      "error": "Failed to load history",
+      "url": "https://stockanalysis.com/quote/moex/MSRS/history/"
+    }
+  },
+  "exchange_name": "Moscow Stock Exchange",
+  "country": "Russia"
+}

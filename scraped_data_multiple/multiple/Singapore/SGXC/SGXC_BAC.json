@@ -1,0 +1,55 @@
+{
+  "symbol": "BAC",
+  "exchange_code": "SGXC",
+  "company_name": "Camsing Healthcare Limited",
+  "main_url": "https://stockanalysis.com/quote/sgxc/BAC/",
+  "scraped_at": "2026-08-14T23:55:30.440882",
+  "sections": {
+    "overview": {
+      "error": "Failed",
+      "url": "https://stockanalysis.com/quote/sgxc/BAC/"
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/sgxc/BAC/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/sgxc/BAC/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/sgxc/BAC/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/sgxc/BAC/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/sgxc/BAC/financials/ratios/"
+    },
+    "statistics": {
+      "error": "Failed to load statistics",
+      "url": "https://stockanalysis.com/quote/sgxc/BAC/statistics/"
+    },
+    "market_cap": {
+      "error": "Failed to load market_cap",
+      "url": "https://stockanalysis.com/quote/sgxc/BAC/market-cap/"
+    },
+    "revenue": {
+      "error": "Failed to load revenue",
+      "url": "https://stockanalysis.com/quote/sgxc/BAC/revenue/"
+    },
+    "profile": {
+      "error": "Failed",
+      "url": "https://stockanalysis.com/quote/sgxc/BAC/company/"
+    },
+    "history": {
+      "error": "Failed to load history",
+      "url": "https://stockanalysis.com/quote/sgxc/BAC/history/"
+    }
+  },
+  "exchange_name": "Singapore Exchange - Catalist",
+  "country": "Singapore"
+}

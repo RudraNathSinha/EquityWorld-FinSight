@@ -1,0 +1,1296 @@
+{
+  "symbol": "ABC.A",
+  "exchange_code": "CCSE",
+  "company_name": "Banco del Caribe, C.A., Banco Universal",
+  "main_url": "https://stockanalysis.com/quote/ccse/ABC.A/",
+  "scraped_at": "2026-08-14T06:14:19.552214",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/ccse/ABC.A/",
+      "scraped_at": "2026-08-14T06:14:20.153534",
+      "company_name": "Banco del Caribe, C.A., Banco Universal (CCSE:ABC.A)",
+      "price": "1,800.00",
+      "key_stats": {
+        "Market Cap": "249.68B+1,887.5%",
+        "Revenue (ttm)": "27.82B+651.1%",
+        "Net Income": "6.59B+950.8%",
+        "EPS": "n/a",
+        "Shares Out": "166.40M",
+        "PE Ratio": "37.91",
+        "Forward PE": "n/a",
+        "Dividend": "2.00 (0.11%)",
+        "Ex-Dividend Date": "Mar 30, 2026",
+        "Volume": "286",
+        "Open": "1,945.00",
+        "Previous Close": "1,799.99",
+        "Day's Range": "1,799.99 - 1,945.00",
+        "52-Week Range": "89.50 - 2,830.00",
+        "Beta": "1.00",
+        "Analysts": "n/a",
+        "Price Target": "n/a",
+        "Earnings Date": "Oct 9, 2026"
+      }
+    },
+    "financials": {
+      "url": "https://stockanalysis.com/quote/ccse/ABC.A/financials/",
+      "section": "financials",
+      "scraped_at": "2026-08-14T06:14:25.677552",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Jun '26Jun 30, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "RevenueRevenue Growth",
+              "27,820",
+              "10,153",
+              "1,958",
+              "1,306",
+              "268.64",
+              "86.64"
+            ],
+            [
+              "Revenue Growth",
+              "651.06%",
+              "418.64%",
+              "49.91%",
+              "386.11%",
+              "210.05%",
+              "1093.39%"
+            ],
+            [
+              "Net IncomeNet Income Growth",
+              "6,587",
+              "2,957",
+              "137.97",
+              "210.21",
+              "65.72",
+              "7.63"
+            ],
+            [
+              "Earnings Per ShareEPS Growth",
+              "-",
+              "17.77",
+              "0.83",
+              "1.32",
+              "0.49",
+              "0.06"
+            ],
+            [
+              "EPS Growth",
+              "-",
+              "2043.55%",
+              "-37.12%",
+              "169.67%",
+              "755.95%",
+              "307.03%"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Jun '26Jun 30, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Cash & InvestmentsCash & Investments Growth",
+              "51,833",
+              "19,315",
+              "3,512",
+              "2,418",
+              "962.96",
+              "205.36"
+            ],
+            [
+              "Total DebtTotal Debt Growth",
+              "3,699",
+              "2,852",
+              "207.04",
+              "126.85",
+              "44.5",
+              "-"
+            ],
+            [
+              "Net Cash (Debt)Net Cash Growth",
+              "48,134",
+              "16,463",
+              "3,305",
+              "2,291",
+              "918.47",
+              "205.36"
+            ],
+            [
+              "Net Cash Growth",
+              "491.61%",
+              "398.19%",
+              "44.22%",
+              "149.46%",
+              "347.26%",
+              "1075.62%"
+            ],
+            [
+              "Net Cash Per ShareNet Cash Per Share Growth",
+              "-",
+              "98.94",
+              "19.86",
+              "14.37",
+              "6.83",
+              "1.54"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Jun '26Jun 30, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Operating Cash FlowOperating Cash Flow Growth",
+              "-",
+              "1,399",
+              "-565.55",
+              "-120.12",
+              "41.9",
+              "-11.25"
+            ],
+            [
+              "Capital ExpendituresCapEx Growth",
+              "-",
+              "-571.56",
+              "-260.56",
+              "-42.26",
+              "-1.79",
+              "-3.64"
+            ],
+            [
+              "Free Cash FlowFree Cash Flow Growth",
+              "-",
+              "827.79",
+              "-826.11",
+              "-162.38",
+              "40.11",
+              "-14.89"
+            ],
+            [
+              "Free Cash Flow Growth",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Jun '26Jun 30, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Profit Margin",
+              "23.68%",
+              "29.13%",
+              "7.05%",
+              "16.10%",
+              "24.46%",
+              "8.80%"
+            ],
+            [
+              "FCF Margin",
+              "-",
+              "8.15%",
+              "-42.20%",
+              "-12.43%",
+              "14.93%",
+              "-17.19%"
+            ]
+          ]
+        }
+      ]
+    },
+    "income_statement": {
+      "url": "https://stockanalysis.com/quote/ccse/ABC.A/financials/",
+      "section": "income_statement",
+      "scraped_at": "2026-08-14T06:14:32.654909",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Jun '26Jun 30, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "RevenueRevenue Growth",
+              "27,820",
+              "10,153",
+              "1,958",
+              "1,306",
+              "268.64",
+              "86.64"
+            ],
+            [
+              "Revenue Growth",
+              "651.06%",
+              "418.64%",
+              "49.91%",
+              "386.11%",
+              "210.05%",
+              "1093.39%"
+            ],
+            [
+              "Net IncomeNet Income Growth",
+              "6,587",
+              "2,957",
+              "137.97",
+              "210.21",
+              "65.72",
+              "7.63"
+            ],
+            [
+              "Earnings Per ShareEPS Growth",
+              "-",
+              "17.77",
+              "0.83",
+              "1.32",
+              "0.49",
+              "0.06"
+            ],
+            [
+              "EPS Growth",
+              "-",
+              "2043.55%",
+              "-37.12%",
+              "169.67%",
+              "755.95%",
+              "307.03%"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Jun '26Jun 30, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Cash & InvestmentsCash & Investments Growth",
+              "51,833",
+              "19,315",
+              "3,512",
+              "2,418",
+              "962.96",
+              "205.36"
+            ],
+            [
+              "Total DebtTotal Debt Growth",
+              "3,699",
+              "2,852",
+              "207.04",
+              "126.85",
+              "44.5",
+              "-"
+            ],
+            [
+              "Net Cash (Debt)Net Cash Growth",
+              "48,134",
+              "16,463",
+              "3,305",
+              "2,291",
+              "918.47",
+              "205.36"
+            ],
+            [
+              "Net Cash Growth",
+              "491.61%",
+              "398.19%",
+              "44.22%",
+              "149.46%",
+              "347.26%",
+              "1075.62%"
+            ],
+            [
+              "Net Cash Per ShareNet Cash Per Share Growth",
+              "-",
+              "98.94",
+              "19.86",
+              "14.37",
+              "6.83",
+              "1.54"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Jun '26Jun 30, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Operating Cash FlowOperating Cash Flow Growth",
+              "-",
+              "1,399",
+              "-565.55",
+              "-120.12",
+              "41.9",
+              "-11.25"
+            ],
+            [
+              "Capital ExpendituresCapEx Growth",
+              "-",
+              "-571.56",
+              "-260.56",
+              "-42.26",
+              "-1.79",
+              "-3.64"
+            ],
+            [
+              "Free Cash FlowFree Cash Flow Growth",
+              "-",
+              "827.79",
+              "-826.11",
+              "-162.38",
+              "40.11",
+              "-14.89"
+            ],
+            [
+              "Free Cash Flow Growth",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [
+            "Fiscal Year",
+            "TTM",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Jun '26Jun 30, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Profit Margin",
+              "23.68%",
+              "29.13%",
+              "7.05%",
+              "16.10%",
+              "24.46%",
+              "8.80%"
+            ],
+            [
+              "FCF Margin",
+              "-",
+              "8.15%",
+              "-42.20%",
+              "-12.43%",
+              "14.93%",
+              "-17.19%"
+            ]
+          ]
+        }
+      ]
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/ccse/ABC.A/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/ccse/ABC.A/cash-flow-statement/"
+    },
+    "ratios": {
+      "url": "https://stockanalysis.com/quote/ccse/ABC.A/financials/ratios/",
+      "section": "ratios",
+      "scraped_at": "2026-08-14T06:14:50.914554",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Aug '26Aug 11, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Debt / Equity Ratio",
+              "0.13",
+              "0.20",
+              "0.17",
+              "0.19",
+              "0.13",
+              "-"
+            ],
+            [
+              "Debt / FCF Ratio",
+              "-",
+              "3.45",
+              "-",
+              "-",
+              "1.11",
+              "-"
+            ],
+            [
+              "Net Debt / Equity Ratio",
+              "-1.66",
+              "-1.18",
+              "-2.65",
+              "-3.39",
+              "-2.65",
+              "-4.61"
+            ],
+            [
+              "Net Debt / FCF Ratio",
+              "-",
+              "-19.89",
+              "4.00",
+              "14.11",
+              "-22.90",
+              "13.79"
+            ],
+            [
+              "Return on Equity (ROE)",
+              "40.25%",
+              "38.82%",
+              "14.35%",
+              "41.12%",
+              "33.61%",
+              "27.16%"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "8.78%",
+              "9.22%",
+              "2.17%",
+              "6.49%",
+              "6.83%",
+              "4.23%"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Fiscal Year",
+            "Current",
+            "FY 2025",
+            "FY 2024",
+            "FY 2023",
+            "FY 2022",
+            "FY 2021",
+            "Period Ending",
+            "Aug '26Aug 11, 2026",
+            "Dec '25Dec 31, 2025",
+            "Dec '24Dec 31, 2024",
+            "Dec '23Dec 31, 2023",
+            "Dec '22Dec 31, 2022",
+            "Dec '21Dec 31, 2021"
+          ],
+          "rows": [
+            [
+              "Payout Ratio",
+              "-",
+              "5.63%",
+              "-",
+              "22.00%",
+              "-",
+              "-"
+            ],
+            [
+              "Buyback Yield / Dilution",
+              "-",
+              "-",
+              "-4.39%",
+              "-18.62%",
+              "-0.66%",
+              "10.28%"
+            ]
+          ]
+        }
+      ]
+    },
+    "statistics": {
+      "url": "https://stockanalysis.com/quote/ccse/ABC.A/statistics/",
+      "section": "statistics",
+      "scraped_at": "2026-08-14T06:14:56.356550",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [],
+          "rows": [
+            [
+              "Market Cap",
+              "249.68B"
+            ],
+            [
+              "Enterprise Value",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [],
+          "rows": [
+            [
+              "Earnings Date",
+              "Oct 9, 2026"
+            ],
+            [
+              "Ex-Dividend Date",
+              "Mar 30, 2026"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [],
+          "rows": [
+            [
+              "Current Share Class",
+              "138.67M"
+            ],
+            [
+              "Shares Outstanding",
+              "166.40M"
+            ],
+            [
+              "Shares Change (YoY)",
+              "n/a"
+            ],
+            [
+              "Shares Change (QoQ)",
+              "n/a"
+            ],
+            [
+              "Owned by Insiders (%)",
+              "n/a"
+            ],
+            [
+              "Owned by Institutions (%)",
+              "n/a"
+            ],
+            [
+              "Float",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [],
+          "rows": [
+            [
+              "PE Ratio",
+              "37.91"
+            ],
+            [
+              "Forward PE",
+              "n/a"
+            ],
+            [
+              "PS Ratio",
+              "8.97"
+            ],
+            [
+              "PB Ratio",
+              "8.60"
+            ],
+            [
+              "P/TBV Ratio",
+              "8.60"
+            ],
+            [
+              "P/FCF Ratio",
+              "n/a"
+            ],
+            [
+              "P/OCF Ratio",
+              "n/a"
+            ],
+            [
+              "PEG Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [],
+          "rows": [
+            [
+              "EV / Earnings",
+              "n/a"
+            ],
+            [
+              "EV / Sales",
+              "n/a"
+            ],
+            [
+              "EV / EBITDA",
+              "n/a"
+            ],
+            [
+              "EV / EBIT",
+              "n/a"
+            ],
+            [
+              "EV / FCF",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [],
+          "rows": [
+            [
+              "Current Ratio",
+              "n/a"
+            ],
+            [
+              "Quick Ratio",
+              "n/a"
+            ],
+            [
+              "Debt / Equity",
+              "n/a"
+            ],
+            [
+              "Debt / EBITDA",
+              "n/a"
+            ],
+            [
+              "Debt / FCF",
+              "n/a"
+            ],
+            [
+              "Interest Coverage",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 6,
+          "headers": [],
+          "rows": [
+            [
+              "Return on Equity (ROE)",
+              "40.25%"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "8.78%"
+            ],
+            [
+              "Return on Invested Capital (ROIC)",
+              "n/a"
+            ],
+            [
+              "Return on Capital Employed (ROCE)",
+              "n/a"
+            ],
+            [
+              "Weighted Average Cost of Capital (WACC)",
+              "9.62%"
+            ],
+            [
+              "Revenue Per Employee",
+              "22.53M"
+            ],
+            [
+              "Profits Per Employee",
+              "5.33M"
+            ],
+            [
+              "Employee Count",
+              "1,235"
+            ],
+            [
+              "Asset Turnover",
+              "n/a"
+            ],
+            [
+              "Inventory Turnover",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 7,
+          "headers": [],
+          "rows": [
+            [
+              "Income Tax",
+              "699.40M"
+            ],
+            [
+              "Effective Tax Rate",
+              "9.60%"
+            ]
+          ]
+        },
+        {
+          "table_index": 8,
+          "headers": [],
+          "rows": [
+            [
+              "Beta (5Y)",
+              "1.00"
+            ],
+            [
+              "52-Week Price Change",
+              "+1,614.29%"
+            ],
+            [
+              "50-Day Moving Average",
+              "1,605.14"
+            ],
+            [
+              "200-Day Moving Average",
+              "1,196.36"
+            ],
+            [
+              "Relative Strength Index (RSI)",
+              "76.86"
+            ],
+            [
+              "Average Volume (20 Days)",
+              "327"
+            ]
+          ]
+        },
+        {
+          "table_index": 9,
+          "headers": [],
+          "rows": [
+            [
+              "Short Interest",
+              "n/a"
+            ],
+            [
+              "Short Previous Month",
+              "n/a"
+            ],
+            [
+              "Short % of Shares Out",
+              "n/a"
+            ],
+            [
+              "Short % of Float",
+              "n/a"
+            ],
+            [
+              "Short Ratio (days to cover)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 10,
+          "headers": [],
+          "rows": [
+            [
+              "Revenue",
+              "27.82B"
+            ],
+            [
+              "Gross Profit",
+              "27.61B"
+            ],
+            [
+              "Operating Income",
+              "7.53B"
+            ],
+            [
+              "Pretax Income",
+              "7.29B"
+            ],
+            [
+              "Net Income",
+              "6.59B"
+            ],
+            [
+              "EBITDA",
+              "n/a"
+            ],
+            [
+              "EBIT",
+              "n/a"
+            ],
+            [
+              "Earnings Per Share (EPS)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 11,
+          "headers": [],
+          "rows": [
+            [
+              "Cash & Cash Equivalents",
+              "51.83B"
+            ],
+            [
+              "Total Debt",
+              "3.70B"
+            ],
+            [
+              "Net Cash",
+              "48.13B"
+            ],
+            [
+              "Net Cash Per Share",
+              "289.26"
+            ],
+            [
+              "Equity (Book Value)",
+              "29.02B"
+            ],
+            [
+              "Book Value Per Share",
+              "n/a"
+            ],
+            [
+              "Working Capital",
+              "-31.87B"
+            ]
+          ]
+        },
+        {
+          "table_index": 12,
+          "headers": [],
+          "rows": [
+            [
+              "Operating Cash Flow",
+              "n/a"
+            ],
+            [
+              "Capital Expenditures",
+              "n/a"
+            ],
+            [
+              "Depreciation & Amortization",
+              "n/a"
+            ],
+            [
+              "Net Borrowing",
+              "n/a"
+            ],
+            [
+              "Free Cash Flow",
+              "n/a"
+            ],
+            [
+              "FCF Per Share",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 13,
+          "headers": [],
+          "rows": [
+            [
+              "Gross Margin",
+              "n/a"
+            ],
+            [
+              "Operating Margin",
+              "27.07%"
+            ],
+            [
+              "Pretax Margin",
+              "26.19%"
+            ],
+            [
+              "Profit Margin",
+              "23.68%"
+            ],
+            [
+              "EBITDA Margin",
+              "n/a"
+            ],
+            [
+              "EBIT Margin",
+              "n/a"
+            ],
+            [
+              "FCF Margin",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 14,
+          "headers": [],
+          "rows": [
+            [
+              "Dividend Per Share",
+              "2.00"
+            ],
+            [
+              "Dividend Yield",
+              "0.11%"
+            ],
+            [
+              "Dividend Growth (YoY)",
+              "n/a"
+            ],
+            [
+              "Years of Dividend Growth",
+              "5"
+            ],
+            [
+              "Payout Ratio",
+              "n/a"
+            ],
+            [
+              "Buyback Yield",
+              "n/a"
+            ],
+            [
+              "Shareholder Yield",
+              "0.11%"
+            ],
+            [
+              "Earnings Yield",
+              "2.64%"
+            ],
+            [
+              "FCF Yield",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 15,
+          "headers": [],
+          "rows": [
+            [
+              "Lynch Fair Value",
+              "n/a"
+            ],
+            [
+              "Lynch Upside",
+              "n/a"
+            ],
+            [
+              "Graham Number",
+              "n/a"
+            ],
+            [
+              "Graham Upside",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 16,
+          "headers": [],
+          "rows": [
+            [
+              "Last Split Date",
+              "Sep 27, 2021"
+            ],
+            [
+              "Split Type",
+              "Forward"
+            ],
+            [
+              "Split Ratio",
+              "1.2"
+            ]
+          ]
+        },
+        {
+          "table_index": 17,
+          "headers": [],
+          "rows": [
+            [
+              "Altman Z-Score",
+              "n/a"
+            ],
+            [
+              "Piotroski F-Score",
+              "2"
+            ]
+          ]
+        }
+      ]
+    },
+    "market_cap": {
+      "error": "Failed to load market_cap",
+      "url": "https://stockanalysis.com/quote/ccse/ABC.A/market-cap/"
+    },
+    "revenue": {
+      "url": "https://stockanalysis.com/quote/ccse/ABC.A/revenue/",
+      "section": "revenue",
+      "scraped_at": "2026-08-14T06:15:46.797155",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year End",
+            "Revenue",
+            "Change",
+            "Growth"
+          ],
+          "rows": [
+            [
+              "Dec 31, 2025",
+              "10.15B",
+              "8.20B",
+              "418.64%"
+            ],
+            [
+              "Dec 31, 2024",
+              "1.96B",
+              "651.74M",
+              "49.91%"
+            ],
+            [
+              "Dec 31, 2023",
+              "1.31B",
+              "1.04B",
+              "386.11%"
+            ],
+            [
+              "Dec 31, 2022",
+              "268.64M",
+              "182.00M",
+              "210.05%"
+            ],
+            [
+              "Dec 31, 2021",
+              "86.64M",
+              "79.38M",
+              "1,093.39%"
+            ],
+            [
+              "Dec 31, 2020",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2019",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2018",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2017",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2016",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Company Name",
+            "Revenue"
+          ],
+          "rows": [
+            [
+              "Banco de Venezuela, S.A. Banco Universal",
+              "255.27B"
+            ],
+            [
+              "Mercantil Servicios Financieros, C.A.",
+              "254.36B"
+            ],
+            [
+              "Banco Provincial, S.A. Banco Universal",
+              "205.73B"
+            ],
+            [
+              "Banco Nacional de CrÃ©dito, C.A., Banco Universal",
+              "113.23B"
+            ],
+            [
+              "Envases Venezolanos",
+              "5.00B"
+            ],
+            [
+              "Proagro C.A.",
+              "4.80B"
+            ],
+            [
+              "CorporaciÃ³n Grupo QuÃ­mico, C.A.",
+              "1.73B"
+            ],
+            [
+              "Productos EFE",
+              "1.04B"
+            ]
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "url": "https://stockanalysis.com/quote/ccse/ABC.A/company/",
+      "scraped_at": "2026-08-14T06:15:51.954056",
+      "description": "Banco del Caribe, C.A., Banco Universal provides various banking products and financial services.",
+      "company_details": {
+        "Country": "Venezuela",
+        "Founded": "1954",
+        "Industry": "Commercial Banks",
+        "Employees": "1,235",
+        "CEO": "Martin De Benedetto",
+        "Phone": "58 501 25 56",
+        "Website": "bancaribe.com.ve",
+        "Ticker Symbol": "ABC.A",
+        "Exchange": "Caracas Stock Exchange",
+        "Share Class": "Class A Shares",
+        "Fiscal Year": "January - December",
+        "Reporting Currency": "VES",
+        "SIC Code": "6020",
+        "Name": "Position",
+        "Martin De Benedetto": "Chief Executive Officer"
+      }
+    },
+    "history": {
+      "error": "Failed to load history",
+      "url": "https://stockanalysis.com/quote/ccse/ABC.A/history/"
+    }
+  },
+  "exchange_name": "Caracas Stock Exchange",
+  "country": "Venezuela"
+}

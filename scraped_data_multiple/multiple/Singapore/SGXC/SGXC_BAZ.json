@@ -1,0 +1,55 @@
+{
+  "symbol": "BAZ",
+  "exchange_code": "SGXC",
+  "company_name": "Lion Asiapac Limited",
+  "main_url": "https://stockanalysis.com/quote/sgxc/BAZ/",
+  "scraped_at": "2026-08-14T22:15:34.954386",
+  "sections": {
+    "overview": {
+      "error": "Failed",
+      "url": "https://stockanalysis.com/quote/sgxc/BAZ/"
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/sgxc/BAZ/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/sgxc/BAZ/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/sgxc/BAZ/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/sgxc/BAZ/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/sgxc/BAZ/financials/ratios/"
+    },
+    "statistics": {
+      "error": "Failed to load statistics",
+      "url": "https://stockanalysis.com/quote/sgxc/BAZ/statistics/"
+    },
+    "market_cap": {
+      "error": "Failed to load market_cap",
+      "url": "https://stockanalysis.com/quote/sgxc/BAZ/market-cap/"
+    },
+    "revenue": {
+      "error": "Failed to load revenue",
+      "url": "https://stockanalysis.com/quote/sgxc/BAZ/revenue/"
+    },
+    "profile": {
+      "error": "Failed",
+      "url": "https://stockanalysis.com/quote/sgxc/BAZ/company/"
+    },
+    "history": {
+      "error": "Failed to load history",
+      "url": "https://stockanalysis.com/quote/sgxc/BAZ/history/"
+    }
+  },
+  "exchange_name": "Singapore Exchange - Catalist",
+  "country": "Singapore"
+}

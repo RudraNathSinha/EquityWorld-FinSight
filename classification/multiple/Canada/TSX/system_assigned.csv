@@ -1,0 +1,82 @@
+Symbol,Company_Name,Stock_Exchange,Industry,Sector,Assigned_Sector,Classification_Method,Confidence_Score
+JPM,JPMorgan Chase & Co.,Toronto Stock Exchange,Commercial Banks,,Financials,Hard Rule,
+WMT,Walmart Inc.,Toronto Stock Exchange,Variety Stores,,Unclassified,Still Unclassified,0.0
+VISA,Visa Inc.,Toronto Stock Exchange,"Functions Related to Depository Banking, Not Elsewhere Classified",,Financials,Keyword,
+XOM,ExxonMobil Holdings Corporation,Toronto Stock Exchange,Other,,Unclassified,Still Unclassified,0.0
+ASML,ASML Holding N.V.,Toronto Stock Exchange,"Special Industry Machinery, not elsewhere classified",,Industrials,Hard Rule,
+JNJ,Johnson & Johnson,Toronto Stock Exchange,Pharmaceutical Preparations,,Health Care,Keyword,
+MA,Mastercard Incorporated,Toronto Stock Exchange,Other,,Consumer Discretionary,Weak Keyword,0.45
+INTC,Intel Corporation,Toronto Stock Exchange,Semiconductors and Related Devices,,Information Technology,Hard Rule,
+ABBV,AbbVie Inc.,Toronto Stock Exchange,"Biological Products, Except Diagnostic Substances",,Health Care,Keyword,
+BOFA,Bank of America Corporation,Toronto Stock Exchange,Commercial Banks,,Financials,Hard Rule,
+COLA,The Coca-Cola Company,Toronto Stock Exchange,Bottled and Canned Soft Drinks and Carbonated Waters,,Consumer Staples,Keyword,
+UNH,UnitedHealth Group Incorporated,Toronto Stock Exchange,Hospital and Medical Service Plans,,Health Care,Keyword,
+CATR,Caterpillar Inc.,Toronto Stock Exchange,Construction Machinery and Equipment,,Industrials,Hard Rule,
+ORAC,Oracle Corporation,Toronto Stock Exchange,Prepackaged Software,,Information Technology,Hard Rule,
+LRCX,Lam Research Corporation,Toronto Stock Exchange,"Special Industry Machinery, not elsewhere classified",,Industrials,Hard Rule,
+ROG,Roche Holding AG,Toronto Stock Exchange,Pharmaceutical Preparations,,Health Care,Keyword,
+HD,"The Home Depot, Inc.",Toronto Stock Exchange,Lumber and Other Building Materials Dealers,,Materials,Keyword,
+GS,"The Goldman Sachs Group, Inc.",Toronto Stock Exchange,Other,,Materials,Weak Keyword,0.45
+NFLX,"Netflix, Inc.",Toronto Stock Exchange,Video Tape Rental,,Unclassified,Still Unclassified,0.0
+ZYNS,Philip Morris International Inc.,Toronto Stock Exchange,Cigarettes,,Consumer Staples,Hard Rule,
+NVS,Novartis AG,Toronto Stock Exchange,Pharmaceutical Preparations,,Health Care,Keyword,
+PLTR,Palantir Technologies Inc.,Toronto Stock Exchange,"Computer Programming, Data Processing, And Other Computer Related Services",,Information Technology,Keyword,
+PANW,"Palo Alto Networks, Inc.",Toronto Stock Exchange,"Computer Programming, Data Processing, And Other Computer Related Services",,Information Technology,Keyword,
+NSTL,NestlÃ© S.A.,Toronto Stock Exchange,Food and Kindred Products,,Consumer Staples,Keyword,
+SMNS,Siemens Aktiengesellschaft,Toronto Stock Exchange,Conglomerates,,Unclassified,Still Unclassified,0.0
+KLAC,KLA Corporation,Toronto Stock Exchange,Optical Instruments and Lenses,,Unclassified,Still Unclassified,0.0
+LORL,L'OrÃ©al S.A.,Toronto Stock Exchange,"Perfumes, Cosmetics, and Other Toilet Preparations",,Energy,Keyword,
+ANET,"Arista Networks, Inc.",Toronto Stock Exchange,Computer Communications Equipment,,Information Technology,Keyword,
+TMO,Thermo Fisher Scientific Inc.,Toronto Stock Exchange,Laboratory Analytical Instruments,,Unclassified,Still Unclassified,0.0
+IBM,International Business Machines Corporation,Toronto Stock Exchange,"Computer Programming, Data Processing, And Other Computer Related Services",,Information Technology,Keyword,
+SAPS,SAP SE,Toronto Stock Exchange,Prepackaged Software,,Information Technology,Hard Rule,
+APH,Amphenol Corporation,Toronto Stock Exchange,Electronic Connectors,,Unclassified,Still Unclassified,0.0
+CRWD,"CrowdStrike Holdings, Inc.",Toronto Stock Exchange,"Computer Programming, Data Processing, And Other Computer Related Services",,Information Technology,Keyword,
+MCDS,McDonald's Corporation,Toronto Stock Exchange,Eating Places,,Unclassified,Still Unclassified,0.0
+WDC,Western Digital Corporation,Toronto Stock Exchange,Computer Storage Devices,,Information Technology,Keyword,
+ALZ,Allianz SE,Toronto Stock Exchange,"Fire, Marine, and Casualty Insurance",,Financials,Hard Rule,
+TMUS,"T-Mobile US, Inc.",Toronto Stock Exchange,Radiotelephone Communications,,Communication Services,Weak Keyword,0.45
+NEE,"NextEra Energy, Inc.",Toronto Stock Exchange,Other,,Energy,Weak Keyword,0.45
+BA,The Boeing Company,Toronto Stock Exchange,Other,,Unclassified,Still Unclassified,0.0
+DIS,The Walt Disney Company,Toronto Stock Exchange,Diversified Multi-Media,,Communication Services,Hard Rule,
+UBSS,UBS Group AG,Toronto Stock Exchange,Investment Advice,,Unclassified,Still Unclassified,0.0
+QCOM,QUALCOMM Incorporated,Toronto Stock Exchange,Semiconductors and Related Devices,,Information Technology,Hard Rule,
+UBER,"Uber Technologies, Inc.",Toronto Stock Exchange,Local and Suburban Transit and Interurban Highway Passenger Transportation,,Industrials,Keyword,
+PFE,Pfizer Inc.,Toronto Stock Exchange,Pharmaceutical Preparations,,Health Care,Keyword,
+LMT,Lockheed Martin Corporation,Toronto Stock Exchange,Guided Missiles And Space Vehicles And Parts,,Consumer Discretionary,Keyword,
+APPS,AppLovin Corporation,Toronto Stock Exchange,Prepackaged Software,,Information Technology,Hard Rule,
+SYK,Stryker Corporation,Toronto Stock Exchange,Surgical and Medical Instruments and Apparatus,,Unclassified,Still Unclassified,0.0
+ISRG,"Intuitive Surgical, Inc.",Toronto Stock Exchange,Electromedical and Electrotherapeutic Apparatus,,Unclassified,Still Unclassified,0.0
+BX,Blackstone Inc.,Toronto Stock Exchange,Investment Advice,,Unclassified,Still Unclassified,0.0
+PWRS,"Quanta Services, Inc.",Toronto Stock Exchange,Electrical Work,,Utilities,Keyword,
+INGS,ING Groep N.V.,Toronto Stock Exchange,Commercial Banks,,Financials,Hard Rule,
+ADBE,Adobe Inc.,Toronto Stock Exchange,"Computer Programming, Data Processing, And Other Computer Related Services",,Information Technology,Keyword,
+CEGS,Constellation Energy Corporation,Toronto Stock Exchange,Electric Services,,Utilities,Keyword,
+VRT,Vertiv Holdings Co,Toronto Stock Exchange,"Electronic Components, not elsewhere classified",,Unclassified,Still Unclassified,0.0
+KKR,KKR & Co. Inc.,Toronto Stock Exchange,Life Insurance,,Financials,Hard Rule,
+FCXS,Freeport-McMoRan Inc.,Toronto Stock Exchange,Metal Mining,,Materials,Keyword,
+INTU,Intuit Inc.,Toronto Stock Exchange,Prepackaged Software,,Information Technology,Hard Rule,
+NOC,Northrop Grumman Corporation,Toronto Stock Exchange,"Search, Detection, Navigation, Guidance, Aeronautical, and Nautical Systems and Instruments",,Unclassified,Still Unclassified,0.0
+HON,Honeywell International Inc.,Toronto Stock Exchange,Other,,Unclassified,Still Unclassified,0.0
+AEM.CV,Agnico Eagle Mines Limited,Toronto Stock Exchange,Gold And Silver Ores,,Materials,Keyword,
+HONA,Honeywell Aerospace Inc.,Toronto Stock Exchange,"Search, Detection, Navigation, Guidance, Aeronautical, and Nautical Systems and Instruments",,Industrials,Weak Keyword,0.45
+GWO.PFA,Great-West Lifeco Inc.,Toronto Stock Exchange,Life Insurance,,Financials,Hard Rule,
+BENZ,Mercedes-Benz Group AG,Toronto Stock Exchange,Motor Vehicles and Passenger Car Bodies,,Consumer Discretionary,Keyword,
+PYPL,"PayPal Holdings, Inc.",Toronto Stock Exchange,"Business Services, not elsewhere classified",,Unclassified,Still Unclassified,0.0
+BMW,Bayerische Motoren Werke Aktiengesellschaft,Toronto Stock Exchange,Motor Vehicles and Passenger Car Bodies,,Consumer Discretionary,Keyword,
+DHI,"D.R. Horton, Inc.",Toronto Stock Exchange,Operative Builders,,Unclassified,Still Unclassified,0.0
+CRWV,"CoreWeave, Inc.",Toronto Stock Exchange,"Computer Programming, Data Processing, And Other Computer Related Services",,Information Technology,Keyword,
+COIN,"Coinbase Global, Inc.",Toronto Stock Exchange,"Security and Commodity Brokers, Dealers, Exchanges, and Services",,Unclassified,Still Unclassified,0.0
+MSTR,Strategy Inc,Toronto Stock Exchange,Prepackaged Software,,Information Technology,Hard Rule,
+FISV,"Fiserv, Inc.",Toronto Stock Exchange,"Business Services, not elsewhere classified",,Unclassified,Still Unclassified,0.0
+RDDT,"Reddit, Inc.",Toronto Stock Exchange,"Computer Programming, Data Processing, And Other Computer Related Services",,Information Technology,Keyword,
+SMCI,"Super Micro Computer, Inc.",Toronto Stock Exchange,Computer And Office Equipment,,Information Technology,Keyword,
+LULU,lululemon athletica inc.,Toronto Stock Exchange,Apparel and Other Finished Products Made From Fabrics and Similar Materials,,Materials,Keyword,
+CADY,Cadillac Mines Corporation,Toronto Stock Exchange,Gold And Silver Ores,,Materials,Keyword,
+DGX,Digi Power X Inc.,Toronto Stock Exchange,"Computer Programming, Data Processing, And Other Computer Related Services",,Information Technology,Keyword,
+AMAP,AmapÃ¡ Minerals Holdings Inc.,Toronto Stock Exchange,Gold Ores,,Materials,Keyword,
+SLT,Saltire Capital Ltd.,Toronto Stock Exchange,Automotive Dealers and Gasoline Service Stations,,Energy,Keyword,
+IOM,Assure Holdings Corp.,Toronto Stock Exchange,"Miscellaneous Health And Allied Services, Not Elsewhere Classified",,Unclassified,Still Unclassified,0.0
+CVX,Chevron Corporation,Toronto Stock Exchange,Petroleum Refining,,Energy,Keyword,
+MCD,McDonald's Corporation,Toronto Stock Exchange,Eating Places,,Unclassified,Still Unclassified,0.0
+EDCU,Edge Copper Corporation,Toronto Stock Exchange,Metal Mining,,Materials,Keyword,

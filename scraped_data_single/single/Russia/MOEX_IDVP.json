@@ -1,0 +1,710 @@
+{
+  "symbol": "IDVP",
+  "exchange_code": "MOEX",
+  "company_name": "INVEST-DEVELOPMENT",
+  "main_url": "https://stockanalysis.com/quote/moex/IDVP/",
+  "scraped_at": "2026-08-17T05:13:15.545580",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/moex/IDVP/",
+      "scraped_at": "2026-08-17T05:13:19.821464",
+      "company_name": "INVEST-DEVELOPMENT (MOEX:IDVP)",
+      "price": "12,000",
+      "key_stats": {
+        "Market Cap": "25.33B",
+        "Revenue (ttm)": "21.85M-25.8%",
+        "Net Income": "242.29M+628.9%",
+        "EPS": "158.69+907.6%",
+        "Shares Out": "2.11M",
+        "PE Ratio": "75.62",
+        "Forward PE": "n/a",
+        "Dividend": "n/a",
+        "Ex-Dividend Date": "n/a",
+        "Volume": "1",
+        "Open": "12,000",
+        "Previous Close": "20,000",
+        "Day's Range": "12,000 - 12,000",
+        "52-Week Range": "12,000 - 62,000",
+        "Beta": "0.46",
+        "Analysts": "n/a",
+        "Price Target": "n/a",
+        "Earnings Date": "Aug 28, 2026"
+      }
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/moex/IDVP/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/moex/IDVP/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/moex/IDVP/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/moex/IDVP/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/moex/IDVP/financials/ratios/"
+    },
+    "statistics": {
+      "url": "https://stockanalysis.com/quote/moex/IDVP/statistics/",
+      "section": "statistics",
+      "scraped_at": "2026-08-17T05:14:19.668818",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [],
+          "rows": [
+            [
+              "Market Cap",
+              "25.33B"
+            ],
+            [
+              "Enterprise Value",
+              "26.35B"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [],
+          "rows": [
+            [
+              "Earnings Date",
+              "Aug 28, 2026"
+            ],
+            [
+              "Ex-Dividend Date",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [],
+          "rows": [
+            [
+              "Current Share Class",
+              "2.11M"
+            ],
+            [
+              "Shares Outstanding",
+              "2.11M"
+            ],
+            [
+              "Shares Change (YoY)",
+              "n/a"
+            ],
+            [
+              "Shares Change (QoQ)",
+              "+48.87%"
+            ],
+            [
+              "Owned by Insiders (%)",
+              "n/a"
+            ],
+            [
+              "Owned by Institutions (%)",
+              "n/a"
+            ],
+            [
+              "Float",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [],
+          "rows": [
+            [
+              "PE Ratio",
+              "75.62"
+            ],
+            [
+              "Forward PE",
+              "n/a"
+            ],
+            [
+              "PS Ratio",
+              "1,159.26"
+            ],
+            [
+              "PB Ratio",
+              "8.13"
+            ],
+            [
+              "P/TBV Ratio",
+              "9.25"
+            ],
+            [
+              "P/FCF Ratio",
+              "n/a"
+            ],
+            [
+              "P/OCF Ratio",
+              "n/a"
+            ],
+            [
+              "PEG Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [],
+          "rows": [
+            [
+              "EV / Earnings",
+              "108.77"
+            ],
+            [
+              "EV / Sales",
+              "n/a"
+            ],
+            [
+              "EV / EBITDA",
+              "n/a"
+            ],
+            [
+              "EV / EBIT",
+              "n/a"
+            ],
+            [
+              "EV / FCF",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [],
+          "rows": [
+            [
+              "Current Ratio",
+              "0.33"
+            ],
+            [
+              "Quick Ratio",
+              "0.00"
+            ],
+            [
+              "Debt / Equity",
+              "0.27"
+            ],
+            [
+              "Debt / EBITDA",
+              "n/a"
+            ],
+            [
+              "Debt / FCF",
+              "-45.50"
+            ],
+            [
+              "Interest Coverage",
+              "-8.15"
+            ]
+          ]
+        },
+        {
+          "table_index": 6,
+          "headers": [],
+          "rows": [
+            [
+              "Return on Equity (ROE)",
+              "9.36%"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "-7.23%"
+            ],
+            [
+              "Return on Invested Capital (ROIC)",
+              "-12.45%"
+            ],
+            [
+              "Return on Capital Employed (ROCE)",
+              "-11.50%"
+            ],
+            [
+              "Weighted Average Cost of Capital (WACC)",
+              "6.75%"
+            ],
+            [
+              "Revenue Per Employee",
+              "n/a"
+            ],
+            [
+              "Profits Per Employee",
+              "n/a"
+            ],
+            [
+              "Employee Count",
+              "n/a"
+            ],
+            [
+              "Asset Turnover",
+              "0.01"
+            ],
+            [
+              "Inventory Turnover",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 7,
+          "headers": [],
+          "rows": [
+            [
+              "Income Tax",
+              "-130.91M"
+            ],
+            [
+              "Effective Tax Rate",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 8,
+          "headers": [],
+          "rows": [
+            [
+              "Beta (5Y)",
+              "0.46"
+            ],
+            [
+              "52-Week Price Change",
+              "-81.25%"
+            ],
+            [
+              "50-Day Moving Average",
+              "49,680.00"
+            ],
+            [
+              "200-Day Moving Average",
+              "69,973.50"
+            ],
+            [
+              "Relative Strength Index (RSI)",
+              "26.60"
+            ],
+            [
+              "Average Volume (20 Days)",
+              "2"
+            ]
+          ]
+        },
+        {
+          "table_index": 9,
+          "headers": [],
+          "rows": [
+            [
+              "Short Interest",
+              "n/a"
+            ],
+            [
+              "Short Previous Month",
+              "n/a"
+            ],
+            [
+              "Short % of Shares Out",
+              "n/a"
+            ],
+            [
+              "Short % of Float",
+              "n/a"
+            ],
+            [
+              "Short Ratio (days to cover)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 10,
+          "headers": [],
+          "rows": [
+            [
+              "Revenue",
+              "21.85M"
+            ],
+            [
+              "Gross Profit",
+              "21.85M"
+            ],
+            [
+              "Operating Income",
+              "-494.25M"
+            ],
+            [
+              "Pretax Income",
+              "123.41M"
+            ],
+            [
+              "Net Income",
+              "242.29M"
+            ],
+            [
+              "EBITDA",
+              "-493.33M"
+            ],
+            [
+              "EBIT",
+              "-494.25M"
+            ],
+            [
+              "Earnings Per Share (EPS)",
+              "158.69"
+            ]
+          ]
+        },
+        {
+          "table_index": 11,
+          "headers": [],
+          "rows": [
+            [
+              "Cash & Cash Equivalents",
+              "950,000"
+            ],
+            [
+              "Total Debt",
+              "856.31M"
+            ],
+            [
+              "Net Cash",
+              "-855.36M"
+            ],
+            [
+              "Net Cash Per Share",
+              "-405.28"
+            ],
+            [
+              "Equity (Book Value)",
+              "3.12B"
+            ],
+            [
+              "Book Value Per Share",
+              "1,340.94"
+            ],
+            [
+              "Working Capital",
+              "-333.44M"
+            ]
+          ]
+        },
+        {
+          "table_index": 12,
+          "headers": [],
+          "rows": [
+            [
+              "Operating Cash Flow",
+              "-18.82M"
+            ],
+            [
+              "Capital Expenditures",
+              "n/a"
+            ],
+            [
+              "Depreciation & Amortization",
+              "919,000"
+            ],
+            [
+              "Net Borrowing",
+              "16.04M"
+            ],
+            [
+              "Free Cash Flow",
+              "-18.82M"
+            ],
+            [
+              "FCF Per Share",
+              "-8.92"
+            ]
+          ]
+        },
+        {
+          "table_index": 13,
+          "headers": [],
+          "rows": [
+            [
+              "Gross Margin",
+              "100.00%"
+            ],
+            [
+              "Operating Margin",
+              "-2,262.31%"
+            ],
+            [
+              "Pretax Margin",
+              "564.89%"
+            ],
+            [
+              "Profit Margin",
+              "1,109.04%"
+            ],
+            [
+              "EBITDA Margin",
+              "n/a"
+            ],
+            [
+              "EBIT Margin",
+              "n/a"
+            ],
+            [
+              "FCF Margin",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 14,
+          "headers": [],
+          "rows": [
+            [
+              "Dividend Per Share",
+              "n/a"
+            ],
+            [
+              "Dividend Yield",
+              "n/a"
+            ],
+            [
+              "Dividend Growth (YoY)",
+              "n/a"
+            ],
+            [
+              "Years of Dividend Growth",
+              "n/a"
+            ],
+            [
+              "Payout Ratio",
+              "n/a"
+            ],
+            [
+              "Buyback Yield",
+              "27.66%"
+            ],
+            [
+              "Shareholder Yield",
+              "27.66%"
+            ],
+            [
+              "Earnings Yield",
+              "0.96%"
+            ],
+            [
+              "FCF Yield",
+              "-0.07%"
+            ]
+          ]
+        },
+        {
+          "table_index": 15,
+          "headers": [],
+          "rows": [
+            [
+              "Lynch Fair Value",
+              "Upgrade"
+            ],
+            [
+              "Lynch Upside",
+              "Upgrade"
+            ],
+            [
+              "Graham Number",
+              "Upgrade"
+            ],
+            [
+              "Graham Upside",
+              "Upgrade"
+            ]
+          ]
+        },
+        {
+          "table_index": 16,
+          "headers": [],
+          "rows": [
+            [
+              "Last Split Date",
+              "n/a"
+            ],
+            [
+              "Split Type",
+              "n/a"
+            ],
+            [
+              "Split Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 17,
+          "headers": [],
+          "rows": [
+            [
+              "Altman Z-Score",
+              "n/a"
+            ],
+            [
+              "Piotroski F-Score",
+              "2"
+            ]
+          ]
+        }
+      ]
+    },
+    "market_cap": {
+      "url": "https://stockanalysis.com/quote/moex/IDVP/market-cap/",
+      "section": "market_cap",
+      "scraped_at": "2026-08-17T05:14:24.230124",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Market Cap",
+            "% Change"
+          ],
+          "rows": [
+            [
+              "Jun 27, 2022",
+              "25.33B",
+              "-77.78%"
+            ],
+            [
+              "Dec 30, 2020",
+              "113.97B",
+              "225.30%"
+            ],
+            [
+              "Dec 30, 2019",
+              "35.03B",
+              "75.66%"
+            ],
+            [
+              "Dec 19, 2016",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 30, 2015",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "May 21, 2015",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        }
+      ]
+    },
+    "revenue": {
+      "url": "https://stockanalysis.com/quote/moex/IDVP/revenue/",
+      "section": "revenue",
+      "scraped_at": "2026-08-17T05:14:28.826063",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year End",
+            "Revenue",
+            "Change",
+            "Growth"
+          ],
+          "rows": [
+            [
+              "Dec 31, 2022",
+              "33.27M",
+              "26.46M",
+              "389.12%"
+            ],
+            [
+              "Dec 31, 2021",
+              "6.80M",
+              "-",
+              "-"
+            ],
+            [
+              "Dec 31, 2020",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "Dec 31, 2019",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "Dec 31, 2018",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "Dec 31, 2017",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2016",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2015",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2014",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "url": "https://stockanalysis.com/quote/moex/IDVP/company/",
+      "scraped_at": "2026-08-17T05:14:34.672751",
+      "description": "Public Joint Stock Company INVEST-DEVELOPMENT engages in the design, reconstruction, construction, and overhaul of real estate in Russia.",
+      "company_details": {
+        "Country": "Russia",
+        "Founded": "2014",
+        "Industry": "Miscellaneous business Credit Institutions",
+        "CEO": "Vladimir Shteryanov",
+        "Website": "invest-development.ru",
+        "Ticker Symbol": "IDVP",
+        "Exchange": "Moscow Stock Exchange",
+        "Fiscal Year": "January - December",
+        "Reporting Currency": "RUB",
+        "SIC Code": "6159",
+        "Name": "Position",
+        "Vladimir Shteryanov": "Chief Executive Officer"
+      }
+    },
+    "history": {
+      "error": "Failed to load history",
+      "url": "https://stockanalysis.com/quote/moex/IDVP/history/"
+    }
+  },
+  "exchange_name": "Moscow Stock Exchange",
+  "country": "Russia"
+}

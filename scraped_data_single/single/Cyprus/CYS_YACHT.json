@@ -1,0 +1,762 @@
+{
+  "symbol": "YACHT",
+  "exchange_code": "CYS",
+  "company_name": "UPyachting Management PLC",
+  "main_url": "https://stockanalysis.com/quote/cys/YACHT/",
+  "scraped_at": "2026-08-14T21:06:45.737667",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/cys/YACHT/",
+      "scraped_at": "2026-08-14T21:06:46.565666",
+      "company_name": "UPyachting Management PLC (CYS:YACHT)",
+      "price": "0.8700",
+      "key_stats": {
+        "Market Cap": "13.05M-13.0%",
+        "Revenue": "n/a",
+        "Net Income": "n/a",
+        "EPS": "n/a",
+        "Shares Out": "15.00M",
+        "PE Ratio": "n/a",
+        "Forward PE": "n/a",
+        "Dividend": "n/a",
+        "Ex-Dividend Date": "n/a",
+        "Volume": "10",
+        "Open": "0.8700",
+        "Previous Close": "0.8400",
+        "Day's Range": "0.8700 - 0.8700",
+        "52-Week Range": "0.7900 - 1.1500",
+        "Beta": "-0.04",
+        "Analysts": "n/a",
+        "Price Target": "n/a",
+        "Earnings Date": "n/a"
+      }
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/cys/YACHT/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/cys/YACHT/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/cys/YACHT/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/cys/YACHT/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/cys/YACHT/financials/ratios/"
+    },
+    "statistics": {
+      "url": "https://stockanalysis.com/quote/cys/YACHT/statistics/",
+      "section": "statistics",
+      "scraped_at": "2026-08-14T21:07:24.681936",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [],
+          "rows": [
+            [
+              "Market Cap",
+              "13.05M"
+            ],
+            [
+              "Enterprise Value",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [],
+          "rows": [
+            [
+              "Earnings Date",
+              "n/a"
+            ],
+            [
+              "Ex-Dividend Date",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [],
+          "rows": [
+            [
+              "Current Share Class",
+              "15.00M"
+            ],
+            [
+              "Shares Outstanding",
+              "15.00M"
+            ],
+            [
+              "Shares Change (YoY)",
+              "n/a"
+            ],
+            [
+              "Shares Change (QoQ)",
+              "n/a"
+            ],
+            [
+              "Owned by Insiders (%)",
+              "74.00%"
+            ],
+            [
+              "Owned by Institutions (%)",
+              "n/a"
+            ],
+            [
+              "Float",
+              "3.90M"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [],
+          "rows": [
+            [
+              "PE Ratio",
+              "n/a"
+            ],
+            [
+              "Forward PE",
+              "n/a"
+            ],
+            [
+              "PS Ratio",
+              "n/a"
+            ],
+            [
+              "PB Ratio",
+              "n/a"
+            ],
+            [
+              "P/TBV Ratio",
+              "n/a"
+            ],
+            [
+              "P/FCF Ratio",
+              "n/a"
+            ],
+            [
+              "P/OCF Ratio",
+              "n/a"
+            ],
+            [
+              "PEG Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [],
+          "rows": [
+            [
+              "EV / Earnings",
+              "n/a"
+            ],
+            [
+              "EV / Sales",
+              "n/a"
+            ],
+            [
+              "EV / EBITDA",
+              "n/a"
+            ],
+            [
+              "EV / EBIT",
+              "n/a"
+            ],
+            [
+              "EV / FCF",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [],
+          "rows": [
+            [
+              "Current Ratio",
+              "n/a"
+            ],
+            [
+              "Quick Ratio",
+              "n/a"
+            ],
+            [
+              "Debt / Equity",
+              "n/a"
+            ],
+            [
+              "Debt / EBITDA",
+              "n/a"
+            ],
+            [
+              "Debt / FCF",
+              "n/a"
+            ],
+            [
+              "Interest Coverage",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 6,
+          "headers": [],
+          "rows": [
+            [
+              "Return on Equity (ROE)",
+              "n/a"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "n/a"
+            ],
+            [
+              "Return on Invested Capital (ROIC)",
+              "n/a"
+            ],
+            [
+              "Return on Capital Employed (ROCE)",
+              "n/a"
+            ],
+            [
+              "Weighted Average Cost of Capital (WACC)",
+              "4.01%"
+            ],
+            [
+              "Revenue Per Employee",
+              "n/a"
+            ],
+            [
+              "Profits Per Employee",
+              "n/a"
+            ],
+            [
+              "Employee Count",
+              "n/a"
+            ],
+            [
+              "Asset Turnover",
+              "n/a"
+            ],
+            [
+              "Inventory Turnover",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 7,
+          "headers": [],
+          "rows": [
+            [
+              "Income Tax",
+              "n/a"
+            ],
+            [
+              "Effective Tax Rate",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 8,
+          "headers": [],
+          "rows": [
+            [
+              "Beta (5Y)",
+              "-0.04"
+            ],
+            [
+              "52-Week Price Change",
+              "-13.00%"
+            ],
+            [
+              "50-Day Moving Average",
+              "0.89"
+            ],
+            [
+              "200-Day Moving Average",
+              "n/a"
+            ],
+            [
+              "Relative Strength Index (RSI)",
+              "44.26"
+            ],
+            [
+              "Average Volume (20 Days)",
+              "4,635"
+            ]
+          ]
+        },
+        {
+          "table_index": 9,
+          "headers": [],
+          "rows": [
+            [
+              "Short Interest",
+              "n/a"
+            ],
+            [
+              "Short Previous Month",
+              "n/a"
+            ],
+            [
+              "Short % of Shares Out",
+              "n/a"
+            ],
+            [
+              "Short % of Float",
+              "n/a"
+            ],
+            [
+              "Short Ratio (days to cover)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 10,
+          "headers": [],
+          "rows": [
+            [
+              "Revenue",
+              "n/a"
+            ],
+            [
+              "Gross Profit",
+              "n/a"
+            ],
+            [
+              "Operating Income",
+              "n/a"
+            ],
+            [
+              "Pretax Income",
+              "n/a"
+            ],
+            [
+              "Net Income",
+              "n/a"
+            ],
+            [
+              "EBITDA",
+              "n/a"
+            ],
+            [
+              "EBIT",
+              "n/a"
+            ],
+            [
+              "Earnings Per Share (EPS)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 11,
+          "headers": [],
+          "rows": [
+            [
+              "Cash & Cash Equivalents",
+              "n/a"
+            ],
+            [
+              "Total Debt",
+              "n/a"
+            ],
+            [
+              "Net Cash",
+              "n/a"
+            ],
+            [
+              "Net Cash Per Share",
+              "n/a"
+            ],
+            [
+              "Equity (Book Value)",
+              "n/a"
+            ],
+            [
+              "Book Value Per Share",
+              "n/a"
+            ],
+            [
+              "Working Capital",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 12,
+          "headers": [],
+          "rows": [
+            [
+              "Operating Cash Flow",
+              "n/a"
+            ],
+            [
+              "Capital Expenditures",
+              "n/a"
+            ],
+            [
+              "Depreciation & Amortization",
+              "n/a"
+            ],
+            [
+              "Net Borrowing",
+              "n/a"
+            ],
+            [
+              "Free Cash Flow",
+              "n/a"
+            ],
+            [
+              "FCF Per Share",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 13,
+          "headers": [],
+          "rows": [
+            [
+              "Gross Margin",
+              "n/a"
+            ],
+            [
+              "Operating Margin",
+              "n/a"
+            ],
+            [
+              "Pretax Margin",
+              "n/a"
+            ],
+            [
+              "Profit Margin",
+              "n/a"
+            ],
+            [
+              "EBITDA Margin",
+              "n/a"
+            ],
+            [
+              "EBIT Margin",
+              "n/a"
+            ],
+            [
+              "FCF Margin",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 14,
+          "headers": [],
+          "rows": [
+            [
+              "Dividend Per Share",
+              "n/a"
+            ],
+            [
+              "Dividend Yield",
+              "n/a"
+            ],
+            [
+              "Dividend Growth (YoY)",
+              "n/a"
+            ],
+            [
+              "Years of Dividend Growth",
+              "n/a"
+            ],
+            [
+              "Payout Ratio",
+              "n/a"
+            ],
+            [
+              "Buyback Yield",
+              "n/a"
+            ],
+            [
+              "Shareholder Yield",
+              "n/a"
+            ],
+            [
+              "Earnings Yield",
+              "n/a"
+            ],
+            [
+              "FCF Yield",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 15,
+          "headers": [],
+          "rows": [
+            [
+              "Lynch Fair Value",
+              "n/a"
+            ],
+            [
+              "Lynch Upside",
+              "n/a"
+            ],
+            [
+              "Graham Number",
+              "n/a"
+            ],
+            [
+              "Graham Upside",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 16,
+          "headers": [],
+          "rows": [
+            [
+              "Last Split Date",
+              "n/a"
+            ],
+            [
+              "Split Type",
+              "n/a"
+            ],
+            [
+              "Split Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 17,
+          "headers": [],
+          "rows": [
+            [
+              "Altman Z-Score",
+              "n/a"
+            ],
+            [
+              "Piotroski F-Score",
+              "n/a"
+            ]
+          ]
+        }
+      ]
+    },
+    "market_cap": {
+      "url": "https://stockanalysis.com/quote/cys/YACHT/market-cap/",
+      "section": "market_cap",
+      "scraped_at": "2026-08-14T21:07:32.592587",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Market Cap",
+            "% Change"
+          ],
+          "rows": [
+            [
+              "Jun 23, 2026",
+              "13.05M",
+              "41.46%"
+            ],
+            [
+              "Dec 12, 2024",
+              "9.23M",
+              "36.67%"
+            ],
+            [
+              "Dec 20, 2023",
+              "6.75M",
+              "7.40%"
+            ],
+            [
+              "Dec 27, 2022",
+              "6.29M",
+              "15.84%"
+            ],
+            [
+              "Nov 15, 2022",
+              "5.43M",
+              "-"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Company",
+            "Market Cap"
+          ],
+          "rows": [
+            [
+              "Leptos Calypso Hotels Public",
+              "25.80M"
+            ],
+            [
+              "K. Kythreotis Holdings Public",
+              "25.47M"
+            ],
+            [
+              "Wealthavenue",
+              "23.95M"
+            ],
+            [
+              "Cyprus Trading Corporation",
+              "20.70M"
+            ],
+            [
+              "Cosmos Insurance Company Public",
+              "18.19M"
+            ],
+            [
+              "Minerva Insurance Company Public",
+              "12.63M"
+            ],
+            [
+              "Mitsides Public Company",
+              "10.25M"
+            ],
+            [
+              "Lordos United Public",
+              "10.21M"
+            ]
+          ]
+        }
+      ]
+    },
+    "revenue": {
+      "error": "Failed to load revenue",
+      "url": "https://stockanalysis.com/quote/cys/YACHT/revenue/"
+    },
+    "profile": {
+      "url": "https://stockanalysis.com/quote/cys/YACHT/company/",
+      "scraped_at": "2026-08-14T21:07:44.287808",
+      "description": "UPyachting Management PLC engages in operating yachts in marinas in Cyprus.",
+      "company_details": {
+        "Country": "Cyprus",
+        "Founded": "2022",
+        "Industry": "Water Transportation",
+        "Website": "upyachting.eu",
+        "Ticker Symbol": "YACHT",
+        "Exchange": "Cyprus Stock Exchange",
+        "Reporting Currency": "EUR",
+        "SIC Code": "4400"
+      }
+    },
+    "history": {
+      "url": "https://stockanalysis.com/quote/cys/YACHT/history/",
+      "section": "history",
+      "scraped_at": "2026-08-14T21:07:48.907139",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Open",
+            "High",
+            "Low",
+            "Close",
+            "Adj. Close",
+            "Change",
+            "Volume"
+          ],
+          "rows": [
+            [
+              "Jun 23, 2026",
+              "0.87",
+              "0.87",
+              "0.87",
+              "0.87",
+              "0.87",
+              "3.57%",
+              "10"
+            ],
+            [
+              "Apr 9, 2026",
+              "0.84",
+              "0.84",
+              "0.84",
+              "0.84",
+              "0.84",
+              "-",
+              "2,275"
+            ],
+            [
+              "Apr 8, 2026",
+              "0.80",
+              "0.84",
+              "0.80",
+              "0.84",
+              "0.84",
+              "-0.59%",
+              "6,000"
+            ],
+            [
+              "Feb 27, 2026",
+              "0.85",
+              "0.85",
+              "0.85",
+              "0.85",
+              "0.85",
+              "6.96%",
+              "100"
+            ],
+            [
+              "Feb 12, 2026",
+              "0.79",
+              "0.79",
+              "0.79",
+              "0.79",
+              "0.79",
+              "-",
+              "1,001"
+            ],
+            [
+              "Feb 11, 2026",
+              "0.79",
+              "0.80",
+              "0.79",
+              "0.79",
+              "0.79",
+              "-0.63%",
+              "2,850"
+            ],
+            [
+              "Feb 10, 2026",
+              "0.80",
+              "0.80",
+              "0.80",
+              "0.80",
+              "0.80",
+              "-19.70%",
+              "1,000"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "exchange_name": "Cyprus Stock Exchange",
+  "country": "Cyprus"
+}

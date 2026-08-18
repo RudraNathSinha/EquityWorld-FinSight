@@ -1,0 +1,740 @@
+{
+  "symbol": "KBSB",
+  "exchange_code": "MOEX",
+  "company_name": "TNS energo Kuban",
+  "main_url": "https://stockanalysis.com/quote/moex/KBSB/",
+  "scraped_at": "2026-08-17T06:38:56.233142",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/moex/KBSB/",
+      "scraped_at": "2026-08-17T06:39:19.246199",
+      "company_name": "TNS energo Kuban (MOEX:KBSB)",
+      "price": "159.00",
+      "key_stats": {
+        "Market Cap": "2.69B",
+        "Revenue (ttm)": "68.19B+9.4%",
+        "Net Income": "275.22M",
+        "EPS": "n/a",
+        "Shares Out": "16.90M",
+        "PE Ratio": "9.76",
+        "Forward PE": "n/a",
+        "Dividend": "n/a",
+        "Ex-Dividend Date": "n/a",
+        "Volume": "1,850",
+        "Open": "158.50",
+        "Previous Close": "158.00",
+        "Day's Range": "154.00 - 161.00",
+        "52-Week Range": "75.50 - 265.50",
+        "Beta": "-0.02",
+        "Analysts": "n/a",
+        "Price Target": "n/a",
+        "Earnings Date": "Sep 25, 2026"
+      }
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/moex/KBSB/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/moex/KBSB/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/moex/KBSB/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/moex/KBSB/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/moex/KBSB/financials/ratios/"
+    },
+    "statistics": {
+      "url": "https://stockanalysis.com/quote/moex/KBSB/statistics/",
+      "section": "statistics",
+      "scraped_at": "2026-08-17T06:41:32.331457",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [],
+          "rows": [
+            [
+              "Market Cap",
+              "2.69B"
+            ],
+            [
+              "Enterprise Value",
+              "5.91B"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [],
+          "rows": [
+            [
+              "Earnings Date",
+              "Sep 25, 2026"
+            ],
+            [
+              "Ex-Dividend Date",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [],
+          "rows": [
+            [
+              "Current Share Class",
+              "16.90M"
+            ],
+            [
+              "Shares Outstanding",
+              "16.90M"
+            ],
+            [
+              "Shares Change (YoY)",
+              "n/a"
+            ],
+            [
+              "Shares Change (QoQ)",
+              "n/a"
+            ],
+            [
+              "Owned by Insiders (%)",
+              "n/a"
+            ],
+            [
+              "Owned by Institutions (%)",
+              "n/a"
+            ],
+            [
+              "Float",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [],
+          "rows": [
+            [
+              "PE Ratio",
+              "9.76"
+            ],
+            [
+              "Forward PE",
+              "n/a"
+            ],
+            [
+              "PS Ratio",
+              "0.04"
+            ],
+            [
+              "PB Ratio",
+              "1.42"
+            ],
+            [
+              "P/TBV Ratio",
+              "1.42"
+            ],
+            [
+              "P/FCF Ratio",
+              "n/a"
+            ],
+            [
+              "P/OCF Ratio",
+              "n/a"
+            ],
+            [
+              "PEG Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [],
+          "rows": [
+            [
+              "EV / Earnings",
+              "21.46"
+            ],
+            [
+              "EV / Sales",
+              "0.09"
+            ],
+            [
+              "EV / EBITDA",
+              "7.65"
+            ],
+            [
+              "EV / EBIT",
+              "8.56"
+            ],
+            [
+              "EV / FCF",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [],
+          "rows": [
+            [
+              "Current Ratio",
+              "0.91"
+            ],
+            [
+              "Quick Ratio",
+              "0.90"
+            ],
+            [
+              "Debt / Equity",
+              "2.64"
+            ],
+            [
+              "Debt / EBITDA",
+              "6.37"
+            ],
+            [
+              "Debt / FCF",
+              "n/a"
+            ],
+            [
+              "Interest Coverage",
+              "1.12"
+            ]
+          ]
+        },
+        {
+          "table_index": 6,
+          "headers": [],
+          "rows": [
+            [
+              "Return on Equity (ROE)",
+              "51.91%"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "3.53%"
+            ],
+            [
+              "Return on Invested Capital (ROIC)",
+              "8.19%"
+            ],
+            [
+              "Return on Capital Employed (ROCE)",
+              "27.35%"
+            ],
+            [
+              "Weighted Average Cost of Capital (WACC)",
+              "7.78%"
+            ],
+            [
+              "Revenue Per Employee",
+              "44.08M"
+            ],
+            [
+              "Profits Per Employee",
+              "177,903"
+            ],
+            [
+              "Employee Count",
+              "1,547"
+            ],
+            [
+              "Asset Turnover",
+              "5.48"
+            ],
+            [
+              "Inventory Turnover",
+              "4,441.91"
+            ]
+          ]
+        },
+        {
+          "table_index": 7,
+          "headers": [],
+          "rows": [
+            [
+              "Income Tax",
+              "80.66M"
+            ],
+            [
+              "Effective Tax Rate",
+              "22.67%"
+            ]
+          ]
+        },
+        {
+          "table_index": 8,
+          "headers": [],
+          "rows": [
+            [
+              "Beta (5Y)",
+              "-0.02"
+            ],
+            [
+              "52-Week Price Change",
+              "+22.78%"
+            ],
+            [
+              "50-Day Moving Average",
+              "154.44"
+            ],
+            [
+              "200-Day Moving Average",
+              "148.48"
+            ],
+            [
+              "Relative Strength Index (RSI)",
+              "47.62"
+            ],
+            [
+              "Average Volume (20 Days)",
+              "2,650"
+            ]
+          ]
+        },
+        {
+          "table_index": 9,
+          "headers": [],
+          "rows": [
+            [
+              "Short Interest",
+              "n/a"
+            ],
+            [
+              "Short Previous Month",
+              "n/a"
+            ],
+            [
+              "Short % of Shares Out",
+              "n/a"
+            ],
+            [
+              "Short % of Float",
+              "n/a"
+            ],
+            [
+              "Short Ratio (days to cover)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 10,
+          "headers": [],
+          "rows": [
+            [
+              "Revenue",
+              "68.19B"
+            ],
+            [
+              "Gross Profit",
+              "16.48B"
+            ],
+            [
+              "Operating Income",
+              "703.61M"
+            ],
+            [
+              "Pretax Income",
+              "355.88M"
+            ],
+            [
+              "Net Income",
+              "275.22M"
+            ],
+            [
+              "EBITDA",
+              "785.73M"
+            ],
+            [
+              "EBIT",
+              "703.61M"
+            ],
+            [
+              "Earnings Per Share (EPS)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 11,
+          "headers": [],
+          "rows": [
+            [
+              "Cash & Cash Equivalents",
+              "220.65M"
+            ],
+            [
+              "Total Debt",
+              "5.00B"
+            ],
+            [
+              "Net Cash",
+              "-4.78B"
+            ],
+            [
+              "Net Cash Per Share",
+              "-283.00"
+            ],
+            [
+              "Equity (Book Value)",
+              "1.90B"
+            ],
+            [
+              "Book Value Per Share",
+              "n/a"
+            ],
+            [
+              "Working Capital",
+              "-1.05B"
+            ]
+          ]
+        },
+        {
+          "table_index": 12,
+          "headers": [],
+          "rows": [
+            [
+              "Operating Cash Flow",
+              "n/a"
+            ],
+            [
+              "Capital Expenditures",
+              "n/a"
+            ],
+            [
+              "Depreciation & Amortization",
+              "n/a"
+            ],
+            [
+              "Net Borrowing",
+              "n/a"
+            ],
+            [
+              "Free Cash Flow",
+              "n/a"
+            ],
+            [
+              "FCF Per Share",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 13,
+          "headers": [],
+          "rows": [
+            [
+              "Gross Margin",
+              "24.17%"
+            ],
+            [
+              "Operating Margin",
+              "1.03%"
+            ],
+            [
+              "Pretax Margin",
+              "0.52%"
+            ],
+            [
+              "Profit Margin",
+              "0.40%"
+            ],
+            [
+              "EBITDA Margin",
+              "1.15%"
+            ],
+            [
+              "EBIT Margin",
+              "1.03%"
+            ],
+            [
+              "FCF Margin",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 14,
+          "headers": [],
+          "rows": [
+            [
+              "Dividend Per Share",
+              "n/a"
+            ],
+            [
+              "Dividend Yield",
+              "n/a"
+            ],
+            [
+              "Dividend Growth (YoY)",
+              "n/a"
+            ],
+            [
+              "Years of Dividend Growth",
+              "n/a"
+            ],
+            [
+              "Payout Ratio",
+              "n/a"
+            ],
+            [
+              "Buyback Yield",
+              "n/a"
+            ],
+            [
+              "Shareholder Yield",
+              "n/a"
+            ],
+            [
+              "Earnings Yield",
+              "10.25%"
+            ],
+            [
+              "FCF Yield",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 15,
+          "headers": [],
+          "rows": [
+            [
+              "Lynch Fair Value",
+              "n/a"
+            ],
+            [
+              "Lynch Upside",
+              "n/a"
+            ],
+            [
+              "Graham Number",
+              "n/a"
+            ],
+            [
+              "Graham Upside",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 16,
+          "headers": [],
+          "rows": [
+            [
+              "Last Split Date",
+              "n/a"
+            ],
+            [
+              "Split Type",
+              "n/a"
+            ],
+            [
+              "Split Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 17,
+          "headers": [],
+          "rows": [
+            [
+              "Altman Z-Score",
+              "n/a"
+            ],
+            [
+              "Piotroski F-Score",
+              "3"
+            ]
+          ]
+        }
+      ]
+    },
+    "market_cap": {
+      "url": "https://stockanalysis.com/quote/moex/KBSB/market-cap/",
+      "section": "market_cap",
+      "scraped_at": "2026-08-17T06:41:38.354312",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Market Cap",
+            "% Change"
+          ],
+          "rows": [
+            [
+              "Jul 8, 2022",
+              "2.69B",
+              "13.98%"
+            ],
+            [
+              "Dec 30, 2021",
+              "2.36B",
+              "8.56%"
+            ],
+            [
+              "Dec 30, 2020",
+              "2.17B",
+              "-2.65%"
+            ],
+            [
+              "Dec 30, 2019",
+              "2.23B",
+              "-0.95%"
+            ],
+            [
+              "Dec 29, 2018",
+              "2.25B",
+              "-10.00%"
+            ],
+            [
+              "Dec 12, 2017",
+              "2.50B",
+              "-3.99%"
+            ],
+            [
+              "Dec 30, 2016",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 30, 2015",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 30, 2014",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 30, 2013",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 28, 2012",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        }
+      ]
+    },
+    "revenue": {
+      "url": "https://stockanalysis.com/quote/moex/KBSB/revenue/",
+      "section": "revenue",
+      "scraped_at": "2026-08-17T06:41:43.640893",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year End",
+            "Revenue",
+            "Change",
+            "Growth"
+          ],
+          "rows": [
+            [
+              "Dec 31, 2021",
+              "65.37B",
+              "5.75B",
+              "9.64%"
+            ],
+            [
+              "Dec 31, 2020",
+              "59.62B",
+              "888.62M",
+              "1.51%"
+            ],
+            [
+              "Dec 31, 2019",
+              "58.73B",
+              "3.10B",
+              "5.57%"
+            ],
+            [
+              "Dec 31, 2018",
+              "55.64B",
+              "3.09B",
+              "5.89%"
+            ],
+            [
+              "Dec 31, 2017",
+              "52.54B",
+              "3.27B",
+              "6.63%"
+            ],
+            [
+              "Dec 31, 2016",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2015",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2014",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2013",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2012",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "url": "https://stockanalysis.com/quote/moex/KBSB/company/",
+      "scraped_at": "2026-08-17T06:41:50.008539",
+      "description": "Public Joint Stock Company \"TNS energo Kuban\" purchases and sells electric energy in the Krasnodar Territory and the Republic of Adygea.",
+      "company_details": {
+        "Country": "Russia",
+        "Founded": "2006",
+        "Industry": "Electric Services",
+        "Employees": "1,547",
+        "Phone": "7 861 262 3900",
+        "Website": "kuban.tns-e.ru",
+        "Ticker Symbol": "KBSB",
+        "Exchange": "Moscow Stock Exchange",
+        "Fiscal Year": "January - December",
+        "Reporting Currency": "RUB",
+        "SIC Code": "4911"
+      }
+    },
+    "history": {
+      "error": "Failed to load history",
+      "url": "https://stockanalysis.com/quote/moex/KBSB/history/"
+    }
+  },
+  "exchange_name": "Moscow Stock Exchange",
+  "country": "Russia"
+}

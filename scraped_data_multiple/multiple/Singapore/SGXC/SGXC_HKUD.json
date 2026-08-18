@@ -1,0 +1,55 @@
+{
+  "symbol": "HKUD",
+  "exchange_code": "SGXC",
+  "company_name": "Kuaishou Technology",
+  "main_url": "https://stockanalysis.com/quote/sgxc/HKUD/",
+  "scraped_at": "2026-08-14T04:24:54.682183",
+  "sections": {
+    "overview": {
+      "error": "Failed",
+      "url": "https://stockanalysis.com/quote/sgxc/HKUD/"
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/sgxc/HKUD/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/sgxc/HKUD/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/sgxc/HKUD/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/sgxc/HKUD/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/sgxc/HKUD/financials/ratios/"
+    },
+    "statistics": {
+      "error": "Failed to load statistics",
+      "url": "https://stockanalysis.com/quote/sgxc/HKUD/statistics/"
+    },
+    "market_cap": {
+      "error": "Failed to load market_cap",
+      "url": "https://stockanalysis.com/quote/sgxc/HKUD/market-cap/"
+    },
+    "revenue": {
+      "error": "Failed to load revenue",
+      "url": "https://stockanalysis.com/quote/sgxc/HKUD/revenue/"
+    },
+    "profile": {
+      "error": "Failed",
+      "url": "https://stockanalysis.com/quote/sgxc/HKUD/company/"
+    },
+    "history": {
+      "error": "Failed to load history",
+      "url": "https://stockanalysis.com/quote/sgxc/HKUD/history/"
+    }
+  },
+  "exchange_name": "Singapore Exchange - Catalist",
+  "country": "Singapore"
+}

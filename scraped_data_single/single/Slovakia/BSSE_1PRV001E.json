@@ -1,0 +1,863 @@
+{
+  "symbol": "1PRV001E",
+  "exchange_code": "BSSE",
+  "company_name": "PrvÃ¡ strategickÃ¡, a.s.",
+  "main_url": "https://stockanalysis.com/quote/bsse/1PRV001E/",
+  "scraped_at": "2026-08-13T23:49:32.967326",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/bsse/1PRV001E/",
+      "scraped_at": "2026-08-13T23:49:34.140236",
+      "company_name": "PrvÃ¡ strategickÃ¡, a.s. (BSSE:1PRV001E)",
+      "price": "1.000",
+      "key_stats": {
+        "Market Cap": "616.34K-52.4%",
+        "Revenue (ttm)": "29.68M-12.1%",
+        "Net Income": "-68.10K",
+        "EPS": "-0.10",
+        "Shares Out": "616.34K",
+        "PE Ratio": "n/a",
+        "Forward PE": "n/a",
+        "Dividend": "n/a",
+        "Ex-Dividend Date": "n/a",
+        "Volume": "10",
+        "Open": "1.000",
+        "Previous Close": "1.500",
+        "Day's Range": "1.000 - 1.000",
+        "52-Week Range": "1.000 - 2.100",
+        "Beta": "-0.02",
+        "Analysts": "n/a",
+        "Price Target": "n/a",
+        "Earnings Date": "Sep 25, 2026"
+      }
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/bsse/1PRV001E/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/bsse/1PRV001E/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/bsse/1PRV001E/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/bsse/1PRV001E/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/bsse/1PRV001E/financials/ratios/"
+    },
+    "statistics": {
+      "url": "https://stockanalysis.com/quote/bsse/1PRV001E/statistics/",
+      "section": "statistics",
+      "scraped_at": "2026-08-13T23:50:13.584228",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [],
+          "rows": [
+            [
+              "Market Cap",
+              "616,338"
+            ],
+            [
+              "Enterprise Value",
+              "12.10M"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [],
+          "rows": [
+            [
+              "Earnings Date",
+              "Sep 25, 2026"
+            ],
+            [
+              "Ex-Dividend Date",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 2,
+          "headers": [],
+          "rows": [
+            [
+              "Current Share Class",
+              "616,338"
+            ],
+            [
+              "Shares Outstanding",
+              "616,338"
+            ],
+            [
+              "Shares Change (YoY)",
+              "n/a"
+            ],
+            [
+              "Shares Change (QoQ)",
+              "n/a"
+            ],
+            [
+              "Owned by Insiders (%)",
+              "n/a"
+            ],
+            [
+              "Owned by Institutions (%)",
+              "n/a"
+            ],
+            [
+              "Float",
+              "143,926"
+            ]
+          ]
+        },
+        {
+          "table_index": 3,
+          "headers": [],
+          "rows": [
+            [
+              "PE Ratio",
+              "n/a"
+            ],
+            [
+              "Forward PE",
+              "n/a"
+            ],
+            [
+              "PS Ratio",
+              "0.02"
+            ],
+            [
+              "PB Ratio",
+              "0.07"
+            ],
+            [
+              "P/TBV Ratio",
+              "0.16"
+            ],
+            [
+              "P/FCF Ratio",
+              "n/a"
+            ],
+            [
+              "P/OCF Ratio",
+              "0.92"
+            ],
+            [
+              "PEG Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 4,
+          "headers": [],
+          "rows": [
+            [
+              "EV / Earnings",
+              "n/a"
+            ],
+            [
+              "EV / Sales",
+              "0.41"
+            ],
+            [
+              "EV / EBITDA",
+              "46.74"
+            ],
+            [
+              "EV / EBIT",
+              "n/a"
+            ],
+            [
+              "EV / FCF",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 5,
+          "headers": [],
+          "rows": [
+            [
+              "Current Ratio",
+              "0.64"
+            ],
+            [
+              "Quick Ratio",
+              "0.26"
+            ],
+            [
+              "Debt / Equity",
+              "1.17"
+            ],
+            [
+              "Debt / EBITDA",
+              "25.68"
+            ],
+            [
+              "Debt / FCF",
+              "-3.57"
+            ],
+            [
+              "Interest Coverage",
+              "-4.09"
+            ]
+          ]
+        },
+        {
+          "table_index": 6,
+          "headers": [],
+          "rows": [
+            [
+              "Return on Equity (ROE)",
+              "-1.28%"
+            ],
+            [
+              "Return on Assets (ROA)",
+              "-2.02%"
+            ],
+            [
+              "Return on Invested Capital (ROIC)",
+              "-5.83%"
+            ],
+            [
+              "Return on Capital Employed (ROCE)",
+              "-8.50%"
+            ],
+            [
+              "Weighted Average Cost of Capital (WACC)",
+              "2.04%"
+            ],
+            [
+              "Revenue Per Employee",
+              "114,583"
+            ],
+            [
+              "Profits Per Employee",
+              "-263"
+            ],
+            [
+              "Employee Count",
+              "259"
+            ],
+            [
+              "Asset Turnover",
+              "0.90"
+            ],
+            [
+              "Inventory Turnover",
+              "3.12"
+            ]
+          ]
+        },
+        {
+          "table_index": 7,
+          "headers": [],
+          "rows": [
+            [
+              "Income Tax",
+              "-125,464"
+            ],
+            [
+              "Effective Tax Rate",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 8,
+          "headers": [],
+          "rows": [
+            [
+              "Beta (5Y)",
+              "-0.02"
+            ],
+            [
+              "52-Week Price Change",
+              "-52.38%"
+            ],
+            [
+              "50-Day Moving Average",
+              "2.72"
+            ],
+            [
+              "200-Day Moving Average",
+              "2.21"
+            ],
+            [
+              "Relative Strength Index (RSI)",
+              "24.69"
+            ],
+            [
+              "Average Volume (20 Days)",
+              "73"
+            ]
+          ]
+        },
+        {
+          "table_index": 9,
+          "headers": [],
+          "rows": [
+            [
+              "Short Interest",
+              "n/a"
+            ],
+            [
+              "Short Previous Month",
+              "n/a"
+            ],
+            [
+              "Short % of Shares Out",
+              "n/a"
+            ],
+            [
+              "Short % of Float",
+              "n/a"
+            ],
+            [
+              "Short Ratio (days to cover)",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 10,
+          "headers": [],
+          "rows": [
+            [
+              "Revenue",
+              "29.68M"
+            ],
+            [
+              "Gross Profit",
+              "5.80M"
+            ],
+            [
+              "Operating Income",
+              "-1.06M"
+            ],
+            [
+              "Pretax Income",
+              "-229,030"
+            ],
+            [
+              "Net Income",
+              "-68,095"
+            ],
+            [
+              "EBITDA",
+              "415,832"
+            ],
+            [
+              "EBIT",
+              "-1.06M"
+            ],
+            [
+              "Loss Per Share",
+              "-0.10"
+            ]
+          ]
+        },
+        {
+          "table_index": 11,
+          "headers": [],
+          "rows": [
+            [
+              "Cash & Cash Equivalents",
+              "182,890"
+            ],
+            [
+              "Total Debt",
+              "10.68M"
+            ],
+            [
+              "Net Cash",
+              "-10.49M"
+            ],
+            [
+              "Net Cash Per Share",
+              "-17.03"
+            ],
+            [
+              "Equity (Book Value)",
+              "9.13M"
+            ],
+            [
+              "Book Value Per Share",
+              "9.74"
+            ],
+            [
+              "Working Capital",
+              "-8.04M"
+            ]
+          ]
+        },
+        {
+          "table_index": 12,
+          "headers": [],
+          "rows": [
+            [
+              "Operating Cash Flow",
+              "667,170"
+            ],
+            [
+              "Capital Expenditures",
+              "-3.66M"
+            ],
+            [
+              "Depreciation & Amortization",
+              "1.48M"
+            ],
+            [
+              "Net Borrowing",
+              "618,896"
+            ],
+            [
+              "Free Cash Flow",
+              "-2.99M"
+            ],
+            [
+              "FCF Per Share",
+              "-4.85"
+            ]
+          ]
+        },
+        {
+          "table_index": 13,
+          "headers": [],
+          "rows": [
+            [
+              "Gross Margin",
+              "19.56%"
+            ],
+            [
+              "Operating Margin",
+              "-3.57%"
+            ],
+            [
+              "Pretax Margin",
+              "-0.77%"
+            ],
+            [
+              "Profit Margin",
+              "-0.23%"
+            ],
+            [
+              "EBITDA Margin",
+              "1.40%"
+            ],
+            [
+              "EBIT Margin",
+              "-3.57%"
+            ],
+            [
+              "FCF Margin",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 14,
+          "headers": [],
+          "rows": [
+            [
+              "Dividend Per Share",
+              "n/a"
+            ],
+            [
+              "Dividend Yield",
+              "n/a"
+            ],
+            [
+              "Dividend Growth (YoY)",
+              "n/a"
+            ],
+            [
+              "Years of Dividend Growth",
+              "n/a"
+            ],
+            [
+              "Payout Ratio",
+              "n/a"
+            ],
+            [
+              "Buyback Yield",
+              "-10.48%"
+            ],
+            [
+              "Shareholder Yield",
+              "-10.48%"
+            ],
+            [
+              "Earnings Yield",
+              "-11.05%"
+            ],
+            [
+              "FCF Yield",
+              "-485.46%"
+            ]
+          ]
+        },
+        {
+          "table_index": 15,
+          "headers": [],
+          "rows": [
+            [
+              "Lynch Fair Value",
+              "n/a"
+            ],
+            [
+              "Lynch Upside",
+              "n/a"
+            ],
+            [
+              "Graham Number",
+              "n/a"
+            ],
+            [
+              "Graham Upside",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 16,
+          "headers": [],
+          "rows": [
+            [
+              "Last Split Date",
+              "n/a"
+            ],
+            [
+              "Split Type",
+              "n/a"
+            ],
+            [
+              "Split Ratio",
+              "n/a"
+            ]
+          ]
+        },
+        {
+          "table_index": 17,
+          "headers": [],
+          "rows": [
+            [
+              "Altman Z-Score",
+              "n/a"
+            ],
+            [
+              "Piotroski F-Score",
+              "2"
+            ]
+          ]
+        }
+      ]
+    },
+    "market_cap": {
+      "url": "https://stockanalysis.com/quote/bsse/1PRV001E/market-cap/",
+      "section": "market_cap",
+      "scraped_at": "2026-08-13T23:50:19.175846",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Market Cap",
+            "% Change"
+          ],
+          "rows": [
+            [
+              "Jul 24, 2026",
+              "616.34K",
+              "-67.74%"
+            ],
+            [
+              "Dec 23, 2024",
+              "1.91M",
+              "63.16%"
+            ],
+            [
+              "Dec 19, 2023",
+              "1.17M",
+              "5.56%"
+            ],
+            [
+              "Dec 20, 2022",
+              "1.11M",
+              "50.00%"
+            ],
+            [
+              "Dec 21, 2021",
+              "739.61K",
+              "-25.00%"
+            ],
+            [
+              "Dec 18, 2019",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 28, 2018",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 28, 2016",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Company",
+            "Market Cap"
+          ],
+          "rows": [
+            [
+              "Tatra banka, a.s.",
+              "2.65B"
+            ],
+            [
+              "Allianz - SlovenskÃ¡ poistovna, a.s.",
+              "1.94B"
+            ],
+            [
+              "Tatry mountain resorts, a.s.",
+              "197.95M"
+            ],
+            [
+              "Zentiva, a.s.",
+              "50.23M"
+            ],
+            [
+              "Biotika a.s.",
+              "11.90M"
+            ],
+            [
+              "Vipo, a.s.",
+              "4.23M"
+            ],
+            [
+              "GARFIN HOLDING, as",
+              "2.84M"
+            ]
+          ]
+        }
+      ]
+    },
+    "revenue": {
+      "url": "https://stockanalysis.com/quote/bsse/1PRV001E/revenue/",
+      "section": "revenue",
+      "scraped_at": "2026-08-13T23:50:23.976969",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Fiscal Year End",
+            "Revenue",
+            "Change",
+            "Growth"
+          ],
+          "rows": [
+            [
+              "Dec 31, 2021",
+              "29.68M",
+              "1.25M",
+              "4.39%"
+            ],
+            [
+              "Dec 31, 2020",
+              "28.43M",
+              "-4.57M",
+              "-13.84%"
+            ],
+            [
+              "Dec 31, 2019",
+              "33.00M",
+              "-1.66M",
+              "-4.80%"
+            ],
+            [
+              "Dec 31, 2018",
+              "34.66M",
+              "-692.45K",
+              "-1.96%"
+            ],
+            [
+              "Dec 31, 2017",
+              "35.35M",
+              "-1.63M",
+              "-4.41%"
+            ],
+            [
+              "Dec 31, 2016",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2015",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2014",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2013",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ],
+            [
+              "Dec 31, 2012",
+              "UpgradePro",
+              "UpgradePro",
+              "UpgradePro"
+            ]
+          ]
+        },
+        {
+          "table_index": 1,
+          "headers": [
+            "Company Name",
+            "Revenue"
+          ],
+          "rows": [
+            [
+              "Tatra banka, a.s.",
+              "758.98M"
+            ],
+            [
+              "Allianz - SlovenskÃ¡ poistovna, a.s.",
+              "639.97M"
+            ],
+            [
+              "Tatry mountain resorts, a.s.",
+              "223.47M"
+            ],
+            [
+              "Zentiva, a.s.",
+              "36.17M"
+            ],
+            [
+              "Biotika a.s.",
+              "18.15M"
+            ],
+            [
+              "Vipo, a.s.",
+              "12.58M"
+            ]
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "url": "https://stockanalysis.com/quote/bsse/1PRV001E/company/",
+      "scraped_at": "2026-08-13T23:50:28.312253",
+      "description": "PrvÃ¡ strategickÃ¡, a.s. provides organizational and economic consultancy services.",
+      "company_details": {
+        "Country": "Slovakia",
+        "Founded": "1996",
+        "Industry": "Security Brokers, Dealers, and Flotation Companies",
+        "Employees": "259",
+        "Phone": "421 2 58 24 62 72",
+        "Website": "prvastrategicka.sk",
+        "Ticker Symbol": "1PRV001E",
+        "Exchange": "Bratislava Stock Exchange",
+        "Fiscal Year": "January - December",
+        "Reporting Currency": "EUR",
+        "SIC Code": "6211"
+      }
+    },
+    "history": {
+      "url": "https://stockanalysis.com/quote/bsse/1PRV001E/history/",
+      "section": "history",
+      "scraped_at": "2026-08-13T23:50:33.417694",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Open",
+            "High",
+            "Low",
+            "Close",
+            "Adj. Close",
+            "Change",
+            "Volume"
+          ],
+          "rows": [
+            [
+              "Jul 24, 2026",
+              "1.00",
+              "1.00",
+              "1.00",
+              "1.00",
+              "1.00",
+              "-33.33%",
+              "10"
+            ],
+            [
+              "Apr 23, 2026",
+              "1.50",
+              "1.50",
+              "1.50",
+              "1.50",
+              "1.50",
+              "-6.25%",
+              "30"
+            ],
+            [
+              "Mar 24, 2026",
+              "1.40",
+              "1.60",
+              "1.40",
+              "1.60",
+              "1.60",
+              "14.29%",
+              "133"
+            ],
+            [
+              "Mar 19, 2026",
+              "1.40",
+              "1.40",
+              "1.40",
+              "1.40",
+              "1.40",
+              "-",
+              "40"
+            ],
+            [
+              "Mar 18, 2026",
+              "1.40",
+              "1.40",
+              "1.40",
+              "1.40",
+              "1.40",
+              "-33.33%",
+              "30"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "exchange_name": "Bratislava Stock Exchange",
+  "country": "Slovakia"
+}

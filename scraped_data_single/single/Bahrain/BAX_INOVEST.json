@@ -1,0 +1,185 @@
+{
+  "symbol": "INOVEST",
+  "exchange_code": "BAX",
+  "company_name": "Inovest B.S.C.",
+  "main_url": "https://stockanalysis.com/quote/bax/INOVEST/",
+  "scraped_at": "2026-08-14T11:38:43.742860",
+  "sections": {
+    "overview": {
+      "url": "https://stockanalysis.com/quote/bax/INOVEST/",
+      "scraped_at": "2026-08-14T11:38:47.648548",
+      "company_name": "Inovest B.S.C. (BAX:INOVEST)",
+      "price": "0.3390",
+      "key_stats": {
+        "Market Cap": "36.18M-0.3%",
+        "Revenue (ttm)": "2.29M",
+        "Net Income": "-6.40M",
+        "EPS": "-0.02",
+        "Shares Out": "n/a",
+        "PE Ratio": "n/a",
+        "Forward PE": "n/a",
+        "Dividend": "n/a",
+        "Ex-Dividend Date": "n/a",
+        "Volume": "23,040",
+        "Open": "0.3390",
+        "Previous Close": "0.3090",
+        "Day's Range": "0.3390 - 0.3390",
+        "52-Week Range": "0.3090 - 0.3390",
+        "Beta": "n/a",
+        "Analysts": "n/a",
+        "Price Target": "n/a",
+        "Earnings Date": "Aug 2, 2026"
+      }
+    },
+    "financials": {
+      "error": "Failed to load financials",
+      "url": "https://stockanalysis.com/quote/bax/INOVEST/financials/"
+    },
+    "income_statement": {
+      "error": "Failed to load income_statement",
+      "url": "https://stockanalysis.com/quote/bax/INOVEST/financials/"
+    },
+    "balance_sheet": {
+      "error": "Failed to load balance_sheet",
+      "url": "https://stockanalysis.com/quote/bax/INOVEST/balance-sheet1/"
+    },
+    "cash_flow": {
+      "error": "Failed to load cash_flow",
+      "url": "https://stockanalysis.com/quote/bax/INOVEST/cash-flow-statement/"
+    },
+    "ratios": {
+      "error": "Failed to load ratios",
+      "url": "https://stockanalysis.com/quote/bax/INOVEST/financials/ratios/"
+    },
+    "statistics": {
+      "error": "Failed to load statistics",
+      "url": "https://stockanalysis.com/quote/bax/INOVEST/statistics/"
+    },
+    "market_cap": {
+      "error": "Failed to load market_cap",
+      "url": "https://stockanalysis.com/quote/bax/INOVEST/market-cap/"
+    },
+    "revenue": {
+      "error": "Failed to load revenue",
+      "url": "https://stockanalysis.com/quote/bax/INOVEST/revenue/"
+    },
+    "profile": {
+      "error": "Failed",
+      "url": "https://stockanalysis.com/quote/bax/INOVEST/company/"
+    },
+    "history": {
+      "url": "https://stockanalysis.com/quote/bax/INOVEST/history/",
+      "section": "history",
+      "scraped_at": "2026-08-14T11:40:15.696815",
+      "tables": [
+        {
+          "table_index": 0,
+          "headers": [
+            "Date",
+            "Open",
+            "High",
+            "Low",
+            "Close",
+            "Adj. Close",
+            "Change",
+            "Volume"
+          ],
+          "rows": [
+            [
+              "Apr 21, 2026",
+              "0.34",
+              "0.34",
+              "0.34",
+              "0.34",
+              "0.34",
+              "9.71%",
+              "23,040"
+            ],
+            [
+              "Apr 15, 2026",
+              "0.31",
+              "0.31",
+              "0.31",
+              "0.31",
+              "0.31",
+              "-",
+              "21,347"
+            ],
+            [
+              "Apr 7, 2026",
+              "0.31",
+              "0.31",
+              "0.31",
+              "0.31",
+              "0.31",
+              "-",
+              "472,628"
+            ],
+            [
+              "Mar 11, 2026",
+              "0.31",
+              "0.31",
+              "0.31",
+              "0.31",
+              "0.31",
+              "-",
+              "1,102,800"
+            ],
+            [
+              "Jan 27, 2026",
+              "0.31",
+              "0.31",
+              "0.31",
+              "0.31",
+              "0.31",
+              "-",
+              "531,400"
+            ],
+            [
+              "Jan 25, 2026",
+              "0.31",
+              "0.31",
+              "0.31",
+              "0.31",
+              "0.31",
+              "-6.36%",
+              "20,000"
+            ],
+            [
+              "Jan 7, 2026",
+              "0.33",
+              "0.33",
+              "0.33",
+              "0.33",
+              "0.33",
+              "-",
+              "982,803"
+            ],
+            [
+              "Dec 10, 2025",
+              "0.33",
+              "0.33",
+              "0.33",
+              "0.33",
+              "0.33",
+              "1.54%",
+              "13,987"
+            ],
+            [
+              "Dec 1, 2025",
+              "0.33",
+              "0.33",
+              "0.33",
+              "0.33",
+              "0.33",
+              "-",
+              "13,987"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "exchange_name": "Bahrain Stock Exchange",
+  "country": "Bahrain"
+}

@@ -1,0 +1,5756 @@
+[
+    {
+        "Symbol":"NVDA",
+        "Company_Name":"NVIDIA Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"AAPL",
+        "Company_Name":"Apple Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Consumer Electronics",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"GOOG",
+        "Company_Name":"Alphabet Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Internet Content & Information",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"MSFT",
+        "Company_Name":"Microsoft Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Infrastructure",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"AMZN",
+        "Company_Name":"Amazon.com, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Internet Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"AVGO",
+        "Company_Name":"Broadcom Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"SPCX",
+        "Company_Name":"Space Exploration Technologies Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Aerospace & Defense",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"META",
+        "Company_Name":"Meta Platforms, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Internet Content & Information",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"TSLA",
+        "Company_Name":"Tesla, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Auto Manufacturers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"BRK",
+        "Company_Name":"Berkshire Hathaway Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Insurance - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"LLY",
+        "Company_Name":"Eli Lilly and Company",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Medical - Pharmaceuticals",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"JPM",
+        "Company_Name":"JPMorgan Chase & Co.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"MU",
+        "Company_Name":"Micron Technology, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"WMT",
+        "Company_Name":"Walmart Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Variety Stores",
+        "Sector":null
+    },
+    {
+        "Symbol":"AMD",
+        "Company_Name":"Advanced Micro Devices, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"VISA",
+        "Company_Name":"Visa Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Functions Related to Depository Banking, Not Elsewhere Classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"XOM",
+        "Company_Name":"ExxonMobil Holdings Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other",
+        "Sector":null
+    },
+    {
+        "Symbol":"ASML",
+        "Company_Name":"ASML Holding N.V.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Special Industry Machinery, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"JNJ",
+        "Company_Name":"Johnson & Johnson",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Pharmaceutical Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"MA",
+        "Company_Name":"Mastercard Incorporated",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other",
+        "Sector":null
+    },
+    {
+        "Symbol":"CSCO",
+        "Company_Name":"Cisco Systems, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Communication Equipment",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"INTC",
+        "Company_Name":"Intel Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"ABBV",
+        "Company_Name":"AbbVie Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Biological Products, Except Diagnostic Substances",
+        "Sector":null
+    },
+    {
+        "Symbol":"BOFA",
+        "Company_Name":"Bank of America Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"COST",
+        "Company_Name":"Costco Wholesale Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Discount Stores",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"AMAT",
+        "Company_Name":"Applied Materials, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Semiconductor Equipment & Materials",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"CHEV",
+        "Company_Name":"Chevron Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Integrated",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"COLA",
+        "Company_Name":"The Coca-Cola Company",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Bottled and Canned Soft Drinks and Carbonated Waters",
+        "Sector":null
+    },
+    {
+        "Symbol":"UNH",
+        "Company_Name":"UnitedHealth Group Incorporated",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Hospital and Medical Service Plans",
+        "Sector":null
+    },
+    {
+        "Symbol":"CATR",
+        "Company_Name":"Caterpillar Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Construction Machinery and Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"ORAC",
+        "Company_Name":"Oracle Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"GE",
+        "Company_Name":"General Electric Company",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Aerospace & Defense",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"LRCX",
+        "Company_Name":"Lam Research Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Special Industry Machinery, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"ROG",
+        "Company_Name":"Roche Holding AG",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Pharmaceutical Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"PG",
+        "Company_Name":"The Procter & Gamble Company",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"HD",
+        "Company_Name":"The Home Depot, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Lumber and Other Building Materials Dealers",
+        "Sector":null
+    },
+    {
+        "Symbol":"MS",
+        "Company_Name":"Morgan Stanley",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Capital Markets",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"MRK",
+        "Company_Name":"Merck & Co., Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - General",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"GS",
+        "Company_Name":"The Goldman Sachs Group, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other",
+        "Sector":null
+    },
+    {
+        "Symbol":"NFLX",
+        "Company_Name":"Netflix, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Video Tape Rental",
+        "Sector":null
+    },
+    {
+        "Symbol":"ZYNS",
+        "Company_Name":"Philip Morris International Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Cigarettes",
+        "Sector":null
+    },
+    {
+        "Symbol":"NVS",
+        "Company_Name":"Novartis AG",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Pharmaceutical Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"PLTR",
+        "Company_Name":"Palantir Technologies Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"RY",
+        "Company_Name":"Royal Bank of Canada",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"RTX",
+        "Company_Name":"RTX Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Aerospace & Defense",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"PANW",
+        "Company_Name":"Palo Alto Networks, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"LVMH",
+        "Company_Name":"LVMH MoÃ«t Hennessy - Louis Vuitton, SociÃ©tÃ© EuropÃ©enne",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Luxury Goods",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"GEV",
+        "Company_Name":"GE Vernova Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Electrical Equipment & Parts",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"WFCS",
+        "Company_Name":"Wells Fargo & Company",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"NSTL",
+        "Company_Name":"NestlÃ© S.A.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Food and Kindred Products",
+        "Sector":null
+    },
+    {
+        "Symbol":"TXN",
+        "Company_Name":"Texas Instruments Incorporated",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"SMNS",
+        "Company_Name":"Siemens Aktiengesellschaft",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Conglomerates",
+        "Sector":null
+    },
+    {
+        "Symbol":"KLAC",
+        "Company_Name":"KLA Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Optical Instruments and Lenses",
+        "Sector":null
+    },
+    {
+        "Symbol":"LORL",
+        "Company_Name":"L'OrÃ©al S.A.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Perfumes, Cosmetics, and Other Toilet Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"ANET",
+        "Company_Name":"Arista Networks, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Computer Communications Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"AXP",
+        "Company_Name":"American Express Company",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Credit Services",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"CITI",
+        "Company_Name":"Citigroup Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"TMO",
+        "Company_Name":"Thermo Fisher Scientific Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Laboratory Analytical Instruments",
+        "Sector":null
+    },
+    {
+        "Symbol":"IBM",
+        "Company_Name":"International Business Machines Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"SAPS",
+        "Company_Name":"SAP SE",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"NOVO",
+        "Company_Name":"Novo Nordisk A\/S",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - General",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"AMGN",
+        "Company_Name":"Amgen Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - General",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"APH",
+        "Company_Name":"Amphenol Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Electronic Connectors",
+        "Sector":null
+    },
+    {
+        "Symbol":"TD",
+        "Company_Name":"The Toronto-Dominion Bank",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"TTES",
+        "Company_Name":"TotalEnergies SE",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Integrated",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"VZ",
+        "Company_Name":"Verizon Communications Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Telecom Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"CRWD",
+        "Company_Name":"CrowdStrike Holdings, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"MCDS",
+        "Company_Name":"McDonald's Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Eating Places",
+        "Sector":null
+    },
+    {
+        "Symbol":"PEP",
+        "Company_Name":"PepsiCo, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Beverages - Non-Alcoholic",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"WDC",
+        "Company_Name":"Western Digital Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Computer Storage Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"SCHN",
+        "Company_Name":"Schneider Electric S.E.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"ALZ",
+        "Company_Name":"Allianz SE",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Fire, Marine, and Casualty Insurance",
+        "Sector":null
+    },
+    {
+        "Symbol":"TMUS",
+        "Company_Name":"T-Mobile US, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Radiotelephone Communications",
+        "Sector":null
+    },
+    {
+        "Symbol":"HRMS",
+        "Company_Name":"HermÃ¨s International SociÃ©tÃ© en commandite par actions",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Luxury Goods",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"SCHW",
+        "Company_Name":"The Charles Schwab Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Capital Markets",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"ABT",
+        "Company_Name":"Abbott Laboratories",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"NEE",
+        "Company_Name":"NextEra Energy, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other",
+        "Sector":null
+    },
+    {
+        "Symbol":"SNDK",
+        "Company_Name":"Sandisk Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Computer Hardware",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"TJX",
+        "Company_Name":"The TJX Companies, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Apparel Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"UNP",
+        "Company_Name":"Union Pacific Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Railroads",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"BA",
+        "Company_Name":"The Boeing Company",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other",
+        "Sector":null
+    },
+    {
+        "Symbol":"BLK",
+        "Company_Name":"BlackRock, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"DIS",
+        "Company_Name":"The Walt Disney Company",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Diversified Multi-Media",
+        "Sector":null
+    },
+    {
+        "Symbol":"MRV",
+        "Company_Name":"Marvell Technology, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Semiconductors",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"GILD",
+        "Company_Name":"Gilead Sciences, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - General",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"UBSS",
+        "Company_Name":"UBS Group AG",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Investment Advice",
+        "Sector":null
+    },
+    {
+        "Symbol":"DEER",
+        "Company_Name":"Deere & Company",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Farm & Heavy Construction Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"QCOM",
+        "Company_Name":"QUALCOMM Incorporated",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Semiconductors and Related Devices",
+        "Sector":null
+    },
+    {
+        "Symbol":"SHOP",
+        "Company_Name":"Shopify Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"CRM",
+        "Company_Name":"Salesforce, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"BKNG",
+        "Company_Name":"Booking Holdings Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Travel Services",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"UBER",
+        "Company_Name":"Uber Technologies, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Local and Suburban Transit and Interurban Highway Passenger Transportation",
+        "Sector":null
+    },
+    {
+        "Symbol":"PFE",
+        "Company_Name":"Pfizer Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Pharmaceutical Preparations",
+        "Sector":null
+    },
+    {
+        "Symbol":"LMT",
+        "Company_Name":"Lockheed Martin Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Guided Missiles And Space Vehicles And Parts",
+        "Sector":null
+    },
+    {
+        "Symbol":"CVS",
+        "Company_Name":"CVS Health Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Healthcare Plans",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"APPS",
+        "Company_Name":"AppLovin Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"BMO",
+        "Company_Name":"Bank of Montreal",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"SYK",
+        "Company_Name":"Stryker Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Surgical and Medical Instruments and Apparatus",
+        "Sector":null
+    },
+    {
+        "Symbol":"ISRG",
+        "Company_Name":"Intuitive Surgical, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Electromedical and Electrotherapeutic Apparatus",
+        "Sector":null
+    },
+    {
+        "Symbol":"SPGI",
+        "Company_Name":"S&P Global Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Financial Data & Stock Exchanges",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"SBUX",
+        "Company_Name":"Starbucks Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Restaurants",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"ENB",
+        "Company_Name":"Enbridge Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Midstream",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"NOWS",
+        "Company_Name":"ServiceNow, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"CM",
+        "Company_Name":"Canadian Imperial Bank of Commerce",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"BNS",
+        "Company_Name":"The Bank of Nova Scotia",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"SNY",
+        "Company_Name":"Sanofi",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - General",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"BX",
+        "Company_Name":"Blackstone Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Investment Advice",
+        "Sector":null
+    },
+    {
+        "Symbol":"PWRS",
+        "Company_Name":"Quanta Services, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Electrical Work",
+        "Sector":null
+    },
+    {
+        "Symbol":"INGS",
+        "Company_Name":"ING Groep N.V.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Commercial Banks",
+        "Sector":null
+    },
+    {
+        "Symbol":"ADBE",
+        "Company_Name":"Adobe Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"CNQ",
+        "Company_Name":"Canadian Natural Resources Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"BN",
+        "Company_Name":"Brookfield Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"CEGS",
+        "Company_Name":"Constellation Energy Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Electric Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"VRT",
+        "Company_Name":"Vertiv Holdings Co",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Electronic Components, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"KKR",
+        "Company_Name":"KKR & Co. Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Life Insurance",
+        "Sector":null
+    },
+    {
+        "Symbol":"MMMM",
+        "Company_Name":"3M Company",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Conglomerates",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"WAST",
+        "Company_Name":"Waste Management, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Waste Management",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"FCXS",
+        "Company_Name":"Freeport-McMoRan Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Metal Mining",
+        "Sector":null
+    },
+    {
+        "Symbol":"ABNB",
+        "Company_Name":"Airbnb, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Travel Services",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"UPS",
+        "Company_Name":"United Parcel Service, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Integrated Freight & Logistics",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"INTU",
+        "Company_Name":"Intuit Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"SU",
+        "Company_Name":"Suncor Energy Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Integrated",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"CP",
+        "Company_Name":"Canadian Pacific Kansas City Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Railroads",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"HOOD",
+        "Company_Name":"Robinhood Markets, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Financial - Capital Markets",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"BAM",
+        "Company_Name":"Brookfield Asset Management Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"NOC",
+        "Company_Name":"Northrop Grumman Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Search, Detection, Navigation, Guidance, Aeronautical, and Nautical Systems and Instruments",
+        "Sector":null
+    },
+    {
+        "Symbol":"HON",
+        "Company_Name":"Honeywell International Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other",
+        "Sector":null
+    },
+    {
+        "Symbol":"CNR",
+        "Company_Name":"Canadian National Railway Company",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Railroads",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"MFC",
+        "Company_Name":"Manulife Financial Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Insurance - Life",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"AEM",
+        "Company_Name":"Agnico Eagle Mines Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"AEM.CV",
+        "Company_Name":"Agnico Eagle Mines Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold And Silver Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"TRP",
+        "Company_Name":"TC Energy Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Midstream",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"HONA",
+        "Company_Name":"Honeywell Aerospace Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Search, Detection, Navigation, Guidance, Aeronautical, and Nautical Systems and Instruments",
+        "Sector":null
+    },
+    {
+        "Symbol":"IMO",
+        "Company_Name":"Imperial Oil Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Integrated",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":null,
+        "Company_Name":"National Bank of Canada",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"NKE",
+        "Company_Name":"NIKE, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Footwear & Accessories",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"ABX",
+        "Company_Name":"Barrick Mining Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"ATD",
+        "Company_Name":"Alimentation Couche-Tard Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"GWO",
+        "Company_Name":"Great-West Lifeco Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Insurance - Life",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"GWO.PFA",
+        "Company_Name":"Great-West Lifeco Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Life Insurance",
+        "Sector":null
+    },
+    {
+        "Symbol":"F",
+        "Company_Name":"Ford Motor Company",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Auto Manufacturers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"OXY",
+        "Company_Name":"Occidental Petroleum Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"CVE",
+        "Company_Name":"Cenovus Energy Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Integrated",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"L",
+        "Company_Name":"Loblaw Companies Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Grocery Stores",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"BENZ",
+        "Company_Name":"Mercedes-Benz Group AG",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Motor Vehicles and Passenger Car Bodies",
+        "Sector":null
+    },
+    {
+        "Symbol":"WPM",
+        "Company_Name":"Wheaton Precious Metals Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"AZO",
+        "Company_Name":"AutoZone, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Auto Parts",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"PYPL",
+        "Company_Name":"PayPal Holdings, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Business Services, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"CMGS",
+        "Company_Name":"Chipotle Mexican Grill, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Restaurants",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"SLF",
+        "Company_Name":"Sun Life Financial Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Insurance - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"CSU",
+        "Company_Name":"Constellation Software Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"TRI",
+        "Company_Name":"Thomson Reuters Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Business Services",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"POW",
+        "Company_Name":"Power Corporation of Canada",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Insurance - Life",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"WCN",
+        "Company_Name":"Waste Connections, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Waste Management",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"FNV",
+        "Company_Name":"Franco-Nevada Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"BMW",
+        "Company_Name":"Bayerische Motoren Werke Aktiengesellschaft",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Motor Vehicles and Passenger Car Bodies",
+        "Sector":null
+    },
+    {
+        "Symbol":"DHI",
+        "Company_Name":"D.R. Horton, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Operative Builders",
+        "Sector":null
+    },
+    {
+        "Symbol":"CRWV",
+        "Company_Name":"CoreWeave, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"COIN",
+        "Company_Name":"Coinbase Global, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Security and Commodity Brokers, Dealers, Exchanges, and Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"CLS",
+        "Company_Name":"Celestica Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Electronic Components",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"CCO",
+        "Company_Name":"Cameco Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Uranium",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"DOL",
+        "Company_Name":"Dollarama Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Discount Stores",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"MSTR",
+        "Company_Name":"Strategy Inc",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Prepackaged Software",
+        "Sector":null
+    },
+    {
+        "Symbol":"IFC",
+        "Company_Name":"Intact Financial Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Insurance - Property & Casualty",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"FFH",
+        "Company_Name":"Fairfax Financial Holdings Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Insurance - Property & Casualty",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"NTR",
+        "Company_Name":"Nutrien Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Agricultural Inputs",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"TECK.A",
+        "Company_Name":"Teck Resources Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Copper",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"TECK.B",
+        "Company_Name":"Teck Resources Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Copper",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"FTS",
+        "Company_Name":"Fortis Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Utilities - Regulated Electric",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"FISV",
+        "Company_Name":"Fiserv, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Business Services, not elsewhere classified",
+        "Sector":null
+    },
+    {
+        "Symbol":"PPL",
+        "Company_Name":"Pembina Pipeline Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Midstream",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"WN",
+        "Company_Name":"George Weston Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Grocery Stores",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"K",
+        "Company_Name":"Kinross Gold Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"RDDT",
+        "Company_Name":"Reddit, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"QSR",
+        "Company_Name":"Restaurant Brands International Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Restaurants",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"H",
+        "Company_Name":"Hydro One Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Utilities - Regulated Electric",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"QSP.UN",
+        "Company_Name":"Restaurant Brands International Limited Partnership",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Restaurants",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"BBD.A",
+        "Company_Name":"Bombardier Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Aerospace & Defense",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"BBD.B",
+        "Company_Name":"Bombardier Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Aerospace & Defense",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"FM",
+        "Company_Name":"First Quantum Minerals Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Copper",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"BEP.UN",
+        "Company_Name":"Brookfield Renewable Partners L.P.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Utilities - Renewable",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"STZ",
+        "Company_Name":"Constellation Brands, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Beverages - Brewers",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"LUN",
+        "Company_Name":"Lundin Mining Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Copper",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"RBA",
+        "Company_Name":"RB Global, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Business Services",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"BCE",
+        "Company_Name":"BCE Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Telecom Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"BIP.UN",
+        "Company_Name":"Brookfield Infrastructure Partners L.P.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Utilities - Diversified",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"RCI.A",
+        "Company_Name":"Rogers Communications Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Telecom Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"RCI.B",
+        "Company_Name":"Rogers Communications Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Telecom Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"SMCI",
+        "Company_Name":"Super Micro Computer, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Computer And Office Equipment",
+        "Sector":null
+    },
+    {
+        "Symbol":"MG",
+        "Company_Name":"Magna International Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Auto Parts",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"PAAS",
+        "Company_Name":"Pan American Silver Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"OVV",
+        "Company_Name":"Ovintiv Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"TOU",
+        "Company_Name":"Tourmaline Oil Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"WSP",
+        "Company_Name":"WSP Global Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Engineering & Construction",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"EMA",
+        "Company_Name":"Emera Incorporated",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Utilities - Regulated Electric",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"CDE",
+        "Company_Name":"Coeur Mining, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"T",
+        "Company_Name":"TELUS Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Telecom Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"GIB.A",
+        "Company_Name":"CGI Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Information Technology Services",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"GFL",
+        "Company_Name":"GFL Environmental Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Waste Management",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"BNT",
+        "Company_Name":"Brookfield Wealth Solutions Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Insurance - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"IGM",
+        "Company_Name":"IGM Financial Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"WCP",
+        "Company_Name":"Whitecap Resources Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"MRU",
+        "Company_Name":"Metro Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Grocery Stores",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"ARX",
+        "Company_Name":"ARC Resources Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"LUG",
+        "Company_Name":"Lundin Gold Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"LULU",
+        "Company_Name":"lululemon athletica inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Apparel and Other Finished Products Made From Fabrics and Similar Materials",
+        "Sector":null
+    },
+    {
+        "Symbol":"IAG",
+        "Company_Name":"iA Financial Corporation Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Insurance - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"KEY",
+        "Company_Name":"Keyera Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Midstream",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"ALA",
+        "Company_Name":"AltaGas Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Midstream",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"TIH",
+        "Company_Name":"Toromont Industries Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Industrial Distribution",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"HUT",
+        "Company_Name":"Hut 8 Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Capital Markets",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"AGI",
+        "Company_Name":"Alamos Gold Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"EDV",
+        "Company_Name":"Endeavour Mining plc",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"BEPC",
+        "Company_Name":"Brookfield Renewable Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Utilities - Renewable",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"ATZ",
+        "Company_Name":"Aritzia Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Apparel Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"CCL.A",
+        "Company_Name":"CCL Industries Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Packaging & Containers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"CCL.B",
+        "Company_Name":"CCL Industries Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Packaging & Containers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"SAP",
+        "Company_Name":"Saputo Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Packaged Foods",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"TFII",
+        "Company_Name":"TFI International Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Trucking",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"CU",
+        "Company_Name":"Canadian Utilities Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Utilities - Diversified",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"QBR.A",
+        "Company_Name":"Quebecor Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Telecom Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"QBR.B",
+        "Company_Name":"Quebecor Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Telecom Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"GIL",
+        "Company_Name":"Gildan Activewear Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Apparel Manufacturing",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"IVN",
+        "Company_Name":"Ivanhoe Mines Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"HBM",
+        "Company_Name":"Hudbay Minerals Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Copper",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"X",
+        "Company_Name":"TMX Group Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Financial Data & Stock Exchanges",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"ATRL",
+        "Company_Name":"AtkinsRÃ©alis Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Engineering & Construction",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"EFN",
+        "Company_Name":"Element Fleet Management Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Rental & Leasing Services",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"CGG",
+        "Company_Name":"China Gold International Resources Corp. Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"FTT",
+        "Company_Name":"Finning International Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Industrial Distribution",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"CAE",
+        "Company_Name":"CAE Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Aerospace & Defense",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"EMP.A",
+        "Company_Name":"Empire Company Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Grocery Stores",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"IMG",
+        "Company_Name":"IAMGOLD Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"STN",
+        "Company_Name":"Stantec Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Engineering & Construction",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"ELD",
+        "Company_Name":"Eldorado Gold Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"SOBO",
+        "Company_Name":"South Bow Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Midstream",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"DPM",
+        "Company_Name":"DPM Metals Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CTC",
+        "Company_Name":"Canadian Tire Corporation, Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"CTC.A",
+        "Company_Name":"Canadian Tire Corporation, Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"AG",
+        "Company_Name":"First Majestic Silver Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Silver",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CPX",
+        "Company_Name":"Capital Power Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Utilities - Independent Power Producers",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"CS",
+        "Company_Name":"Capstone Copper Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Copper",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"GMIN",
+        "Company_Name":"G Mining Ventures Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"EQX",
+        "Company_Name":"Equinox Gold Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"DFY",
+        "Company_Name":"Definity Financial Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Insurance - Property & Casualty",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"SCR",
+        "Company_Name":"Strathcona Resources Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"DSG",
+        "Company_Name":"The Descartes Systems Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"ACO.X",
+        "Company_Name":"ATCO Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Utilities - Diversified",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"FSV",
+        "Company_Name":"FirstService Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"OTEX",
+        "Company_Name":"Open Text Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"NXE",
+        "Company_Name":"NexGen Energy Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Uranium",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"BBUC",
+        "Company_Name":"Brookfield Business Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Conglomerates",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"BLCO",
+        "Company_Name":"Bausch + Lomb Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Medical Instruments & Supplies",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"APTX",
+        "Company_Name":"Apotex Health Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"TFPM",
+        "Company_Name":"Triple Flag Precious Metals Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"ONEX",
+        "Company_Name":"Onex Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"PSK",
+        "Company_Name":"PrairieSky Royalty Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"OR",
+        "Company_Name":"OR Royalties Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"OGC",
+        "Company_Name":"OceanaGold Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"SSRM",
+        "Company_Name":"SSR Mining Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CSH.UN",
+        "Company_Name":"Chartwell Retirement Residences",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Healthcare Facilities",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"BIPC",
+        "Company_Name":"Brookfield Infrastructure Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Utilities - Regulated Gas",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"DSV",
+        "Company_Name":"Discovery Mining Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Silver",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"WFG",
+        "Company_Name":"West Fraser Timber Co. Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Lumber & Wood Production",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"AC",
+        "Company_Name":"Air Canada",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Airlines",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"EIF",
+        "Company_Name":"Exchange Income Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Airlines",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"CIGI",
+        "Company_Name":"Colliers International Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"BTO",
+        "Company_Name":"B2Gold Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"BB",
+        "Company_Name":"BlackBerry Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Infrastructure",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"MDA",
+        "Company_Name":"MDA Space Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Aerospace & Defense",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"REI.UN",
+        "Company_Name":"RioCan Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Retail",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"MAU",
+        "Company_Name":"Montage Gold Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"DOO",
+        "Company_Name":"BRP Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Recreational Vehicles",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"TVE",
+        "Company_Name":"Tamarack Valley Energy Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"PRU",
+        "Company_Name":"Perseus Mining Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"AQN",
+        "Company_Name":"Algonquin Power & Utilities Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Utilities - Diversified",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"GRGD",
+        "Company_Name":"Groupe Dynamite Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Apparel Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"LNR",
+        "Company_Name":"Linamar Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Auto Parts",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"EQB",
+        "Company_Name":"EQB Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"MX",
+        "Company_Name":"Methanex Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"GRT.UN",
+        "Company_Name":"Granite Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Industrial",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"ELF",
+        "Company_Name":"E-L Financial Corporation Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Insurance - Life",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"NPI",
+        "Company_Name":"Northland Power Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Utilities - Renewable",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"TA",
+        "Company_Name":"TransAlta Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Utilities - Independent Power Producers",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"GEI",
+        "Company_Name":"Gibson Energy Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Midstream",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"KNT",
+        "Company_Name":"K92 Mining Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"NGEX",
+        "Company_Name":"NGEx Minerals Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CAR.UN",
+        "Company_Name":"Canadian Apartment Properties Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Residential",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"PEY",
+        "Company_Name":"Peyto Exploration & Development Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"SES",
+        "Company_Name":"SECURE Waste Infrastructure Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Waste Management",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"CHP.UN",
+        "Company_Name":"Choice Properties Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Retail",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"ATH",
+        "Company_Name":"Athabasca Oil Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"TXG",
+        "Company_Name":"Torex Gold Resources Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"TPZ",
+        "Company_Name":"Topaz Energy Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Midstream",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"FCR.UN",
+        "Company_Name":"First Capital Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Retail",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"PBH",
+        "Company_Name":"Premium Brands Holdings Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Packaged Foods",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"CG",
+        "Company_Name":"Centerra Gold Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"OLA",
+        "Company_Name":"Orla Mining Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"SKE",
+        "Company_Name":"Skeena Resources Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"KXS",
+        "Company_Name":"Kinaxis Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"XNDU",
+        "Company_Name":"Xanadu Quantum Technologies Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Infrastructure",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"AII",
+        "Company_Name":"Almonty Industries Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"BTE",
+        "Company_Name":"Baytex Energy Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"CRT.UN",
+        "Company_Name":"CT Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Retail",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"WGX",
+        "Company_Name":"Westgold Resources Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"POU",
+        "Company_Name":"Paramount Resources Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"SRU.UN",
+        "Company_Name":"SmartCentres Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Retail",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"SJ",
+        "Company_Name":"Stella-Jones Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Lumber & Wood Production",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"PDN",
+        "Company_Name":"Paladin Energy Ltd",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Uranium",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"BYD",
+        "Company_Name":"Boyd Group Services Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Auto & Truck Dealerships",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"EFR",
+        "Company_Name":"Energy Fuels Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Uranium",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"AYA",
+        "Company_Name":"Aya Gold & Silver Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Silver",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"ERO",
+        "Company_Name":"Ero Copper Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Copper",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"SEA",
+        "Company_Name":"Seabridge Gold Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"ARIS",
+        "Company_Name":"Aris Mining Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"EFX",
+        "Company_Name":"Enerflex Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"BLX",
+        "Company_Name":"Boralex Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Utilities - Renewable",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"ATS",
+        "Company_Name":"ATS Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"WDO",
+        "Company_Name":"Wesdome Gold Mines Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"SII",
+        "Company_Name":"Sprott Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"BDT",
+        "Company_Name":"Bird Construction Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Engineering & Construction",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"RUS",
+        "Company_Name":"Russel Metals Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Industrial Distribution",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"BHC",
+        "Company_Name":"Bausch Health Companies Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"NG",
+        "Company_Name":"NovaGold Resources Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"FVI",
+        "Company_Name":"Fortuna Mining Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"DML",
+        "Company_Name":"Denison Mines Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Uranium",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"IPCO",
+        "Company_Name":"International Petroleum Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"MFI",
+        "Company_Name":"Maple Leaf Foods Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Packaged Foods",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"FIH.U",
+        "Company_Name":"Fairfax India Holdings Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"TKO",
+        "Company_Name":"Trekor Metals Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Copper",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CEU",
+        "Company_Name":"CES Energy Solutions Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"ALS",
+        "Company_Name":"Altius Minerals Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"EXE",
+        "Company_Name":"Extendicare Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Medical Care Facilities",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"KEEL",
+        "Company_Name":"Keel Infrastructure Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Information Technology Services",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"CRR.UN",
+        "Company_Name":"Crombie Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Diversified",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"PDI",
+        "Company_Name":"Predictive Discovery Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"PPTA",
+        "Company_Name":"Perpetua Resources Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"AAUC",
+        "Company_Name":"Allied Gold Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"HWX",
+        "Company_Name":"Headwater Exploration Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"EDR",
+        "Company_Name":"Endeavour Silver Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Silver",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"ARE",
+        "Company_Name":"Aecon Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Engineering & Construction",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"BEI.UN",
+        "Company_Name":"Boardwalk Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Residential",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"NFI",
+        "Company_Name":"NFI Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Auto Manufacturers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"BDGI",
+        "Company_Name":"Badger Infrastructure Solutions Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Engineering & Construction",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"HPS.A",
+        "Company_Name":"Hammond Power Solutions Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Electrical Equipment & Parts",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"VNP",
+        "Company_Name":"5N Plus Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"HR.UN",
+        "Company_Name":"H&R Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Diversified",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"SVM",
+        "Company_Name":"Silvercorp Metals Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Silver",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"FRU",
+        "Company_Name":"Freehold Royalties Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"PMZ.UN",
+        "Company_Name":"Primaris Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Retail",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"MTL",
+        "Company_Name":"Mullen Group Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Trucking",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"WPK",
+        "Company_Name":"Winpak Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Packaging & Containers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"VET",
+        "Company_Name":"Vermilion Energy Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"GTWO",
+        "Company_Name":"G2 Goldfields Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CCA",
+        "Company_Name":"Cogeco Communications Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Telecom Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"WTE",
+        "Company_Name":"Westshore Terminals Investment Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Marine Shipping",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"SIA",
+        "Company_Name":"Sienna Senior Living Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Medical Care Facilities",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"TVK",
+        "Company_Name":"TerraVest Industries Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"SDE",
+        "Company_Name":"Spartan Delta Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"SXGC",
+        "Company_Name":"Southern Cross Gold Consolidated Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"NWC",
+        "Company_Name":"The North West Company Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Grocery Stores",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"SGD",
+        "Company_Name":"Snowline Gold Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"PXT",
+        "Company_Name":"Parex Resources Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"LUNR",
+        "Company_Name":"LunR Royalties Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"KMP.UN",
+        "Company_Name":"Killam Apartment REIT",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Residential",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"ABRA",
+        "Company_Name":"AbraSilver Resource Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"MSA",
+        "Company_Name":"Mineros S.A.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"SIS",
+        "Company_Name":"Savaria Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"TOY",
+        "Company_Name":"Spin Master Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Leisure",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"IE",
+        "Company_Name":"Ivanhoe Electric Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Copper",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"KEL",
+        "Company_Name":"Kelt Exploration Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"CJ",
+        "Company_Name":"Cardinal Energy Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"CADY",
+        "Company_Name":"Cadillac Mines Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold And Silver Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"MAL",
+        "Company_Name":"Magellan Aerospace Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Aerospace & Defense",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"TSU",
+        "Company_Name":"Trisura Group Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Insurance - Specialty",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"RCH",
+        "Company_Name":"Richelieu Hardware Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Tools & Accessories",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"AP.UN",
+        "Company_Name":"Allied Properties Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Office",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"CIA",
+        "Company_Name":"Champion Iron Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Steel",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"TNZ",
+        "Company_Name":"Tenaz Energy Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"AAV",
+        "Company_Name":"Advantage Energy Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"LSPD",
+        "Company_Name":"Lightspeed Commerce Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"CHE.UN",
+        "Company_Name":"Chemtrade Logistics Income Fund",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"URC",
+        "Company_Name":"Uranium Royalty Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Uranium",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"LB",
+        "Company_Name":"Laurentian Bank of Canada",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"USA",
+        "Company_Name":"Americas Gold and Silver Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"ALK",
+        "Company_Name":"Alkane Resources Ltd",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CFP",
+        "Company_Name":"Canfor Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Lumber & Wood Production",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"SLS",
+        "Company_Name":"Solaris Resources Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"SVI",
+        "Company_Name":"StorageVault Canada Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"BIR",
+        "Company_Name":"Birchcliff Energy Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"JWEL",
+        "Company_Name":"Jamieson Wellness Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Packaged Foods",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"SPB",
+        "Company_Name":"Superior Plus Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Utilities - Regulated Gas",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"LIF",
+        "Company_Name":"Labrador Iron Ore Royalty Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Steel",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"LNF",
+        "Company_Name":"Leon's Furniture Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"AIF",
+        "Company_Name":"Altus Group Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"MEQ",
+        "Company_Name":"Mainstreet Equity Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"FDY",
+        "Company_Name":"Faraday Copper Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Copper",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CNL",
+        "Company_Name":"Collective Mining Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"IAU",
+        "Company_Name":"i-80 Gold Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"VZLA",
+        "Company_Name":"Vizsla Silver Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"NEO",
+        "Company_Name":"Neo Performance Materials Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"HMMC",
+        "Company_Name":"Hemlo Mining Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"LAS.A",
+        "Company_Name":"Lassonde Industries Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Beverages - Non-Alcoholic",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"CRON",
+        "Company_Name":"Cronos Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"LAC",
+        "Company_Name":"Lithium Americas Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"MUX",
+        "Company_Name":"McEwen Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"AGF.B",
+        "Company_Name":"AGF Management Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"CF",
+        "Company_Name":"Canaccord Genuity Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Capital Markets",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"ORE",
+        "Company_Name":"Orezone Gold Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"RIO",
+        "Company_Name":"Rio2 Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"ELE",
+        "Company_Name":"Elemental Royalty Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"RGSI",
+        "Company_Name":"Rockpoint Gas Storage Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Utilities - Regulated Gas",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"VITL.UN",
+        "Company_Name":"Vital Infrastructure Property Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Healthcare Facilities",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"PD",
+        "Company_Name":"Precision Drilling Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Drilling",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"LAR",
+        "Company_Name":"Lithium Argentina AG",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CAS",
+        "Company_Name":"Cascades Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Packaging & Containers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"MER",
+        "Company_Name":"Meren Energy Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"VMET",
+        "Company_Name":"Versamet Royalties Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"PET",
+        "Company_Name":"Pet Valu Holdings Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"VLE",
+        "Company_Name":"Valeura Energy Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"FFM",
+        "Company_Name":"FireFly Metals Ltd",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"III",
+        "Company_Name":"Imperial Metals Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Copper",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CJT",
+        "Company_Name":"Cargojet Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Integrated Freight & Logistics",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"ASM",
+        "Company_Name":"Avino Silver & Gold Mines Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"GGD",
+        "Company_Name":"GoGold Resources Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"TCW",
+        "Company_Name":"Trican Well Service Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"GOOS",
+        "Company_Name":"Canada Goose Holdings Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Apparel Manufacturing",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"HSLV",
+        "Company_Name":"Highlander Silver Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Silver",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"ET",
+        "Company_Name":"Evertz Technologies Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Communication Equipment",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"BDI",
+        "Company_Name":"Black Diamond Group Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Rental & Leasing Services",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"NUAG",
+        "Company_Name":"New Pacific Metals Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Silver",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"MRC",
+        "Company_Name":"Morguard Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Real Estate - Diversified",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"SFC",
+        "Company_Name":"Sagicor Financial Company Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Insurance - Life",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"OM",
+        "Company_Name":"Osisko Metals Incorporated",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"RFA",
+        "Company_Name":"RFA Financial Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Diversified",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"AGTF",
+        "Company_Name":"AGT Food and Ingredients Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Agricultural Farm Products",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"MDI",
+        "Company_Name":"Major Drilling Group International Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"BLDP",
+        "Company_Name":"Ballard Power Systems Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Electrical Equipment & Parts",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"AD.UN",
+        "Company_Name":"Alaris Equity Partners Income Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"GFR",
+        "Company_Name":"Greenfire Resources Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"NDM",
+        "Company_Name":"Northern Dynasty Minerals Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"RAY",
+        "Company_Name":"Stingray Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Broadcasting",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"ARG",
+        "Company_Name":"Amerigo Resources Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Copper",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"HIVE",
+        "Company_Name":"HIVE Digital Technologies Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Capital Markets",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"MATR",
+        "Company_Name":"Mattr Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"CVG",
+        "Company_Name":"Clairvest Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"SGY",
+        "Company_Name":"Surge Energy Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"SGR.U",
+        "Company_Name":"Slate Grocery REIT",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Retail",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"SGR.UN",
+        "Company_Name":"Slate Grocery REIT",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Retail",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"WELL",
+        "Company_Name":"WELL Health Technologies Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Medical Care Facilities",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"BK",
+        "Company_Name":"Canadian Banc Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"OBE",
+        "Company_Name":"Obsidian Energy Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"DBM",
+        "Company_Name":"Doman Building Materials Group Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Industrial Distribution",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"DXT",
+        "Company_Name":"Dexterra Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Business Services",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"PRL",
+        "Company_Name":"Propel Holdings Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Credit Services",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"GUD",
+        "Company_Name":"Knight Therapeutics Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"MKP",
+        "Company_Name":"MCAN Mortgage Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Mortgage Finance",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"PSI",
+        "Company_Name":"Pason Systems Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"MARI",
+        "Company_Name":"Marimaca Copper Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Copper",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"LMCU",
+        "Company_Name":"Lumina Metals Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"ABXX",
+        "Company_Name":"Abaxx Technologies Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"DHT.UN",
+        "Company_Name":"DRI Healthcare Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"SOIL",
+        "Company_Name":"Saturn Oil & Gas Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"SEC",
+        "Company_Name":"Senvest Capital Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"ENGH",
+        "Company_Name":"Enghouse Systems Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"ALC",
+        "Company_Name":"Algoma Central Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Marine Shipping",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"CGY",
+        "Company_Name":"Calian Group Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Business Services",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"TLG",
+        "Company_Name":"Troilus Mining Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"ARA",
+        "Company_Name":"Aclara Resources Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"RSI",
+        "Company_Name":"Rogers Sugar Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Confectioners",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"AW",
+        "Company_Name":"A & W Food Services of Canada Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Restaurants",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"ATX",
+        "Company_Name":"ATEX Resources Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"VBNK",
+        "Company_Name":"VersaBank",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Banks - Regional",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"TOT",
+        "Company_Name":"Total Energy Services Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"TLRY",
+        "Company_Name":"Tilray Brands, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"CUP.U",
+        "Company_Name":"Caribbean Utilities Company, Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Utilities - Regulated Electric",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"DIV",
+        "Company_Name":"Diversified Royalty Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Business Services",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"ISO",
+        "Company_Name":"IsoEnergy Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Uranium",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"ADEN",
+        "Company_Name":"ADENTRA Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Industrial Distribution",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"APM",
+        "Company_Name":"Andean Precious Metals Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Silver",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"DRM",
+        "Company_Name":"Dream Unlimited Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Real Estate - Development",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"FF",
+        "Company_Name":"First Mining Gold Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CGX",
+        "Company_Name":"Cineplex Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Entertainment",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"TLO",
+        "Company_Name":"Talon Metals Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"IFP",
+        "Company_Name":"Interfor Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Lumber & Wood Production",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"TSAT",
+        "Company_Name":"Telesat Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Communication Equipment",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"MTY",
+        "Company_Name":"MTY Food Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Restaurants",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"GSY",
+        "Company_Name":"goeasy Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Credit Services",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"PMET",
+        "Company_Name":"PMET Resources Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"TMQ",
+        "Company_Name":"Trilogy Metals Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"QRC",
+        "Company_Name":"Queen's Road Capital Investment Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"MNO",
+        "Company_Name":"Meridian Mining Plc",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"LGD",
+        "Company_Name":"Liberty Gold Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"DCBO",
+        "Company_Name":"Docebo Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"MRE",
+        "Company_Name":"Martinrea International Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Auto Parts",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"WJX",
+        "Company_Name":"Wajax Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Industrial Distribution",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"CTGO",
+        "Company_Name":"Contango Silver & Gold Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"URE",
+        "Company_Name":"Ur-Energy Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Uranium",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"ACT",
+        "Company_Name":"Aduro Clean Technologies Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Pollution & Treatment Controls",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"DLCG",
+        "Company_Name":"Dominion Lending Centres Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Mortgage Finance",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"APR.UN",
+        "Company_Name":"Automotive Properties Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Specialty",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"MI.UN",
+        "Company_Name":"Minto Apartment Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Residential",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"ECOR",
+        "Company_Name":"Ecora Royalties PLC",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"ITH",
+        "Company_Name":"International Tower Hill Mines Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"TWC",
+        "Company_Name":"TWC Enterprises Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Leisure",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"ESI",
+        "Company_Name":"Ensign Energy Services Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Drilling",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"WRN",
+        "Company_Name":"Western Copper and Gold Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CFW",
+        "Company_Name":"Calfrac Well Services Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"GAU",
+        "Company_Name":"Galiano Gold Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"KSI",
+        "Company_Name":"kneat.com, inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Health Information Services",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"FEC",
+        "Company_Name":"Frontera Energy Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"KBL",
+        "Company_Name":"K-Bro Linen Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Business Services",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"LCFS",
+        "Company_Name":"Tidewater Renewables Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CHR",
+        "Company_Name":"Chorus Aviation Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Airports & Air Services",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"WFC",
+        "Company_Name":"Wall Financial Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Lodging",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"TPX.A",
+        "Company_Name":"Molson Coors Canada Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Beverages - Brewers",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"TPX.B",
+        "Company_Name":"Molson Coors Canada Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Beverages - Brewers",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"NOU",
+        "Company_Name":"Nouveau Monde Graphite Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"NXR.UN",
+        "Company_Name":"Nexus Industrial REIT",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Industrial",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"EPRX",
+        "Company_Name":"Eupraxia Pharmaceuticals Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"MHC.U",
+        "Company_Name":"Flagship Communities Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Residential",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"MHC.UN",
+        "Company_Name":"Flagship Communities Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Residential",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"FTG",
+        "Company_Name":"Firan Technology Group Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Aerospace & Defense",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"PLZ.UN",
+        "Company_Name":"Plaza Retail REIT",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Retail",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"ELVA",
+        "Company_Name":"Electrovaya Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Electrical Equipment & Parts",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"HOM.U",
+        "Company_Name":"BSR Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Residential",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"HOM.UN",
+        "Company_Name":"BSR Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Residential",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"ASTL",
+        "Company_Name":"Algoma Steel Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Steel",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"PRV.UN",
+        "Company_Name":"Pro Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Industrial",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"MRG.UN",
+        "Company_Name":"Morguard North American Residential Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Residential",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"CPKR",
+        "Company_Name":"Canada Packers Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Farm Products",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"MRD",
+        "Company_Name":"Melcor Developments Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Real Estate - Development",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"FVL",
+        "Company_Name":"Freegold Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CVVY",
+        "Company_Name":"Cavvy Energy Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"NICU",
+        "Company_Name":"Magna Mining Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CGO",
+        "Company_Name":"Cogeco Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Telecom Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"AI",
+        "Company_Name":"Atrium Mortgage Investment Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Mortgage Finance",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"BSX",
+        "Company_Name":"Belo Sun Mining Corp",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"WEED",
+        "Company_Name":"Canopy Growth Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"ACQ",
+        "Company_Name":"AutoCanada Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Auto & Truck Dealerships",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"FSZ",
+        "Company_Name":"Fiera Capital Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"NOA",
+        "Company_Name":"North American Construction Group Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"DTOL",
+        "Company_Name":"D2L Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"ETG",
+        "Company_Name":"EntrÃ©e Resources Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"GO.U",
+        "Company_Name":"GO Residential Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Residential",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"TF",
+        "Company_Name":"Timbercreek Financial Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Mortgage Finance",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"MAI",
+        "Company_Name":"Mining Americas Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"PHX",
+        "Company_Name":"PHX Energy Services Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Drilling",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"TCS",
+        "Company_Name":"Tecsys Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"BPF.UN",
+        "Company_Name":"Boston Pizza Royalties Income Fund",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Restaurants",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"DGX",
+        "Company_Name":"Digi Power X Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Computer Programming, Data Processing, And Other Computer Related Services",
+        "Sector":null
+    },
+    {
+        "Symbol":"TCL.A",
+        "Company_Name":"Transcontinental Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Packaging & Containers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"TCL.B",
+        "Company_Name":"Transcontinental Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Packaging & Containers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"PBL",
+        "Company_Name":"Pollard Banknote Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gambling",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"FRX",
+        "Company_Name":"Fennec Pharmaceuticals Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"CSW.A",
+        "Company_Name":"Corby Spirit and Wine Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Beverages - Wineries & Distilleries",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"CSW.B",
+        "Company_Name":"Corby Spirit and Wine Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Beverages - Wineries & Distilleries",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"JAG",
+        "Company_Name":"Jaguar Mining Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"MRT.UN",
+        "Company_Name":"Morguard Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Diversified",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"TAL",
+        "Company_Name":"PetroTal Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"DRX",
+        "Company_Name":"ADF Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Metal Fabrication",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"KITS",
+        "Company_Name":"Kits Eyecare Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"RBY",
+        "Company_Name":"Rubellite Energy Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"VHI",
+        "Company_Name":"Vitalhub Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Health Information Services",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"TWM",
+        "Company_Name":"Tidewater Midstream and Infrastructure Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Midstream",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"SLVR",
+        "Company_Name":"Silver Tiger Metals Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"FC",
+        "Company_Name":"Firm Capital Mortgage Investment Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Mortgage Finance",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"VOXR",
+        "Company_Name":"Vox Royalty Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CPH",
+        "Company_Name":"Cipher Pharmaceuticals Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"PZA",
+        "Company_Name":"Pizza Pizza Royalty Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Restaurants",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"IPO",
+        "Company_Name":"InPlay Oil Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"CVO",
+        "Company_Name":"Coveo Solutions Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Infrastructure",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"HLF",
+        "Company_Name":"High Liner Foods Incorporated",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Packaged Foods",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"EDT",
+        "Company_Name":"Spectral Medical Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Diagnostics & Research",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"GBT",
+        "Company_Name":"BMTC Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"ANRG",
+        "Company_Name":"Anaergia Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Waste Management",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"VLN",
+        "Company_Name":"Velan Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"TBL",
+        "Company_Name":"Taiga Building Products Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Industrial Distribution",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"ADW.A",
+        "Company_Name":"Andrew Peller Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Beverages - Wineries & Distilleries",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"ADW.B",
+        "Company_Name":"Andrew Peller Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Beverages - Wineries & Distilleries",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"PRN",
+        "Company_Name":"Profound Medical Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Medical Devices",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"CLCH",
+        "Company_Name":"Clinch Resources Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Steel",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"GTE",
+        "Company_Name":"Gran Tierra Energy Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"AMAP",
+        "Company_Name":"AmapÃ¡ Minerals Holdings Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold Ores",
+        "Sector":null
+    },
+    {
+        "Symbol":"CKI",
+        "Company_Name":"Clarke Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Lodging",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"TRX",
+        "Company_Name":"TRX Gold Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"SBI",
+        "Company_Name":"Serabi Gold plc",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"REAL",
+        "Company_Name":"Real Matters Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"FLT",
+        "Company_Name":"Volatus Aerospace Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Aerospace & Defense",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"ERD",
+        "Company_Name":"Erdene Resource Development Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"VGZ",
+        "Company_Name":"Vista Gold Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"GASX",
+        "Company_Name":"NG Energy International Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"QTRH",
+        "Company_Name":"Quarterhill Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Communication Equipment",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"BTB.UN",
+        "Company_Name":"BTB Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Office",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"ADN",
+        "Company_Name":"Acadian Timber Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Lumber & Wood Production",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"RIC",
+        "Company_Name":"Richards Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Packaging & Containers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"VCM",
+        "Company_Name":"Vecima Networks Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Communication Equipment",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"PIF",
+        "Company_Name":"Polaris Renewable Energy Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Utilities - Renewable",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"XTC",
+        "Company_Name":"Exco Technologies Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Auto Parts",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"CDR",
+        "Company_Name":"Condor Energies Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"HFPC.U",
+        "Company_Name":"Helios Fairfax Partners Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"SAU",
+        "Company_Name":"St. Augustine Gold and Copper Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"DR",
+        "Company_Name":"Medical Facilities Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Medical Care Facilities",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"STGO",
+        "Company_Name":"Steppe Gold Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CMG",
+        "Company_Name":"Computer Modelling Group Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"JOY",
+        "Company_Name":"Journey Energy Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"D.UN",
+        "Company_Name":"Dream Office Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Office",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"DC.A",
+        "Company_Name":"Dundee Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"MPC",
+        "Company_Name":"Madison Pacific Properties Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"MPC.C",
+        "Company_Name":"Madison Pacific Properties Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"MSCL",
+        "Company_Name":"Satellos Bioscience Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"GRA",
+        "Company_Name":"NanoXplore Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"WILD",
+        "Company_Name":"WildBrain Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Entertainment",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"DBO",
+        "Company_Name":"D-BOX Technologies Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Consumer Electronics",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"STCK",
+        "Company_Name":"Stack Capital Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"TI",
+        "Company_Name":"Titan Mining Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"XLY",
+        "Company_Name":"Auxly Cannabis Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"MXG",
+        "Company_Name":"Maxim Power Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Utilities - Independent Power Producers",
+        "Sector":"Utilities"
+    },
+    {
+        "Symbol":"GRID",
+        "Company_Name":"Tantalus Systems Holding Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Electrical Equipment & Parts",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"GLO",
+        "Company_Name":"Global Atomic Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"KEI",
+        "Company_Name":"Kolibri Global Energy Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"FCD.UN",
+        "Company_Name":"Firm Capital Property Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Retail",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"DNG",
+        "Company_Name":"Dynacor Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"PRQ",
+        "Company_Name":"Petrus Resources Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"ORV",
+        "Company_Name":"Orvana Minerals Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"OLY",
+        "Company_Name":"Olympia Financial Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"AFN",
+        "Company_Name":"Ag Growth International Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Farm & Heavy Construction Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"HMM.A",
+        "Company_Name":"Hammond Manufacturing Company Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Electrical Equipment & Parts",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"GOLD",
+        "Company_Name":"GoldMining Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"TC",
+        "Company_Name":"Tucows Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Infrastructure",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"ACB",
+        "Company_Name":"Aurora Cannabis Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"TSK",
+        "Company_Name":"Talisker Resources Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"LUC",
+        "Company_Name":"Lucara Diamond Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"ACX",
+        "Company_Name":"ACT Energy Technologies Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Drilling",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"CRRX",
+        "Company_Name":"CareRx Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Medical Care Facilities",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"PTM",
+        "Company_Name":"Platinum Group Metals Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"AIM",
+        "Company_Name":"Aimia Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"FAR",
+        "Company_Name":"Foraco International SA",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"BGAU",
+        "Company_Name":"Blossom Gold Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"TSND",
+        "Company_Name":"TerrAscend Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"BNE",
+        "Company_Name":"Bonterra Energy Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"BNKR",
+        "Company_Name":"Bunker Hill Mining Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Silver",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"RM",
+        "Company_Name":"Roxmore Resources Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Shell Companies",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"AKT",
+        "Company_Name":"AKITA Drilling Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Drilling",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"AGMR",
+        "Company_Name":"Silver Mountain Resources Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Silver",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CRDL",
+        "Company_Name":"Cardiol Therapeutics Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"MGA",
+        "Company_Name":"Mega Uranium Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Uranium",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"GDC",
+        "Company_Name":"Genesis Land Development Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Real Estate - Development",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"ELO",
+        "Company_Name":"Eloro Resources Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"PNE",
+        "Company_Name":"Pine Cliff Energy Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"AIDX",
+        "Company_Name":"Healwell AI Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Medical Care Facilities",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"BOS",
+        "Company_Name":"AirBoss of America Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"STLR",
+        "Company_Name":"STLLR Gold Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"BOIL",
+        "Company_Name":"Beyond Oil Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Packaged Foods",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"GENM",
+        "Company_Name":"Generation Mining Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"WEF",
+        "Company_Name":"Western Forest Products Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Lumber & Wood Production",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"NCF",
+        "Company_Name":"Northcliff Resources Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"OGI",
+        "Company_Name":"Organigram Global Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"LOVE",
+        "Company_Name":"Cannara Biotech Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"VGC",
+        "Company_Name":"Valor Gold Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"STC",
+        "Company_Name":"Sangoma Technologies Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Infrastructure",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"XAU",
+        "Company_Name":"Goldmoney Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Capital Markets",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"Y",
+        "Company_Name":"Yellow Pages Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Publishing",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"MAK.U",
+        "Company_Name":"MAK Acquisition Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Shell Companies",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"IFA",
+        "Company_Name":"iFabric Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Apparel Manufacturing",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"TINY",
+        "Company_Name":"Tiny Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"GCU",
+        "Company_Name":"Gunnison Copper Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Copper",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CXI",
+        "Company_Name":"Currency Exchange International, Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Capital Markets",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"CHLT",
+        "Company_Name":"Custom Health Holdings Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Health Information Services",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"MOLY",
+        "Company_Name":"Greenland Resources Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"DRT",
+        "Company_Name":"DIRTT Environmental Solutions Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Engineering & Construction",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"PSD",
+        "Company_Name":"Pulse Seismic Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"DCM",
+        "Company_Name":"DATA Communications Management Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Business Services",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"ECO",
+        "Company_Name":"EcoSynthetix Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"MDP",
+        "Company_Name":"Medexus Pharmaceuticals Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"FLNT",
+        "Company_Name":"Flint Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"WM",
+        "Company_Name":"Wallbridge Mining Company Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"SHLE",
+        "Company_Name":"Source Energy Services Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"YGR",
+        "Company_Name":"Yangarra Resources Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"G",
+        "Company_Name":"Augusta Gold Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"MTEK",
+        "Company_Name":"Metatek-Group Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"BAMI",
+        "Company_Name":"Blue Ant Media Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Entertainment",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"XTRA",
+        "Company_Name":"Xtract One Technologies Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"FURY",
+        "Company_Name":"Fury Gold Mines Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"LAM",
+        "Company_Name":"Laramide Resources Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Uranium",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"SRV.UN",
+        "Company_Name":"SIR Royalty Income Fund",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Restaurants",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"TELY",
+        "Company_Name":"TelyRx Holdings Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Pharmaceutical Retailers",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"OCG",
+        "Company_Name":"Outcrop Silver & Gold Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"ROOT",
+        "Company_Name":"Roots Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Apparel Retail",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"RUA",
+        "Company_Name":"Rua Gold Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"HLS",
+        "Company_Name":"HLS Therapeutics Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"KPT",
+        "Company_Name":"KP Tissue Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Household & Personal Products",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"E",
+        "Company_Name":"Enterprise Group, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"TNT.UN",
+        "Company_Name":"True North Commercial Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Office",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"FSY",
+        "Company_Name":"Forsys Metals Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"QEC",
+        "Company_Name":"Questerre Energy Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"IVQ",
+        "Company_Name":"Invesque Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"IVQ.U",
+        "Company_Name":"Invesque Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"HAI",
+        "Company_Name":"Haivision Systems Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Infrastructure",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"WRG",
+        "Company_Name":"Western Energy Services Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Drilling",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"HBP",
+        "Company_Name":"Helix BioPharma Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"GEO",
+        "Company_Name":"Geodrill Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"GURU",
+        "Company_Name":"GURU Organic Energy Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Beverages - Non-Alcoholic",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"ALYA",
+        "Company_Name":"Alithya Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Information Technology Services",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"CCM",
+        "Company_Name":"Canagold Resources Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"GMX",
+        "Company_Name":"Globex Mining Enterprises Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"XTG",
+        "Company_Name":"Xtra-Gold Resources Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"PCA",
+        "Company_Name":"Phoenix Metals Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"TVA.B",
+        "Company_Name":"TVA Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Broadcasting",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"S",
+        "Company_Name":"Sherritt International Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"IS",
+        "Company_Name":"Infrastructure Dividend Split Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"SLR",
+        "Company_Name":"Solitario Resources Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"GDL",
+        "Company_Name":"Goodfellow Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Lumber & Wood Production",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"TRZ",
+        "Company_Name":"Transat A.T. Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Travel Services",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"SXP",
+        "Company_Name":"Supremex Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Packaging & Containers",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"PNC.A",
+        "Company_Name":"Postmedia Network Canada Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Publishing",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"PNC.B",
+        "Company_Name":"Postmedia Network Canada Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Publishing",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"NANO",
+        "Company_Name":"Nano One Materials Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Chemicals",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CWEB",
+        "Company_Name":"Charlotte's Web Holdings, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"LGO",
+        "Company_Name":"Largo Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"PNP",
+        "Company_Name":"Pinetree Capital Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"FT",
+        "Company_Name":"Fortune Minerals Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"THNC",
+        "Company_Name":"Thinkific Labs Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"SYZ",
+        "Company_Name":"Sylogist Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"AIAI",
+        "Company_Name":"NetraMark Holdings Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Health Information Services",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"IMP",
+        "Company_Name":"Intermap Technologies Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"CEMX",
+        "Company_Name":"CEMATRIX Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Building Materials",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"ELR",
+        "Company_Name":"Eastern Platinum Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"NEXT",
+        "Company_Name":"NextSource Materials Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"RTG",
+        "Company_Name":"RTG Mining Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"ESM",
+        "Company_Name":"Euro Sun Mining Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"COPR",
+        "Company_Name":"Coppernico Metals Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"BRAG",
+        "Company_Name":"Bragg Gaming Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gambling",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"MCB",
+        "Company_Name":"McCoy Global Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"DND",
+        "Company_Name":"Dye & Durham Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"FORA",
+        "Company_Name":"VerticalScope Holdings Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Internet Content & Information",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"ICE",
+        "Company_Name":"Canlan Ice Sports Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Leisure",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"TSL",
+        "Company_Name":"Tree Island Steel Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Steel",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"MSV",
+        "Company_Name":"Minco Silver Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Silver",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"TGO",
+        "Company_Name":"TeraGo Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Telecom Services",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"SWP",
+        "Company_Name":"Swiss Water Decaffeinated Coffee Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Packaged Foods",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"DYA",
+        "Company_Name":"dynaCERT Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"DII.A",
+        "Company_Name":"Dorel Industries Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Household & Personal Products",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"DII.B",
+        "Company_Name":"Dorel Industries Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Household & Personal Products",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"BCHT",
+        "Company_Name":"Birchtech Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Pollution & Treatment Controls",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"OGD",
+        "Company_Name":"Orbit Garant Drilling Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"TXP",
+        "Company_Name":"Touchstone Exploration Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"BRE",
+        "Company_Name":"Bridgemarq Real Estate Services Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"WPRT",
+        "Company_Name":"Westport Fuel Systems Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Auto Parts",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"UNI",
+        "Company_Name":"Unisync Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Apparel Manufacturing",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"SFD",
+        "Company_Name":"NXT Energy Solutions Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"GVC",
+        "Company_Name":"Glacier Media Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Publishing",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"GFP",
+        "Company_Name":"GreenFirst Forest Products Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Lumber & Wood Production",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"BCT",
+        "Company_Name":"BriaCell Therapeutics Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"SVA",
+        "Company_Name":"Sernova Biotherapeutics Inc",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"MBX",
+        "Company_Name":"Microbix Biosystems Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"BYL",
+        "Company_Name":"Baylin Technologies Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Communication Equipment",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"NPK",
+        "Company_Name":"Verde AgriTech Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Agricultural Inputs",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"PYR",
+        "Company_Name":"PyroGenesis Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"SAM",
+        "Company_Name":"Starcore International Mines Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"HOT.UN",
+        "Company_Name":"American Hotel Income Properties REIT LP",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Hotel & Motel",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"BKI",
+        "Company_Name":"Black Iron Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"SLT",
+        "Company_Name":"Saltire Capital Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Automotive Dealers and Gasoline Service Stations",
+        "Sector":null
+    },
+    {
+        "Symbol":"SLT.U",
+        "Company_Name":"Saltire Capital Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Computer Hardware",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"GRN",
+        "Company_Name":"Greenlane Renewables Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Specialty Industrial Machinery",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"NPS",
+        "Company_Name":"Canadian Large Cap Leaders Split Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"WCM.A",
+        "Company_Name":"Wilmington Capital Management Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"WCM.B",
+        "Company_Name":"Wilmington Capital Management Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"MDNA",
+        "Company_Name":"Medicenna Therapeutics Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"RVX",
+        "Company_Name":"Resverlogix Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"LABS",
+        "Company_Name":"MediPharm Labs Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"ILLM",
+        "Company_Name":"illumin Holdings Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Advertising Agencies",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"CWL",
+        "Company_Name":"The Caldwell Partners International Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Staffing & Employment Services",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"INO.UN",
+        "Company_Name":"Inovalis Real Estate Investment Trust",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"REIT - Office",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"NVO",
+        "Company_Name":"Novo Resources Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"BEK.B",
+        "Company_Name":"The Becker Milk Company Limited",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Real Estate Services",
+        "Sector":"Real Estate"
+    },
+    {
+        "Symbol":"YRB",
+        "Company_Name":"Yorbeau Resources Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"BU",
+        "Company_Name":"Burcon NutraScience Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Packaged Foods",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"SFI",
+        "Company_Name":"Solution Financial Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Auto & Truck Dealerships",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"AEG",
+        "Company_Name":"Aegis Brands Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Restaurants",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"ORIO",
+        "Company_Name":"Orion Digital Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Infrastructure",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"PPR",
+        "Company_Name":"Prairie Provident Resources Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"GRC",
+        "Company_Name":"Gold Springs Resource Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Gold",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"GEC",
+        "Company_Name":"Global Education Communities Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Education & Training Services",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"AMC",
+        "Company_Name":"Arizona Metals Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"AVCN",
+        "Company_Name":"Avicanna Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"WRX",
+        "Company_Name":"Western Resources Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"DIAM",
+        "Company_Name":"Star Diamond Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"BR",
+        "Company_Name":"Big Rock Brewery Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Beverages - Brewers",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"KRN",
+        "Company_Name":"Karnalyte Resources Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Agricultural Inputs",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"HWO",
+        "Company_Name":"High Arctic Energy Services Inc",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"BNG",
+        "Company_Name":"Bengal Energy Ltd.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Exploration & Production",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"EGLX",
+        "Company_Name":"Enthusiast Gaming Holdings Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Internet Content & Information",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"BRY",
+        "Company_Name":"Bri-Chem Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Oil & Gas Equipment & Services",
+        "Sector":"Energy"
+    },
+    {
+        "Symbol":"EAGR",
+        "Company_Name":"East Side Games Group Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Electronic Gaming & Multimedia",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"ADCO",
+        "Company_Name":"Adcore Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Software - Application",
+        "Sector":"Technology"
+    },
+    {
+        "Symbol":"AVNT",
+        "Company_Name":"Avant Brands Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Drug Manufacturers - Specialty & Generic",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"CJR.B",
+        "Company_Name":"Corus Entertainment Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Entertainment",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"SVB",
+        "Company_Name":"Silver Bull Resources, Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"KLS",
+        "Company_Name":"Kelso Technologies Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Railroads",
+        "Sector":"Industrials"
+    },
+    {
+        "Symbol":"ELEF",
+        "Company_Name":"Silver Elephant Mining Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CRWN",
+        "Company_Name":"Crown Capital Partners Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Credit Services",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"ACD",
+        "Company_Name":"Accord Financial Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Credit Services",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"AUMN",
+        "Company_Name":"Golden Minerals Company",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Precious Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"FMR",
+        "Company_Name":"Future Mineral Resources Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CFF",
+        "Company_Name":"Conifex Timber Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Lumber & Wood Production",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"CNT",
+        "Company_Name":"Century Global Commodities Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Food Distribution",
+        "Sector":"Consumer Staples"
+    },
+    {
+        "Symbol":"VRTS",
+        "Company_Name":"Vertiqal Studios Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Electronic Gaming & Multimedia",
+        "Sector":"Communication Services"
+    },
+    {
+        "Symbol":"FOOD",
+        "Company_Name":"Goodfood Market Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Personal Services",
+        "Sector":"Consumer Discretionary"
+    },
+    {
+        "Symbol":"MKZ.UN",
+        "Company_Name":"Mackenzie Master Limited Partnership",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"AAB",
+        "Company_Name":"Aberdeen International Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Asset Management",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"APLI",
+        "Company_Name":"Appili Therapeutics Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Biotechnology",
+        "Sector":"Healthcare"
+    },
+    {
+        "Symbol":"AVL",
+        "Company_Name":"Avalon Advanced Materials Inc.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Other Industrial Metals & Mining",
+        "Sector":"Materials"
+    },
+    {
+        "Symbol":"IOM",
+        "Company_Name":"Assure Holdings Corp.",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Miscellaneous Health And Allied Services, Not Elsewhere Classified",
+        "Sector":null
+    },
+    {
+        "Symbol":null,
+        "Company_Name":"National Bank of Canada",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":null,
+        "Company_Name":"National Bank of Canada",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"CVX",
+        "Company_Name":"Chevron Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Petroleum Refining",
+        "Sector":null
+    },
+    {
+        "Symbol":null,
+        "Company_Name":"National Bank of Canada",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"MCD",
+        "Company_Name":"McDonald's Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Eating Places",
+        "Sector":null
+    },
+    {
+        "Symbol":null,
+        "Company_Name":"National Bank of Canada",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    },
+    {
+        "Symbol":"EDCU",
+        "Company_Name":"Edge Copper Corporation",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Metal Mining",
+        "Sector":null
+    },
+    {
+        "Symbol":null,
+        "Company_Name":"National Bank of Canada",
+        "Stock_Exchange":"Toronto Stock Exchange",
+        "Industry":"Banks - Diversified",
+        "Sector":"Financials"
+    }
+]

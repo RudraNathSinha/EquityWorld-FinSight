@@ -1,0 +1,695 @@
+[
+    {
+        "Country":"Hong Kong",
+        "name":"Hong Kong Stock Exchange",
+        "country":"Hong Kong",
+        "code":"HKG",
+        "slug":"hong-kong-stock-exchange",
+        "stocks":2792,
+        "currency":"HKD"
+    },
+    {
+        "Country":"Thailand",
+        "name":"Stock Exchange of Thailand",
+        "country":"Thailand",
+        "code":"BKK",
+        "slug":"stock-exchange-of-thailand",
+        "stocks":1318,
+        "currency":"THB"
+    },
+    {
+        "Country":"Italy",
+        "name":"Borsa Italiana",
+        "country":"Italy",
+        "code":"BIT",
+        "slug":"borsa-italiana",
+        "stocks":1103,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Malaysia",
+        "name":"Bursa Malaysia",
+        "country":"Malaysia",
+        "code":"KLSE",
+        "slug":"bursa-malaysia",
+        "stocks":1101,
+        "currency":"MYR"
+    },
+    {
+        "Country":"Brazil",
+        "name":"Brazil Stock Exchange",
+        "country":"Brazil",
+        "code":"BVMF",
+        "slug":"brazil-stock-exchange",
+        "stocks":1096,
+        "currency":"BRL"
+    },
+    {
+        "Country":"Austria",
+        "name":"Vienna Stock Exchange",
+        "country":"Austria",
+        "code":"VIE",
+        "slug":"vienna-stock-exchange",
+        "stocks":1064,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Indonesia",
+        "name":"Indonesia Stock Exchange",
+        "country":"Indonesia",
+        "code":"IDX",
+        "slug":"indonesia-stock-exchange",
+        "stocks":914,
+        "currency":"IDR"
+    },
+    {
+        "Country":"Mexico",
+        "name":"Mexican Stock Exchange",
+        "country":"Mexico",
+        "code":"BMV",
+        "slug":"mexican-stock-exchange",
+        "stocks":845,
+        "currency":"MXN"
+    },
+    {
+        "Country":"Poland",
+        "name":"Warsaw Stock Exchange",
+        "country":"Poland",
+        "code":"WSE",
+        "slug":"warsaw-stock-exchange",
+        "stocks":759,
+        "currency":"PLN"
+    },
+    {
+        "Country":"France",
+        "name":"Euronext Paris",
+        "country":"France",
+        "code":"EPA",
+        "slug":"euronext-paris",
+        "stocks":719,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Turkey",
+        "name":"Istanbul Stock Exchange",
+        "country":"Turkey",
+        "code":"IST",
+        "slug":"borsa-istanbul",
+        "stocks":621,
+        "currency":"TRY"
+    },
+    {
+        "Country":"Argentina",
+        "name":"Buenos Aires Stock Exchange",
+        "country":"Argentina",
+        "code":"BCBA",
+        "slug":"buenos-aires-stock-exchange",
+        "stocks":541,
+        "currency":"ARS"
+    },
+    {
+        "Country":"Israel",
+        "name":"Tel Aviv Stock Exchange",
+        "country":"Israel",
+        "code":"TLV",
+        "slug":"tel-aviv-stock-exchange",
+        "stocks":529,
+        "currency":"ILS"
+    },
+    {
+        "Country":"Pakistan",
+        "name":"Pakistan Stock Exchange",
+        "country":"Pakistan",
+        "code":"PSX",
+        "slug":"pakistan-stock-exchange",
+        "stocks":485,
+        "currency":"PKR"
+    },
+    {
+        "Country":"Switzerland",
+        "name":"SIX Swiss Exchange",
+        "country":"Switzerland",
+        "code":"SWX",
+        "slug":"six-swiss-exchange",
+        "stocks":464,
+        "currency":"CHF"
+    },
+    {
+        "Country":"Saudi Arabia",
+        "name":"Saudi Stock Exchange",
+        "country":"Saudi Arabia",
+        "code":"TADAWUL",
+        "slug":"saudi-stock-exchange",
+        "stocks":383,
+        "currency":"SAR"
+    },
+    {
+        "Country":"Bangladesh",
+        "name":"Dhaka Stock Exchange",
+        "country":"Bangladesh",
+        "code":"DSE",
+        "slug":"dhaka-stock-exchange",
+        "stocks":357,
+        "currency":"BDT"
+    },
+    {
+        "Country":"Sri Lanka",
+        "name":"Colombo Stock Exchange",
+        "country":"Sri Lanka",
+        "code":"COSE",
+        "slug":"colombo-stock-exchange",
+        "stocks":296,
+        "currency":"LKR"
+    },
+    {
+        "Country":"Norway",
+        "name":"Oslo BÃ¸rs",
+        "country":"Norway",
+        "code":"OSL",
+        "slug":"oslo-bors",
+        "stocks":294,
+        "currency":"NOK"
+    },
+    {
+        "Country":"Spain",
+        "name":"Madrid Stock Exchange",
+        "country":"Spain",
+        "code":"BME",
+        "slug":"madrid-stock-exchange",
+        "stocks":281,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Philippines",
+        "name":"Philippine Stock Exchange",
+        "country":"Philippines",
+        "code":"PSE",
+        "slug":"philippine-stock-exchange",
+        "stocks":276,
+        "currency":"PHP"
+    },
+    {
+        "Country":"Romania",
+        "name":"Bucharest Stock Exchange",
+        "country":"Romania",
+        "code":"BVB",
+        "slug":"bucharest-stock-exchange",
+        "stocks":272,
+        "currency":"RON"
+    },
+    {
+        "Country":"South Africa",
+        "name":"Johannesburg Stock Exchange",
+        "country":"South Africa",
+        "code":"JSE",
+        "slug":"johannesburg-stock-exchange",
+        "stocks":260,
+        "currency":"ZAR"
+    },
+    {
+        "Country":"Peru",
+        "name":"Lima Stock Exchange",
+        "country":"Peru",
+        "code":"BVL",
+        "slug":"lima-stock-exchange",
+        "stocks":257,
+        "currency":"PEN"
+    },
+    {
+        "Country":"Chile",
+        "name":"Santiago Stock Exchange",
+        "country":"Chile",
+        "code":"SNSE",
+        "slug":"santiago-stock-exchange",
+        "stocks":252,
+        "currency":"CLP"
+    },
+    {
+        "Country":"Egypt",
+        "name":"Egyptian Stock Exchange",
+        "country":"Egypt",
+        "code":"EGX",
+        "slug":"egyptian-stock-exchange",
+        "stocks":224,
+        "currency":"EGP"
+    },
+    {
+        "Country":"Finland",
+        "name":"Nasdaq Helsinki",
+        "country":"Finland",
+        "code":"HEL",
+        "slug":"nasdaq-helsinki",
+        "stocks":195,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Russia",
+        "name":"Moscow Stock Exchange",
+        "country":"Russia",
+        "code":"MOEX",
+        "slug":"moscow-stock-exchange",
+        "stocks":182,
+        "currency":"RUB"
+    },
+    {
+        "Country":"Jordan",
+        "name":"Amman Stock Exchange",
+        "country":"Jordan",
+        "code":"ASE",
+        "slug":"amman-stock-exchange",
+        "stocks":160,
+        "currency":"JOD"
+    },
+    {
+        "Country":"Greece",
+        "name":"Athens Stock Exchange",
+        "country":"Greece",
+        "code":"ATH",
+        "slug":"athens-stock-exchange",
+        "stocks":146,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Denmark",
+        "name":"Copenhagen Stock Exchange",
+        "country":"Denmark",
+        "code":"CPH",
+        "slug":"copenhagen-stock-exchange",
+        "stocks":145,
+        "currency":"DKK"
+    },
+    {
+        "Country":"Nigeria",
+        "name":"Nigerian Stock Exchange",
+        "country":"Nigeria",
+        "code":"NGX",
+        "slug":"nigerian-stock-exchange",
+        "stocks":142,
+        "currency":"NGN"
+    },
+    {
+        "Country":"Kuwait",
+        "name":"Kuwait Stock Exchange",
+        "country":"Kuwait",
+        "code":"KWSE",
+        "slug":"kuwait-stock-exchange",
+        "stocks":139,
+        "currency":"KWD"
+    },
+    {
+        "Country":"Bulgaria",
+        "name":"Bulgarian Stock Exchange",
+        "country":"Bulgaria",
+        "code":"BUL",
+        "slug":"bulgarian-stock-exchange",
+        "stocks":137,
+        "currency":"BGN"
+    },
+    {
+        "Country":"Belgium",
+        "name":"Euronext Brussels",
+        "country":"Belgium",
+        "code":"EBR",
+        "slug":"euronext-brussels",
+        "stocks":128,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Netherlands",
+        "name":"Euronext Amsterdam",
+        "country":"Netherlands",
+        "code":"AMS",
+        "slug":"euronext-amsterdam",
+        "stocks":118,
+        "currency":"EUR"
+    },
+    {
+        "Country":"New Zealand",
+        "name":"New Zealand Stock Exchange",
+        "country":"New Zealand",
+        "code":"NZE",
+        "slug":"new-zealand-stock-exchange",
+        "stocks":117,
+        "currency":"NZD"
+    },
+    {
+        "Country":"Jamaica",
+        "name":"Jamaica Stock Exchange",
+        "country":"Jamaica",
+        "code":"JMSE",
+        "slug":"jamaica-stock-exchange",
+        "stocks":108,
+        "currency":"JMD"
+    },
+    {
+        "Country":"Oman",
+        "name":"Muscat Securities Market",
+        "country":"Oman",
+        "code":"MSM",
+        "slug":"muscat-securities-market",
+        "stocks":107,
+        "currency":"OMR"
+    },
+    {
+        "Country":"Luxembourg",
+        "name":"Luxembourg Stock Exchange",
+        "country":"Luxembourg",
+        "code":"LUX",
+        "slug":"luxembourg-stock-exchange",
+        "stocks":98,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Colombia",
+        "name":"Colombia Stock Exchange",
+        "country":"Colombia",
+        "code":"BVC",
+        "slug":"colombia-stock-exchange",
+        "stocks":89,
+        "currency":"COP"
+    },
+    {
+        "Country":"Mauritius",
+        "name":"Mauritius Stock Exchange",
+        "country":"Mauritius",
+        "code":"MUSE",
+        "slug":"mauritius-stock-exchange",
+        "stocks":89,
+        "currency":"MUR"
+    },
+    {
+        "Country":"Morocco",
+        "name":"Casablanca Stock Exchange",
+        "country":"Morocco",
+        "code":"CBSE",
+        "slug":"casablanca-stock-exchange",
+        "stocks":77,
+        "currency":"MAD"
+    },
+    {
+        "Country":"Hungary",
+        "name":"Budapest Stock Exchange",
+        "country":"Hungary",
+        "code":"BUD",
+        "slug":"budapest-stock-exchange",
+        "stocks":74,
+        "currency":"HUF"
+    },
+    {
+        "Country":"Tunisia",
+        "name":"Tunis Stock Exchange",
+        "country":"Tunisia",
+        "code":"BVMT",
+        "slug":"tunis-stock-exchange",
+        "stocks":73,
+        "currency":"TND"
+    },
+    {
+        "Country":"Kenya",
+        "name":"Nairobi Stock Exchange",
+        "country":"Kenya",
+        "code":"NASE",
+        "slug":"nairobi-stock-exchange",
+        "stocks":63,
+        "currency":"KES"
+    },
+    {
+        "Country":"Czech Republic",
+        "name":"Prague Stock Exchange",
+        "country":"Czech Republic",
+        "code":"PRA",
+        "slug":"prague-stock-exchange",
+        "stocks":58,
+        "currency":"CZK"
+    },
+    {
+        "Country":"Croatia",
+        "name":"Zagreb Stock Exchange",
+        "country":"Croatia",
+        "code":"ZSE",
+        "slug":"zagreb-stock-exchange",
+        "stocks":56,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Qatar",
+        "name":"Qatar Stock Exchange",
+        "country":"Qatar",
+        "code":"QSE",
+        "slug":"qatar-stock-exchange",
+        "stocks":55,
+        "currency":"QAR"
+    },
+    {
+        "Country":"Portugal",
+        "name":"Euronext Lisbon",
+        "country":"Portugal",
+        "code":"ELI",
+        "slug":"euronext-lisbon",
+        "stocks":48,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Ivory Coast",
+        "name":"Ivory Coast Stock Exchange",
+        "country":"Ivory Coast",
+        "code":"BRVM",
+        "slug":"ivory-coast-stock-exchange",
+        "stocks":47,
+        "currency":"XOF"
+    },
+    {
+        "Country":"Cyprus",
+        "name":"Cyprus Stock Exchange",
+        "country":"Cyprus",
+        "code":"CYS",
+        "slug":"cyprus-stock-exchange",
+        "stocks":46,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Palestine",
+        "name":"Palestine Stock Exchange",
+        "country":"Palestine",
+        "code":"PEX",
+        "slug":"palestine-stock-exchange",
+        "stocks":39,
+        "currency":"JOD"
+    },
+    {
+        "Country":"Namibia",
+        "name":"Namibian Stock Exchange",
+        "country":"Namibia",
+        "code":"NMSE",
+        "slug":"namibian-stock-exchange",
+        "stocks":36,
+        "currency":"NAD"
+    },
+    {
+        "Country":"Bahrain",
+        "name":"Bahrain Stock Exchange",
+        "country":"Bahrain",
+        "code":"BAX",
+        "slug":"bahrain-stock-exchange",
+        "stocks":35,
+        "currency":"BHD"
+    },
+    {
+        "Country":"Zimbabwe",
+        "name":"Zimbabwe Stock Exchange",
+        "country":"Zimbabwe",
+        "code":"ZMSE",
+        "slug":"zimbabwe-stock-exchange",
+        "stocks":35,
+        "currency":"ZWL"
+    },
+    {
+        "Country":"Ghana",
+        "name":"Ghana Stock Exchange",
+        "country":"Ghana",
+        "code":"GHSE",
+        "slug":"ghana-stock-exchange",
+        "stocks":35,
+        "currency":"GHS"
+    },
+    {
+        "Country":"Trinidad and Tobago",
+        "name":"Trinidad and Tobago Stock Exchange",
+        "country":"Trinidad and Tobago",
+        "code":"TTSE",
+        "slug":"trinidad-and-tobago-stock-exchange",
+        "stocks":33,
+        "currency":"TTD"
+    },
+    {
+        "Country":"Iceland",
+        "name":"Nasdaq Iceland",
+        "country":"Iceland",
+        "code":"ICE",
+        "slug":"nasdaq-iceland",
+        "stocks":32,
+        "currency":"ISK"
+    },
+    {
+        "Country":"Malta",
+        "name":"Malta Stock Exchange",
+        "country":"Malta",
+        "code":"MSE",
+        "slug":"malta-stock-exchange",
+        "stocks":31,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Estonia",
+        "name":"Nasdaq Tallinn",
+        "country":"Estonia",
+        "code":"TAL",
+        "slug":"nasdaq-tallinn",
+        "stocks":30,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Venezuela",
+        "name":"Caracas Stock Exchange",
+        "country":"Venezuela",
+        "code":"CCSE",
+        "slug":"caracas-stock-exchange",
+        "stocks":29,
+        "currency":"VES"
+    },
+    {
+        "Country":"Serbia",
+        "name":"Belgrade Stock Exchange",
+        "country":"Serbia",
+        "code":"BELEX",
+        "slug":"belgrade-stock-exchange",
+        "stocks":27,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Lithuania",
+        "name":"Nasdaq Vilnius",
+        "country":"Lithuania",
+        "code":"VSE",
+        "slug":"nasdaq-vilnius",
+        "stocks":24,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Kazakhstan",
+        "name":"Kazakhstan Stock Exchange",
+        "country":"Kazakhstan",
+        "code":"KASE",
+        "slug":"kazakhstan-stock-exchange",
+        "stocks":23,
+        "currency":"KZT"
+    },
+    {
+        "Country":"Tanzania",
+        "name":"Tanzania Stock Exchange",
+        "country":"Tanzania",
+        "code":"DAR",
+        "slug":"tanzania-stock-exchange",
+        "stocks":23,
+        "currency":"TZS"
+    },
+    {
+        "Country":"Zambia",
+        "name":"Lusaka Stock Exchange",
+        "country":"Zambia",
+        "code":"LUSE",
+        "slug":"lusaka-stock-exchange",
+        "stocks":23,
+        "currency":"ZMW"
+    },
+    {
+        "Country":"Ireland",
+        "name":"Euronext Dublin",
+        "country":"Ireland",
+        "code":"ISE",
+        "slug":"euronext-dublin",
+        "stocks":21,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Botswana",
+        "name":"Botswana Stock Exchange",
+        "country":"Botswana",
+        "code":"BSM",
+        "slug":"botswana-stock-exchange",
+        "stocks":18,
+        "currency":"BWP"
+    },
+    {
+        "Country":"Slovenia",
+        "name":"Ljubljana Stock Exchange",
+        "country":"Slovenia",
+        "code":"LJSE",
+        "slug":"ljubljana-stock-exchange",
+        "stocks":17,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Uganda",
+        "name":"Uganda Securities Exchange",
+        "country":"Uganda",
+        "code":"UGSE",
+        "slug":"uganda-securities-exchange",
+        "stocks":17,
+        "currency":"UGX"
+    },
+    {
+        "Country":"Malawi",
+        "name":"Malawi Stock Exchange",
+        "country":"Malawi",
+        "code":"MAL",
+        "slug":"malawi-stock-exchange",
+        "stocks":15,
+        "currency":"MWK"
+    },
+    {
+        "Country":"Europe",
+        "name":"CBOE Europe",
+        "country":"Europe",
+        "code":"CHIX",
+        "slug":"cboe-europe",
+        "stocks":12,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Latvia",
+        "name":"Nasdaq Riga",
+        "country":"Latvia",
+        "code":"RSE",
+        "slug":"nasdaq-riga",
+        "stocks":12,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Slovakia",
+        "name":"Bratislava Stock Exchange",
+        "country":"Slovakia",
+        "code":"BSSE",
+        "slug":"bratislava-stock-exchange",
+        "stocks":9,
+        "currency":"EUR"
+    },
+    {
+        "Country":"Lebanon",
+        "name":"Beirut Stock Exchange",
+        "country":"Lebanon",
+        "code":"BDB",
+        "slug":"beirut-stock-exchange",
+        "stocks":6,
+        "currency":"LBP"
+    },
+    {
+        "Country":"Ukraine",
+        "name":"PFTS Stock Exchange",
+        "country":"Ukraine",
+        "code":"UKR",
+        "slug":"pfts-stock-exchange",
+        "stocks":5,
+        "currency":"UAH"
+    }
+]
